@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergent: The Shortest Path From Idea to Working Prototype | Verdant Zine</title>
+    <meta name="description" content="How to use Emergent (app.emergent.sh) without wasting the free start: one screen, one prompt, four claims to verify, and the checks that prove it worked.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; AI Tools &nbsp;&middot;&nbsp; <time datetime="2026-11-10">10 Nov 2026</time></div>
+    <span class="chip">AI Tools</span>
+    <h1 class="display">Emergent: The Shortest Path From Idea to Working Prototype</h1>
+        <p>The fastest way to lose an afternoon with an AI app builder is to describe your entire business in the first prompt. Everything arrives at once — a homepage, a dashboard, a login, a payment button — and none of it quite works. The shorter path runs the other way: choose one screen, describe it in the words you would use to brief a friend, then let the tool earn the second screen. You describe an idea, it returns a running web app, and your real job is to narrow the idea until the thing it returns is something you can test.</p>
+        <p>That framing matters because the page makes four separate promises, and they are easy to blur into one. Frontend plus backend. Apps without an IDE. A live, hosted app. Code you own. Read them as four things to verify rather than one slogan.</p>
+        <h2>Decide the Prototype Before You Type</h2>
+        <p>Five decisions turn a vague idea into a prompt that produces something reviewable. Make them on paper first; each one you skip comes back as a screen you did not want.</p>
+        <table>
+            <thead><tr><th>Decision</th><th>Write it as</th><th>Leave out for now</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Who it is for</td><td>One line: the user, and the moment they open it</td><td>Personas, market research, competitor notes</td></tr>
+            <tr>
+            <td>The one action</td><td>The single button or form the user has to complete</td><td>Every other feature you have thought of</td></tr>
+            <tr>
+            <td>What data exists</td><td>Two or three fields with one example record filled in</td><td>Imports, integrations, migrations</td></tr>
+            <tr>
+            <td>What done looks like</td><td>The exact screen you want to see working at the end</td><td>Brand system, polish, animations</td></tr>
+            <tr>
+            <td>How people get in</td><td>Whether anyone needs an account at all</td><td>Roles, permissions, team invites</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=98e7oFzsXfmtNi_a1Cp_aeAfzy1DyP8wxOjjEXsYmacGwgEZJt7qnPCB8_a_boHaD9tc_b1t16jnqOzqo_b0POeu0XfydbkyfE2HVDixw2fg_c_c&new=https%3A%2F%2Fwww.emergent.sh%2F" target="_blank" rel="sponsored nofollow noopener">Try Emergent</a>.</p>
+        <p>If you cannot fill in the middle column for all five rows, you are still deciding what to build. That is the cheapest stage to be wrong in, so spend the ten minutes there rather than the ten prompts later.</p>
+        <h2>The Entry Point on the Page</h2>
+        <p>The front door is the prompt field itself — describe your idea, and sign in with Google, Apple, email, phone or SSO to keep it. You are free to start, so the first session costs you nothing but attention: paste a one-paragraph description, let it generate, and look at what comes back before you invest in detail. The page also shows the kinds of builds the tool is aimed at — ecommerce, restaurant, portfolio, real estate, wedding and church website examples alongside app-style product screens. That gallery is a menu of starting shapes, not decoration.</p>
+        <h2>A Prompt That Survives the First Build</h2>
+        <p>Structure beats adjectives. A prompt that names the screen, the fields, the states and the boundaries comes back closer to usable, and it is easier to correct afterwards because you can point at the part that is wrong.</p>
+        <ul>
+            <li>Name the one screen and who is looking at it, in the first sentence.</li>
+            <li>List the fields with their types and one realistic example value, not placeholders.</li>
+            <li>Say what the empty, success and error states look like. Most generated prototypes fall apart here.</li>
+            <li>State what should not exist yet — no payments, no email sending, no admin panel.</li>
+            <li>Describe the visual direction in one line: audience, tone, and one shared reference.</li>
+        </ul>
+        <h2>Borrow the Closest Example, Then Change One Thing</h2>
+        <p>The examples on the landing page tell you the vocabulary this tool already knows. If you are building a booking flow, start from the shape of a booking app and change the domain rather than describing it from scratch. One substitution at a time keeps the output comparable, so you can see whether the change you asked for is the change you got. If your idea is genuinely unusual, describe it plainly and expect two rounds of correction instead of one.</p>
+        <h2>How to Verify the Output in Ten Minutes</h2>
+        <p>The page promises a live, hosted app, so <strong>the first test is functional rather than visual</strong>. Open the hosted URL on a phone, not the laptop you generated it on, and walk through these checks in order. If two fail, fix those before asking for anything new.</p>
+        <ul>
+            <li>Does the URL load on mobile data, without a login wall you cannot pass?</li>
+            <li>Does the form save, and does the record survive a refresh?</li>
+            <li>Does the empty state make sense to someone who has never seen the app?</li>
+            <li>Can you change one line of copy and see it change in the running app?</li>
+            <li>Does the second screen still match the first, or has the design drifted?</li>
+            <li>Can you get the code out, and does it run somewhere else?</li>
+        </ul>
+        <h2>The Second Prompt Is Where Scope Creeps</h2>
+        <p>Most of these projects fail at prompt three, not prompt one. The first build is narrow because you had nothing to protect; by the third you are adding accounts, notifications and a second user type, and the working thing from prompt one stops being testable. Keep a written list of done and next, and add one item per round. If a request cannot be said in one sentence with one success condition, split it.</p>
+        <h2>What "Code You Own" Should Mean to You</h2>
+        <p>Ownership is the claim worth testing hardest, because it changes what you are buying. Before you invest real time, confirm you can export the project, run it locally, and see which dependencies it leans on. If you can, this is a fast route to a codebase you keep. If you cannot, treat it as a prototype rather than a product — useful for showing someone the idea, not a place to build the thing you intend to run for years. A prototype whose data lives only inside the builder is a demo, however good it looks.</p>
+        <h2>What to Skip</h2>
+        <p>Skip authentication unless the app is meaningless without it. Skip payments until someone has said they would pay. Skip the logo and the colour palette — a prototype's job is to answer a question, and none of those answer it. Skip the comparison shopping too: the page pitches itself against Lovable, Replit, Cursor and Bubble, and four landing pages will not tell you what one working screen tells you in five minutes. And do not rebuild from scratch when the output is 70% right; the last 30% is where the value is.</p>
+        <blockquote><p>A prototype is not a smaller product. It is the one screen that proves the idea to one person who would use it.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Write down the user, the one action, two or three fields and the meaning of done. Describe that, sign in, generate. Test the live app on a phone, check the data persists, then add one thing per round. Verify you can take the code with you before you trust it with anything that matters. Paid tiers are priced on the page; treat the free start as your evaluation period.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=98e7oFzsXfmtNi_a1Cp_aeAfzy1DyP8wxOjjEXsYmacGwgEZJt7qnPCB8_a_boHaD9tc_b1t16jnqOzqo_b0POeu0XfydbkyfE2HVDixw2fg_c_c&new=https%3A%2F%2Fwww.emergent.sh%2F" target="_blank" rel="sponsored nofollow noopener">Start building with Emergent</a></p>
+        </div>
+        <p>Features, example builds and plan limits are described on the page at the time of writing and can change, so confirm the current offer before committing.</p>
+        <p style="font-size:13px;color:#888;">Emergent 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=98e7oFzsXfmtNi_a1Cp_aeAfzy1DyP8wxOjjEXsYmacGwgEZJt7qnPCB8_a_boHaD9tc_b1t16jnqOzqo_b0POeu0XfydbkyfE2HVDixw2fg_c_c&new=https%3A%2F%2Fwww.emergent.sh%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

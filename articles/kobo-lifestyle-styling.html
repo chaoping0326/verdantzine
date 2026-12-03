@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kobo 五款電子書閱讀器怎麼挑：價格階梯、彩色螢幕溢價與每日特價的實際算法與順序 | Verdant Zine</title>
+    <meta name="description" content="Kobo 五款閱讀器從 $159.99 到 $269.99，最便宜的那台並不是最小的一台。這篇先把價格讀成功能階梯，算清楚彩色螢幕多付的 100 美元值不值得，再用每日特價、每月書單與預購榜的實際數字排出設備與書的購買順序，最後列出三件可以跳過的事。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Books &nbsp;&middot;&nbsp; <time datetime="2026-11-01">1 Nov 2026</time></div>
+    <span class="chip">Books</span>
+    <h1 class="display">Kobo 五款電子書閱讀器怎麼挑：價格階梯、彩色螢幕溢價與每日特價的實際算法與順序</h1>
+        <p>Kobo 把五款電子書閱讀器擺在 $159.99 到 $269.99 之間，但這條價格線不是按螢幕尺寸排下來的。最便宜的 Kobo Sage 是 $159.99，比它貴 20 美元的 Kobo Clara BW 是 $179.99；兩款彩色機 Kobo Libra Colour 與 Kobo Clara Colour 同為 $259.99；Kobo Elipsa 2E 以 $269.99 收在最高處。先把這五個數字讀成<strong>功能階梯</strong>而不是尺寸階梯，選購就會簡單得多。</p>
+        <h2>五款機器，按價格排成一列</h2>
+        <table>
+            <thead><tr><th>機型</th><th>價格</th><th>在階梯上的位置</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Kobo Sage</td><td>$159.99</td><td>最便宜的入口，卻不是最小的一台</td></tr>
+            <tr>
+            <td>Kobo Clara BW</td><td>$179.99</td><td>黑白螢幕，價格反而壓在 Sage 之上</td></tr>
+            <tr>
+            <td>Kobo Libra Colour</td><td>$259.99</td><td>彩色溢價的第一種機身</td></tr>
+            <tr>
+            <td>Kobo Clara Colour</td><td>$259.99</td><td>同一個彩色溢價，另一種機身</td></tr>
+            <tr>
+            <td>Kobo Elipsa 2E</td><td>$269.99</td><td>階梯頂端，也是最大的一步</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3901FP510JXsuw_aAPDFhW4EOl51ZTj_aMYKhvqil_ash_beNNVDAFTGsaxoQTftv03KZdbYd1_bDZQqzikP_b66_bzxOAi9FxCXZZuoa6sbA_c_c&new=https%3A%2F%2Fkobo.com" target="_blank" rel="sponsored nofollow noopener">Shop Kobo</a>.</p>
+        <h2>折角才是整條價格線的重點</h2>
+        <p>貴的排在便宜的上面很正常；便宜的排在「名字聽起來更小、更基本」的機型下面，才是需要解釋的地方。Clara BW 的價格高於 Sage，所以拉開這兩台的並不是年份、尺寸，也不是黑白螢幕本身。下單前把兩個產品頁並排開著，找出那 20 美元究竟買到什麼，它一定寫在規格表裡，只是價格標籤不會主動告訴你。憑印象選機的人，最後通常買到不對的那一台。</p>
+        <h2>兩台同為 $259.99，比的是機身不是規格</h2>
+        <p>Libra Colour 與 Clara Colour 完全同價，這代表這個比較不是預算問題，而是手持方式的問題。同價的兩件商品，唯一誠實的參考是規格表；彩色螢幕在這裡沒有鑑別力，因為兩台都有。先問自己是要單手托著讀，還是要能立在桌上讀，再去對照頁面上的尺寸與按鍵配置。同價位的差異通常發生在物理層面，而不是技術層面。</p>
+        <h2>彩色多付的 100 美元買到什麼</h2>
+        <p>兩款彩色機比最便宜的 Sage 貴 100 美元，而這 100 美元只在特定內容上回本：漫畫、圖文書、食譜，以及會用螢光筆標註的筆記。讀純文字小說時，彩色螢幕不會讓字更好讀。如果你的閱讀有九成是文字，真正值得比較的其實是 $159.99 的 Sage 與 $179.99 的 Clara BW，彩色那一階的錢會一直躺在那裡，直到你買下第一本圖文書為止。</p>
+        <h2>每日特價怎麼算才不算白花</h2>
+        <p>書櫃的折扣比機器本身更值得研究。Daily eBook Deal 把舊價與新價並排顯示，目前的降幅大致落在 $2.99 與 $1.99 這兩個價位：$5.99、$21.99、$16.99、$13.99、$12.99 與 $10.99 的書都出現 $2.99 的價格，另有兩本降到 $1.99（一本原價 $12.99，一本原價 $10.99）。Best eBooks of the Month 約 $11.99，New &amp; Hot Audiobooks 約 $12.39，另有一區把有聲書壓在 $12.99 以下。連續三年，用特價買書與用定價買書的差額，會比最貴與最便宜閱讀器之間的差額更大。</p>
+        <h2>榜單、預購與得獎專區才是編輯判斷</h2>
+        <p>每日特價是促銷版位，不是推薦：書會輪替，舊價印在新價旁邊，折扣本身就是那個版位存在的理由。它適合用來買你本來就想買的書，不適合用來發現新書。真正放進編輯判斷的是那幾個書櫃——Best of the Month、Popular eBook pre-orders、The 2026 Booker Prize Winner，以及 Native American Heritage Month 這類主題選書。預購清單是採購團隊對未來半年的下注，得獎專區則是已經兌現的下注，兩者都比倒數計時值得花時間。</p>
+        <h2>先決定書從哪裡買，再決定買哪一台</h2>
+        <p>有一條順序能省下最多錢：先確認你的書要從哪個書庫買，再挑硬體。閱讀器好不好用，取決於它背後的書庫，而鎖定發生在帳號，不在機器。如果你已經在手機上用 Kobo 的 App 讀書，換硬體只是把同一個書庫搬到更大的螢幕；如果是全新開始，先買讀起來最舒服的那台入門機，把差額留給前十本書，那筆錢的報酬率高得多。</p>
+        <h2>該跳過的四件事</h2>
+        <ul>
+            <li>躺在床上單手讀的人可以跳過 Elipsa 2E，它是最貴的答案，但回答的不一定是你問的問題。</li>
+            <li>只讀文字的人可以跳過兩台彩色機，彩色溢價 100 美元，而文字不需要它。</li>
+            <li>第一張訂單不要加配件，保護套與翻頁鍵留到你確定自己怎麼拿機器之後再說。</li>
+            <li>預購書櫃留到第二個月再打開，那時你已經知道自己一個月讀幾本。</li>
+        </ul>
+        <blockquote><p>閱讀器是便宜的那一半，書庫才是你沒注意到已經訂閱下去的那一半。</p></blockquote>
+        <h2>一台合理的入門組合</h2>
+        <p>實際做法是這樣：先鎖定 $159.99 的 Sage 或 $179.99 的 Clara BW，除非你明確知道自己需要彩色或筆記功能；把彩色那一階省下的 100 美元換成十本特價書；配件留到第二張訂單，等你確定自己需不需要保護套與實體按鍵。Exclusively from Kobo 與主題選書可以當成第二個月的探索區，那時你抓得準自己的閱讀速度，也才知道哪些折扣是真的為你而設。</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3901FP510JXsuw_aAPDFhW4EOl51ZTj_aMYKhvqil_ash_beNNVDAFTGsaxoQTftv03KZdbYd1_bDZQqzikP_b66_bzxOAi9FxCXZZuoa6sbA_c_c&new=https%3A%2F%2Fkobo.com" target="_blank" rel="sponsored nofollow noopener">前往選購</a></p>
+        </div>
+        <p>以上機型價格與書價皆為撰寫當下頁面所示；閱讀器定價與每日特價變動頻繁，下單前請以商品頁的最新標示為準。</p>
+        <p style="font-size:13px;color:#888;">Kobo 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3901FP510JXsuw_aAPDFhW4EOl51ZTj_aMYKhvqil_ash_beNNVDAFTGsaxoQTftv03KZdbYd1_bDZQqzikP_b66_bzxOAi9FxCXZZuoa6sbA_c_c&new=https%3A%2F%2Fkobo.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

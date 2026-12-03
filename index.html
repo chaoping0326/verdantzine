@@ -1,0 +1,1473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verdant Zine | Loud Reviews for Style, Sneakers &amp; Beauty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --green:#0DA84A;
+            --green-deep:#087434;
+            --ink:#0B0B0B;
+            --paper:#FFFFFF;
+            --off:#F1F1EC;
+            --pink:#FF3E8E;
+            --orange:#FF5B1A;
+        }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.6; overflow-x:hidden; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.9; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        a { color:inherit; }
+        .container { max-width:1280px; margin:0 auto; padding:0 28px; }
+
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:30px; text-transform:uppercase; letter-spacing:-0.02em; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:13px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:24px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+
+        /* Hero */
+        .hero { background:var(--green); border-bottom:4px solid var(--ink); position:relative; overflow:hidden; }
+        .hero::after { content:""; position:absolute; inset:0; background-image:radial-gradient(var(--green-deep) 1.4px, transparent 1.4px); background-size:14px 14px; opacity:.5; }
+        .hero .container { position:relative; z-index:1; padding:70px 28px 60px; }
+        .tape { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.16em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:28px; }
+        .hero h1 { font-size:150px; color:#fff; line-height:0.82; }
+        .hero h1 span { color:var(--ink); }
+        .hero p { font-family:'Archivo',sans-serif; font-weight:600; font-size:20px; max-width:640px; margin:26px 0 34px; color:var(--ink); }
+        .btns { display:flex; gap:16px; flex-wrap:wrap; }
+        .btn { font-family:'DM Mono',monospace; font-size:14px; letter-spacing:0.08em; text-transform:uppercase; text-decoration:none; padding:16px 30px; border:3px solid var(--ink); transition:.2s; }
+        .btn.dark { background:var(--ink); color:#fff; }
+        .btn.dark:hover { background:#fff; color:var(--ink); }
+        .btn.lite { background:#fff; color:var(--ink); }
+        .btn.lite:hover { background:var(--pink); color:#fff; border-color:var(--pink); }
+        .sticker { position:absolute; right:60px; top:80px; z-index:2; background:var(--pink); color:#fff; font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:26px; text-transform:uppercase; width:130px; height:130px; border-radius:50%; display:flex; align-items:center; justify-content:center; transform:rotate(12deg); border:4px solid var(--ink); text-align:center; line-height:0.9; padding:14px; }
+
+        /* Marquee */
+        .marquee { background:var(--ink); color:#fff; overflow:hidden; border-bottom:4px solid var(--ink); }
+        .marquee .track { display:flex; gap:30px; white-space:nowrap; padding:14px 0; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:30px; text-transform:uppercase; animation:mv 22s linear infinite; }
+        .marquee .track span { padding-left:30px; display:flex; align-items:center; gap:30px; }
+        .marquee .g { color:var(--green); } .marquee .p { color:var(--pink); }
+        @keyframes mv { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+
+        section { padding:70px 0; }
+        .sec-head { display:flex; align-items:baseline; gap:18px; margin-bottom:40px; }
+        .sec-head .num { font-family:'DM Mono',monospace; font-size:14px; background:var(--ink); color:#fff; padding:5px 10px; }
+        .sec-head h2 { font-size:64px; }
+
+        /* Categories */
+        .cats { display:grid; grid-template-columns:repeat(4,1fr); gap:0; border:3px solid var(--ink); }
+        .cat { padding:36px 28px; border-right:3px solid var(--ink); background:#fff; transition:.2s; position:relative; }
+        .cat:last-child { border-right:none; }
+        .cat:hover { background:var(--green); }
+        .cat:hover .n { color:var(--ink); }
+        .cat .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:52px; color:var(--green); line-height:1; transition:.2s; }
+        .cat h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin:14px 0 8px; }
+        .cat p { font-size:14.5px; }
+
+        /* Posts */
+        .posts { display:grid; grid-template-columns:repeat(2,1fr); gap:26px; }
+        .post { border:3px solid var(--ink); background:#fff; box-shadow:8px 8px 0 var(--ink); transition:.2s; display:flex; flex-direction:column; }
+        .post:hover { transform:translate(-4px,-4px); box-shadow:12px 12px 0 var(--green); }
+        .post .top { background:var(--ink); color:#fff; padding:12px 20px; display:flex; justify-content:space-between; }
+        .post .top .cat { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.1em; text-transform:uppercase; background:none; padding:0; border:none; }
+        .post .top .cat:hover { background:none; }
+        .post .top .date { font-family:'DM Mono',monospace; font-size:12px; color:var(--green); }
+        .post .body { padding:30px; display:flex; flex-direction:column; flex:1; }
+        .post h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:36px; text-transform:uppercase; line-height:0.95; margin-bottom:14px; }
+        .post h3:hover { color:var(--green-deep); }
+        .post p { font-size:15.5px; margin-bottom:20px; }
+        .post .go { margin-top:auto; font-family:'DM Mono',monospace; font-size:13px; text-transform:uppercase; letter-spacing:0.08em; align-self:flex-start; border-bottom:2px solid var(--ink); padding-bottom:2px; }
+        .post .go:hover { color:var(--pink); border-color:var(--pink); }
+
+        /* About */
+        .about { background:var(--ink); color:#fff; border:4px solid var(--green); padding:60px; position:relative; overflow:hidden; }
+        .about::after { content:""; position:absolute; right:-40px; bottom:-40px; width:220px; height:220px; border-radius:50%; background:repeating-conic-gradient(var(--green) 0 10deg, var(--ink) 10deg 20deg); opacity:.35; }
+        .about .tag { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.16em; text-transform:uppercase; color:var(--green); }
+        .about h2 { font-size:56px; color:#fff; margin:16px 0 18px; max-width:900px; }
+        .about h2 .g { color:var(--green); }
+        .about p { color:#C9CFC9; font-size:17px; max-width:660px; margin-bottom:14px; position:relative; z-index:1; }
+
+        /* Stats */
+        .stats { display:grid; grid-template-columns:repeat(4,1fr); border:3px solid var(--ink); background:var(--green); }
+        .stat { padding:40px 30px; border-right:3px solid var(--ink); text-align:center; }
+        .stat:last-child { border-right:none; }
+        .stat .k { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; line-height:1; color:var(--ink); }
+        .stat .l { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.1em; margin-top:8px; }
+
+        /* Subscribe */
+        .sub { background:var(--pink); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:56px 48px; display:grid; grid-template-columns:1.2fr 1fr; gap:44px; align-items:center; }
+        .sub h2 { font-size:64px; color:#fff; }
+        .sub p { font-weight:600; color:#fff; margin-top:12px; font-size:17px; }
+        .sub-form { display:flex; border:3px solid var(--ink); background:#fff; }
+        .sub-form input { flex:1; border:none; padding:18px; font-family:'Archivo',sans-serif; font-weight:600; font-size:15px; outline:none; }
+        .sub-form button { border:none; background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; padding:0 28px; cursor:pointer; transition:.2s; }
+        .sub-form button:hover { background:var(--green); }
+
+        footer { background:var(--ink); color:#fff; padding:64px 0 30px; margin-top:20px; }
+        .foot-top { display:flex; justify-content:space-between; align-items:flex-start; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:40px; margin-bottom:34px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:72px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:50px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.04em; }
+
+        @media(max-width:992px) {
+            .hero h1 { font-size:88px; }
+            .sticker { display:none; }
+            .cats { grid-template-columns:1fr 1fr; }
+            .cat:nth-child(2){ border-right:none; }
+            .cat:nth-child(1),.cat:nth-child(2){ border-bottom:3px solid var(--ink); }
+            .posts { grid-template-columns:1fr; }
+            .stats { grid-template-columns:1fr 1fr; }
+            .stat:nth-child(2){ border-right:none; }
+            .stat:nth-child(1),.stat:nth-child(2){ border-bottom:3px solid var(--ink); }
+            .sub { grid-template-columns:1fr; padding:40px; }
+            .sub h2 { font-size:48px; }
+            .sec-head h2 { font-size:48px; }
+            .foot-cols { grid-template-columns:1fr 1fr; }
+            .nav-links { display:none; }
+        }
+        @media(max-width:560px) {
+            .hero h1 { font-size:56px; }
+            .cats { grid-template-columns:1fr; }
+            .cat { border-right:none; }
+            .stats { grid-template-columns:1fr; }
+            .stat { border-right:none; border-bottom:3px solid var(--ink); }
+            .sub-form { flex-direction:column; }
+            .sub-form button { padding:16px 0; }
+            .foot-cols { grid-template-columns:1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="#" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#reads">Reviews</a>
+            <a href="#about">About</a>
+            <a href="#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero" id="home">
+    <div class="sticker">New<br>Drop<br>&#9733;</div>
+    <div class="container">
+        <span class="tape">Issue 47 &mdash; Style / Sneakers / Beauty</span>
+        <h1 class="display">Loud<br><span>Reviews</span><br>For Bold<br>Wardrobes.</h1>
+        <p>We test the pieces people actually stop you in the street to ask about. Denim, sneakers, lipstick, thrifted gold &mdash; no fluff, no filler, all opinion.</p>
+        <div class="btns">
+            <a href="#reads" class="btn dark">Read the issue</a>
+            <a href="#about" class="btn lite">How we test</a>
+        </div>
+    </div>
+</section>
+
+<div class="marquee">
+    <div class="track">
+        <span>BUY WELL <span class="g">&#9733;</span> WEAR LOUDER <span class="p">&#9733;</span></span>
+        <span>NO SPONSORS <span class="g">&#9733;</span> REAL WEAR TESTS <span class="p">&#9733;</span></span>
+        <span>BUY WELL <span class="g">&#9733;</span> WEAR LOUDER <span class="p">&#9733;</span></span>
+        <span>NO SPONSORS <span class="g">&#9733;</span> REAL WEAR TESTS <span class="p">&#9733;</span></span>
+    </div>
+</div>
+
+<section>
+    <div class="container">
+        <div class="sec-head">
+            <span class="num mono">01</span>
+            <h2 class="display">The Sections</h2>
+        </div>
+        <div class="cats">
+            <div class="cat">
+                <div class="n">01</div>
+                <h3>Denim &amp; Outerwear</h3>
+                <p>Jackets, jeans and coats that fade the right way.</p>
+            </div>
+            <div class="cat">
+                <div class="n">02</div>
+                <h3>Sneakers</h3>
+                <p>From clean leather classics to chunky statement soles.</p>
+            </div>
+            <div class="cat">
+                <div class="n">03</div>
+                <h3>Beauty</h3>
+                <p>Lip, skin and colour that survives a real day.</p>
+            </div>
+            <div class="cat">
+                <div class="n">04</div>
+                <h3>Thrift &amp; Finds</h3>
+                <p>Spotting quality second-hand before anyone else does.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="reads" style="padding-top:0;">
+    <div class="container">
+        <div class="sec-head">
+            <span class="num mono">02</span>
+            <h2 class="display">This Issue</h2>
+        </div>
+        <div class="posts">
+            <article class="post">
+                <div class="top"><span class="cat">Sneakers</span><span class="date">11 / 11</span></div>
+                <div class="body">
+                    <h3><a href="articles/clot-gazelle-superstar-styling.html">Clash Tested: CLOT Gazelle and Superstar, Worn Loud</a></h3>
+                    <p>Five CLOT colourways, one Gazelle that out-works them all, and the trouser fix that matters more than the shoe.</p>
+                    <a href="articles/clot-gazelle-superstar-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+            <article class="post">
+                <div class="top"><span class="cat">Denim &amp; Outerwear</span><span class="date">11 / 05</span></div>
+                <div class="body">
+                    <h3><a href="articles/johnnie-o-holiday-party-dressing.html">Top Shelf, Front Door: Three Johnnie-O Party Looks That Earn the Invite</a></h3>
+                    <p>A $168 flannel, a $188 Lodge Shirt, a $248 chore coat and a $368 sherpa shacket. Three holiday looks, one rule.</p>
+                    <a href="articles/johnnie-o-holiday-party-dressing.html" class="go">Read it</a>
+                </div>
+            </article>
+            <article class="post">
+                <div class="top"><span class="cat">Sneakers</span><span class="date">11 / 07</span></div>
+                <div class="body">
+                    <h3><a href="articles/adidas-originals-loud-styling-rules.html">穿成噪音：Originals 的五條穿搭規則</a></h3>
+                    <p>兩雙鞋、一件針織、一件球衣，穿一個月得出的五條規則。一 loud，兩 quiet。</p>
+                    <a href="articles/adidas-originals-loud-styling-rules.html" class="go">Read it</a>
+                </div>
+            </article>
+            <article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">10 / 30</span></div>
+                <div class="body">
+                    <h3><a href="articles/keeper-security-password-truth.html">Your Password Sheet Is a For-Sale List</a></h3>
+                    <p>A spreadsheet of logins, one password everywhere, codes saved in the camera roll. Why all three fail, and the platform fix.</p>
+                    <a href="articles/keeper-security-password-truth.html" class="go">Read it</a>
+                </div>
+            </article><article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">30 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/katieloxton-lifestyle-styling.html">Katie Loxton Bags and Avora Cases: What to Buy in 2026</a></h3>
+                    <p>Katie Loxton's Avora hard-shell suitcases, Madison bags and gift pieces at real prices, plus the £40 delivery line that changes the order.</p>
+                    <a href="articles/katieloxton-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">28 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/citadium-lifestyle-styling.html">Citadium : composer une tenue d'hiver streetwear par budget</a></h3>
+                    <p>Doudoune à 530 € ou 200 €, sneakers à 180 €, bonnet à 50 € : comment répartir un budget streetwear chez Citadium et quelles pièces acheter en promo.</p>
+                    <a href="articles/citadium-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">26 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/lg-lifestyle-styling-4.html">LG 台灣線上商店選購指南：先換廚房還是先換電視？五大分類的換機順序與配送退換重點</a></h3>
+                    <p>換家電不要先買電視。LG 台灣線上商店把家電分成廚房、洗衣、電視與音響、筆電螢幕、吸塵與空調五大類，先量好放置空間、搬運動線與電梯尺寸，再依免費配送與 14 天退換條件排出換機順序，適合正準備整戶換機、又不想買錯順序的家庭參考。下單前請再確認最新活動與條件。</p>
+                    <a href="articles/lg-lifestyle-styling-4.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">24 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/buybigjoe-lifestyle-styling.html">Big Joe Bean Bags: Measure the Floor Before the Cover</a></h3>
+                    <p>A Big Joe is bought by footprint: 5, 7 or 8 feet decides the room, the cover decides the room it suits. Sizes, covers and prices in one order.</p>
+                    <a href="articles/buybigjoe-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">22 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/fresh-lifestyle-styling.html">Fresh Gift Sets: Buying by Rating Count and Shipping Deadline</a></h3>
+                    <p>How to choose fresh holiday gift sets: reading rating counts as evidence, matching sets to recipients, when jumbo sizes make sense, December shipping </p>
+                    <a href="articles/fresh-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">20 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/helmutlang-lifestyle-styling.html">Helmut Lang: Buy the Wardrobe, Not the Lookbook</a></h3>
+                    <p>Helmut Lang runs two doors at once: the Resort 2026 story and a permanent Wardrobe and denim system. The second door is where a first purchase belongs</p>
+                    <a href="articles/helmutlang-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">18 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/nuby-lifestyle-styling.html">Nuby UK: Building a Feeding Routine Without Overbuying</a></h3>
+                    <p>Which Nuby UK feeding pieces earn their place, how the RapidCool system fits together, and where the bundles and play sets are worth the money.</p>
+                    <a href="articles/nuby-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">16 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/privatesportshop-sportswear-styling.html">Private Sport Shop: taglia e lotto, come comprare bene</a></h3>
+                    <p>Come leggere un outlet sportivo a rotazione: scegliere la taglia prima che il lotto finisca, capire «termina a breve» e cosa conviene prendere subito.</p>
+                    <a href="articles/privatesportshop-sportswear-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">14 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/nz-lifestyle-styling.html">L'Occitane New Zealand: Care Steps, Refills and Gift Sets</a></h3>
+                    <p>Shop nz.loccitane.com by care step: cleansing, body, face, hands and fragrance, where eco-refills cut the long-run cost, and which gift sets earn thei</p>
+                    <a href="articles/nz-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">12 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/mova-lifestyle-styling.html">MOVA Black Friday: Saugroboter, Mäher und Zubehör</a></h3>
+                    <p>Bis zu 700 € Rabatt bei MOVA: welcher Saugroboter zu welchem Boden passt, wann sich ein Mähroboter lohnt und wie der Zubehör-Deal für 1 € zu rechnen i</p>
+                    <a href="articles/mova-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">10 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/olaplex-uk-styling.html">OLAPLEX UK: Pick the Steps by How Damaged Your Hair Is</a></h3>
+                    <p>Five numbered steps, not one routine. A level-by-level guide: which bottles dry hair needs, which heat-damaged hair does, and when a litre pays off.</p>
+                    <a href="articles/olaplex-uk-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">8 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/drivalia-lifestyle-styling.html">Drivalia: What All-Inclusive Car Hire Should Cover</a></h3>
+                    <p>How to book Drivalia car hire without surprises: what to verify in an all-inclusive rate, where the 15% and 20% codes apply, and what to check before </p>
+                    <a href="articles/drivalia-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">6 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/aromatherapyassociates-lifestyle-styling.html">Aromatherapy Associates: Building a Ritual, Not a Basket</a></h3>
+                    <p>A guide to shopping Aromatherapy Associates: which bath and shower oils justify the price, how the atomiser works, and how the $150 gift threshold wor</p>
+                    <a href="articles/aromatherapyassociates-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">4 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/santosstore-fashion-styling.html">Camisa personalizada: nome, número, prazo e troca</a></h3>
+                    <p>Nome e número mudam o pedido, o prazo e a política de troca. O que conferir na ficha, como ler licenciamento e por que o tamanho vem antes.</p>
+                    <a href="articles/santosstore-fashion-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">16 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/bbcicecream-lifestyle-styling.html">BBC ICECREAM US: Sizing the Pokémon Drop, Piece by Piece</a></h3>
+                    <p>A $70 tee and a $190 hoodie in one drop are cut for different bodies. How to read the cut, the collab and the $200 shipping line before you size anyth</p>
+                    <a href="articles/bbcicecream-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">15 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/525america-lifestyle-styling.html">525 America: Layer the Winter Knits in the Right Order</a></h3>
+                    <p>A buying order for 525 America knitwear: which pullover, cardigan and cashmere piece to start with, how the Fair Isle pieces differ, and what to skip.</p>
+                    <a href="articles/525america-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">13 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/abchome-home-styling.html">ABC Carpet &amp; Home: Build a Room Around the Sale Tiers</a></h3>
+                    <p>A practical route through ABC Carpet &amp; Home: how the Buy More, Save More tiers work, which categories to start with, and what to add to reach the next</p>
+                    <a href="articles/abchome-home-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">1 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/airasia-travel-styling.html">AirAsia MOVE: Cara Menempah Penerbangan, Hotel dan SNAP</a></h3>
+                    <p>Panduan praktikal menempah di AirAsia MOVE: medan carian yang mudah terlepas pandang, had bagasi kabin 7kg, pindaan tarikh, ZONEUP dan tambahan yang b</p>
+                    <a href="articles/airasia-travel-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">9 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/alexanderwang-lifestyle-styling-5.html">Alexander Wang Australia: Reading the Range by Hemline, Not Category</a></h3>
+                    <p>Choose the Location selector, then read the range by hemline: cropped tailoring, drape pieces and single-piece dresses, at the prices the page lists.</p>
+                    <a href="articles/alexanderwang-lifestyle-styling-5.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">7 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/alexanderwang-lifestyle-styling-6.html">Alexander Wang: erst die Preisstufe lesen, dann das Teil</a></h3>
+                    <p>Wie man die Alexander-Wang-Kollektion über Preisgruppen liest: Crystal Beltloop als Set, Denim als Einstieg und drei Anker, die alles tragen.</p>
+                    <a href="articles/alexanderwang-lifestyle-styling-6.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">5 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/alexanderwang-lifestyle-styling-7.html">Alexander Wang : acheter la pièce qui en remplace deux</a></h3>
+                    <p>Blazer court, robe-blazer, jean à boucles cristal : comment trier le catalogue Alexander Wang selon ce que chaque pièce remplace, et dans quel ordre a</p>
+                    <a href="articles/alexanderwang-lifestyle-styling-7.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">3 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/alexanderwang-lifestyle-styling-8.html">Alexander Wang: Read the Shape Families Before the Product Names</a></h3>
+                    <p>One belt loop, three shape families. Which tailoring pieces to buy as a pair, why the cami unlocks the drape, and how to check a cropped hem before yo</p>
+                    <a href="articles/alexanderwang-lifestyle-styling-8.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">1 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/aqara-lifestyle-styling.html">Aqara: Buy the Hub Before the Lock, Then Add One Camera</a></h3>
+                    <p>Hub M3 at $159.99, Smart Lock U400 at $269.99, a wired doorbell at $99.99. The build order that keeps a smart home working, and what to leave for late</p>
+                    <a href="articles/aqara-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">30 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/benbridge-lifestyle-styling.html">Ben Bridge: How to Use a Jeweler's Appointment Properly</a></h3>
+                    <p>A jeweler that has called itself your personal jeweler since 1912 is selling a conversation, not a catalogue. What to decide before you go, and what t</p>
+                    <a href="articles/benbridge-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">28 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/bluettipower-lifestyle-styling.html">BLUETTI US: Base Unit First, Expansion Battery Second</a></h3>
+                    <p>The US store sells three stations, not fourteen products. How to read the Apex and Elite tiers by watts and watt-hours, and when the TT-30 and 50A kit</p>
+                    <a href="articles/bluettipower-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">26 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/brownsfashion-fashion-styling.html">Browns: Order From Abroad Without Guessing</a></h3>
+                    <p>Worldwide delivery, but taxes and shipping are calculated at checkout. Read the bag total, order once, and use the free returns page before you commit</p>
+                    <a href="articles/brownsfashion-fashion-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">24 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/cravot-lifestyle-styling.html">Cravot hitch racks: choose by bike count, not price</a></h3>
+                    <p>Cravot lists four hitch racks from $249 to $479 plus a repair stand. How to choose between the CyberRack E1, the folding MagRack X2 MAX and the discou</p>
+                    <a href="articles/cravot-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">22 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/dyucycle-cycling-styling.html">DYU e-bikes: folding, mini or all-terrain?</a></h3>
+                    <p>DYU lists seven e-bikes from €250 to €899. How to choose between a 14-inch folder, a 20-inch folder and the all-terrain M20, and what the page leaves </p>
+                    <a href="articles/dyucycle-cycling-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">20 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/dyucycle-cycling-styling-2.html">DYU UK Black Friday: what the crossed-out prices mean</a></h3>
+                    <p>Three DYU UK models carry a higher reference price: £359 against £549, £499 against £799, £799 against £1,399. Which savings are real, where to look t</p>
+                    <a href="articles/dyucycle-cycling-styling-2.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">18 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/dyucycle-cycling-styling-3.html">DYU USA: a BMX, a wagon and three folders</a></h3>
+                    <p>The DYU US range includes an electric wagon with a 772 lb load rating. What each shape is for, what the specs say, and how 24-month 0% APR changes it.</p>
+                    <a href="articles/dyucycle-cycling-styling-3.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">16 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/endnote-software-styling-2.html">EndNote has no price on its front page. Start here instead</a></h3>
+                    <p>EndNote routes individuals, universities and government teams through three different doors, and the home page shows no price. How to pick the right o</p>
+                    <a href="articles/endnote-software-styling-2.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">14 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/endurance-store-fashion-styling.html">Route ou trail : composer son quiver chez Endurance Store</a></h3>
+                    <p>Chaussures de route et de trail, de 150 € à 250 € : comment lire le catalogue d'Endurance Store, quels modèles pour quel usage et où placer son budget</p>
+                    <a href="articles/endurance-store-fashion-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">12 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/fytoo-eyewear-styling.html">Fytoo: Build a Two-Pair Rotation Instead of One Pair</a></h3>
+                    <p>Why a second pair costs less than it looks, how the free-shipping threshold changes the basket, and what the 30-day window really covers.</p>
+                    <a href="articles/fytoo-eyewear-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">10 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/g-star-lifestyle-styling.html">G-Star Raw Denim: Sizing Your First Pair Without Regret</a></h3>
+                    <p>What raw denim does in the first month, how the five fits differ, and which pair to buy first if you have never worn unwashed jeans.</p>
+                    <a href="articles/g-star-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">8 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/gusto-lifestyle-styling.html">Gusto: When Payroll Deserves to Leave the Spreadsheet</a></h3>
+                    <p>The signals that a homemade payroll has stopped working, the files to assemble before switching, and how to compare tiers without being sold the top o</p>
+                    <a href="articles/gusto-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">6 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/cn-fashion-styling.html">ITESHOP: how to shop a multi-brand store without guessing</a></h3>
+                    <p>A checklist for a store you have not ordered from: read the sizing chart, the return window and the stock status on the site itself before you commit.</p>
+                    <a href="articles/cn-fashion-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">4 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/jinchanhome-home-styling.html">Curtains by Room: What to Buy First at Jinchan Home</a></h3>
+                    <p>Floral linen-blend pairs sit in a narrow $67–$76 band here, so the decision is not price. A room-by-room order for curtains, valances, shower curtains</p>
+                    <a href="articles/jinchanhome-home-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">2 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/kettler-lifestyle-styling.html">Kettler Garden Sets: Buy the Cover With the Sofa</a></h3>
+                    <p>A £1,799 lounge set and a £40 cover belong in the same order. How to size a Kettler dining or corner set, and why the model-specific cover decides the</p>
+                    <a href="articles/kettler-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">30 Sep 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/klook-travel-styling.html">Klook 欧洲站：多国行程的先后顺序，比票价更影响体验</a></h3>
+                    <p>多国欧洲行程怎么排：火车还是飞机、跨境票怎么用、货币与语言设置、住宿与门票的绑定，以及哪些票该早订、哪些可以落地之后再买。</p>
+                    <a href="articles/klook-travel-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">28 Sep 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/klook-travel-styling-2.html">Klook Hong Kong: Booking a Compact City Without Collisions</a></h3>
+                    <p>In a city where everything is twenty minutes apart, the risk is not distance but overlap. How to sequence Hong Kong tickets, passes and timed entries </p>
+                    <a href="articles/klook-travel-styling-2.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">1 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/lg-lifestyle-styling.html">LG 家电换新指南：厨房、洗衣、影音、电脑、清洁与空调五条线，先换哪一件最划算？</a></h3>
+                    <p>LG 官网把品类分成厨房、洗衣、影音、电脑与清洁空调五条线。这份指南按使用频率排出换新顺序，说明空净套装与指定滤网各 10% 折扣该怎么算，免费配送、14 天退货和专家咨询在什么情况下才值得用，以及大促期间哪些促销应该直接跳过，看完再下单。</p>
+                    <a href="articles/lg-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">1 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/lg-lifestyle-styling-2.html">LG Singapore: Shopping the Deals Page Room by Room</a></h3>
+                    <p>LG Singapore groups its deals by room rather than by product, so the order you shop the six sections in decides what the final basket costs.</p>
+                    <a href="articles/lg-lifestyle-styling-2.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">1 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/lg-lifestyle-styling-3.html">LG ไทย: จัดงบก้อนเดียวให้ครบทั้งบ้านอย่างมีลำดับ</a></h3>
+                    <p>มีงบก้อนเดียวแต่ต้องซื้อหลายอย่าง วิธีที่ได้ผลคือแบ่งงบเป็นสามก้อนตามห้อง แล้วใช้คำแนะนำฟรีของ LG กับเงื่อนไขส่งฟรีช่วยตัดสินใจ</p>
+                    <a href="articles/lg-lifestyle-styling-3.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">20 Sep 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/miofive-lifestyle-styling.html">Miofive dash cams: buy the install, not the camera</a></h3>
+                    <p>Three S1 dash cams with the camera prices held back and every accessory priced: which Miofive extras change how the footage turns out.</p>
+                    <a href="articles/miofive-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">18 Sep 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/misfitsmarket-lifestyle-styling.html">Misfits Market: building a first grocery box that lasts</a></h3>
+                    <p>Commitment-free organic grocery delivery sounds simple until the first order rots. How to split produce, pasta and small-maker finds across a week.</p>
+                    <a href="articles/misfitsmarket-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">16 Sep 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/mpb-lifestyle-styling.html">MPB: buy, sell or trade is three different decisions</a></h3>
+                    <p>The page offers three routes into the same catalogue: buy a listed item, sell your own, or trade it against a purchase. Choosing the right one is the </p>
+                    <a href="articles/mpb-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">14 Sep 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/normakamali-lifestyle-styling.html">Norma Kamali: two gowns, one name, a $160 gap</a></h3>
+                    <p>The Diana Gown is listed at $140 and the strapless version at $300. How to read the price ladder of the label before you buy a single piece.</p>
+                    <a href="articles/normakamali-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">12 Sep 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/northsails-sportswear-styling-2.html">North Sails : le panier se calcule en deux moitiés</a></h3>
+                    <p>Jusqu'à 30 % sur l'apparel, 10 % fermes sur les One Design Sails : pourquoi ces deux chiffres ne se calculent pas dans le même panier.</p>
+                    <a href="articles/northsails-sportswear-styling-2.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">10 Sep 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/northsails-sportswear-styling-3.html">North Sails: cuándo comprar velas y cuándo ropa</a></h3>
+                    <p>Las velas One Design tienen un 10% fijo y envío gratis; la ropa, hasta un 30%. Por qué son dos compras distintas y en qué orden hacerlas.</p>
+                    <a href="articles/northsails-sportswear-styling-3.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">8 Sep 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/northsails-sportswear-styling-4.html">North Sails: da dove entrare nel sito, in che ordine</a></h3>
+                    <p>Tre mondi, due blocchi trending e un selettore di paese: come orientarsi nella home di North Sails senza comprare la vetrina sbagliata.</p>
+                    <a href="articles/northsails-sportswear-styling-4.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">6 Sep 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/northsails-sportswear-styling-5.html">North Sails UK: what to buy first for a sailing winter</a></h3>
+                    <p>Apparel, sailing gear and One Design sails sit in one sale but behave differently. A buying order for a UK winter, from outer layer to sail.</p>
+                    <a href="articles/northsails-sportswear-styling-5.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">4 Sep 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/global-lifestyle-styling.html">Olive Young グローバル版の買い方：通貨・配送先・セット・クーポンの順番</a></h3>
+                    <p>global.oliveyoung.comで失敗しないための実践ガイド。配送先と通貨の設定を先に決め、セットと単品を選び分け、4日間フラッシュセールとアプリ配布の15ドルOFFクーポンをどう使い分けるかを、実際の商品と価格を例に整理します。</p>
+                    <a href="articles/global-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">1 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/philips-lifestyle-styling.html">Philips Österreich: Welches Gerät zuerst, und was der Preis verschweigt</a></h3>
+                    <p>Zahnbürste, Rasierer, Lumea oder Milchpumpe: wie Sie bei Philips.at nach Nutzungshäufigkeit kaufen, Versandkosten sparen und die Rückgabe nutzen.</p>
+                    <a href="articles/philips-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">1 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/philips-lifestyle-styling-2.html">Philips.at: Bad, Schlafzimmer, Küche – in welcher Reihenfolge kaufen</a></h3>
+                    <p>Zahnbürste, Lumea und Haushaltsgeräte bei Philips Österreich: welche Reihenfolge sich rechnet, was 45 Tage Rückgabe und 40 Euro Versandgrenze bedeuten</p>
+                    <a href="articles/philips-lifestyle-styling-2.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">1 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/philips-lifestyle-styling-3.html">Philips.ch: 60 Tage Rückgabe als eigentliches Kaufargument</a></h3>
+                    <p>Philips Schweiz ohne Preise auf der Startseite, aber mit 60 Tagen Rückgabe und Versand ab 40 CHF: warum das Rückgabefenster die Auswahl entscheidet.</p>
+                    <a href="articles/philips-lifestyle-styling-3.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">1 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/philips-lifestyle-styling-4.html">Philips.de: zwei Jahre Garantie und was danach wirklich kostet</a></h3>
+                    <p>Philips Deutschland mit 2 Jahren Garantie, 45 Tagen Rückgabe und Versand ab 40 Euro: welche Folgekosten bei Zahnbürste, Lumea und Milchpumpe zählen.</p>
+                    <a href="articles/philips-lifestyle-styling-4.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">1 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/philips-lifestyle-styling-5.html">Philips España: la afeitadora primero y el 40 % después</a></h3>
+                    <p>Cómo comprar en philips.es sin dejarse llevar por el descuento: la afeitadora i9000 con SkinIQ Pro, el DiamondClean y lo que la página no dice.</p>
+                    <a href="articles/philips-lifestyle-styling-5.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">1 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/philips-lifestyle-styling-6.html">Prima la lista: come non spendere troppo su philips.it</a></h3>
+                    <p>Una lista scritta prima del Black Friday vale più di qualsiasi sconto: cosa chiedere alla pagina, dove sta la garanzia legale e perché il 40% non è un</p>
+                    <a href="articles/philips-lifestyle-styling-6.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">1 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/philips-lifestyle-styling-7.html">Philips Sweden: 100 kronor, 40 percent and what is left out</a></h3>
+                    <p>The Swedish Philips store is the leanest of the group: 100 kr off a first order, up to 40% on household products, Klarna, and no shipping or return te</p>
+                    <a href="articles/philips-lifestyle-styling-7.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">1 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/philips-lifestyle-styling-8.html">Philips UK: the 45-day window beats the Black Friday discount</a></h3>
+                    <p>Philips.co.uk combines a 45-day return with a two-year warranty and £10 off a first order: how to use the window, the £47.99 entry price and a type G </p>
+                    <a href="articles/philips-lifestyle-styling-8.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">17 Aug 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/polkaudio-lifestyle-styling.html">Polk Audio sound bars: build the system in the right order</a></h3>
+                    <p>A sound bar is a system, not a single box: how to sequence bar, subwoofer and rears, what the Magnifi 20% offer covers, and why the 30-day trial matte</p>
+                    <a href="articles/polkaudio-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">15 Aug 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/reebok-footwear-styling.html">ريبوك الإمارات: اقرأ الخصم الحقيقي قبل أن تدفع</a></h3>
+                    <p>كيف تفرّق في متجر ريبوك الإمارات بين خصم 58٪ على Club C 85 وسعر كامل على Nano X5 Edge، وكيف تصل سلة التسوق إلى حد التوصيل المجاني.</p>
+                    <a href="articles/reebok-footwear-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">13 Aug 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/scarletdarkness-automotive-styling.html">Scarlet Darkness: buying a corset dress by its bones</a></h3>
+                    <p>Boning, lacing and the discount tiers that actually save money: how to choose a corset dress at Scarlet Darkness without guessing your size twice.</p>
+                    <a href="articles/scarletdarkness-automotive-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">11 Aug 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/sodastream-lifestyle-styling.html">Sodastream Italia: scegliere il gasatore giusto senza pagare due volte</a></h3>
+                    <p>I gasatori in pagina vanno da 49,90 € a 169,90 €, ma il prezzo vero è la ricarica. Come leggere Value Pack, MegaPack e le famiglie Terra, Duo e Fresh.</p>
+                    <a href="articles/sodastream-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">9 Aug 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/splits59-sportswear-styling.html">Splits59: Airweight, Supplex or French Terry — choose the fabric first</a></h3>
+                    <p>Splits59 sells the same legging in three fabrics at three prices: how to tell Airweight from Supplex and French Terry, and how to read the sale tiles.</p>
+                    <a href="articles/splits59-sportswear-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">7 Aug 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/xtool-lifestyle-styling.html">Choosing a first xTool machine: start from the material, not the model</a></h3>
+                    <p>How to pick a first xTool laser or printer: which machine suits which material, why the fire safety set belongs in the same order, and how the demo wo</p>
+                    <a href="articles/xtool-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">5 Aug 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/yoek-lifestyle-styling.html">Yoek : composer une garde-robe avec la famille dolce</a></h3>
+                    <p>Comment acheter chez Yoek sans se tromper : le pantalon large à 100 €, la veste longue à 150 €, les volumes à choisir et les pièces à laisser en rayon</p>
+                    <a href="articles/yoek-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">3 Aug 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/zgallerie-lifestyle-styling.html">Z Gallerie: pick the anchor piece before the preview ends</a></h3>
+                    <p>How to buy a Z Gallerie room in the right order: sectional first, dining table second, decor last, with the prices the Black Friday preview is showing</p>
+                    <a href="articles/zgallerie-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">11 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/alexanderwang-lifestyle-styling-3.html">Alexander Wang は「丈」で選ぶ：価格表を読み替える買い方と着回しの順番</a></h3>
+                    <p>アレクサンダー・ワンの一覧を丈で三つに分けると、買う順番が見えてきます。クロップ丈の仕立て、ドレープ、一着完結の価格帯と、日本から注文する前に確認したい地域設定まで整理します。クロップ丈が最も高く、デニムが最も働く理由も含めて、最初の一着から順に説明します。</p>
+                    <a href="articles/alexanderwang-lifestyle-styling-3.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">9 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/alexanderwang-lifestyle-styling-4.html">Alexander Wang for Korea: Let the Crystal Belt Loop Sort the Range</a></h3>
+                    <p>The crystal belt loop is the index to this store. How the hardware groups the tailoring, denim and evening pieces, and what a five-day rotation actual</p>
+                    <a href="articles/alexanderwang-lifestyle-styling-4.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">15 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/adidas-footwear-styling.html">adidas Philippines: Picking the Right Adizero Pair</a></h3>
+                    <p>A practical guide to adidas Philippines: race-day Adizero picks, the SL 72 Pro lifestyle shelf, the peso price ladder, and what to skip on a first ord</p>
+                    <a href="articles/adidas-footwear-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">13 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/alexanderwang-lifestyle-styling.html">Alexander Wang Canada: Sets, Singles and the Cost of Each Bet</a></h3>
+                    <p>The crystal beltloop pieces form a set; the blazer dress and pre-styled mini are single bets. What each approach costs and how to choose between them.</p>
+                    <a href="articles/alexanderwang-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">7 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/alexanderwang-lifestyle-styling-2.html">Alexander Wang: How Short, How Wide, How Much Crystal</a></h3>
+                    <p>Every Alexander Wang piece is a combination of three dials: hem length, volume and hardware. How to set them in the right order, and what each move co</p>
+                    <a href="articles/alexanderwang-lifestyle-styling-2.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">5 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/alldatadiy-automotive-styling.html">ALLDATA DIY: Picking a Plan Length That Fits the Job</a></h3>
+                    <p>A practical look at ALLDATA DIY plans: the one-month, one-year and three-year options, what the 30,000-vehicle library includes, and when it pays off.</p>
+                    <a href="articles/alldatadiy-automotive-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">3 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/alleven-lifestyle-styling.html">Alleven: Read the Shelf as a Stack, Not a Category</a></h3>
+                    <p>Alleven splits into treatment, preparation and colour. How the layers stack, where the $100 free-shipping line falls, and what to add when a discount </p>
+                    <a href="articles/alleven-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">1 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/amnutrition-supplements-styling.html">AM Nutrition : quelle whey choisir entre Essential, Isolate et Clear</a></h3>
+                    <p>Whey Essential à 22,90 €, Clear Whey à 34,90 €, Isolate à 42,90 € : comment choisir chez AM Nutrition, quels formats sont rentables et quoi éviter.</p>
+                    <a href="articles/amnutrition-supplements-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">30 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/deal-supplements-styling.html">Bioethanol fires: choose by room, clearance and safety</a></h3>
+                    <p>A bioethanol fire is bought for one room and one wall: how to size the output, check clearances, choose a burner and read delivery and return terms fi</p>
+                    <a href="articles/deal-supplements-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">28 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/bissell-au-styling.html">BISSELL Australia: Picking a Cleaner by Floor, Pet and Fabric</a></h3>
+                    <p>Match a BISSELL Australia machine to your floors, pets and upholstery: spot cleaners, CrossWave, PowerClean and HydroSteam, with listed prices and wha</p>
+                    <a href="articles/bissell-au-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">26 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/bruntworkwear-sportswear-styling.html">Brunt Work Boots: Settle the Toe Before the Model</a></h3>
+                    <p>Brunt's finder runs on three questions: toe, waterproofing, lining. Answer them in that order and the boot model picks itself out of a short lineup.</p>
+                    <a href="articles/bruntworkwear-sportswear-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">24 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/canvasback-bags-styling.html">Canvasback Cargo Liners: Order the Right Fit Before the Trip</a></h3>
+                    <p>Made to order in 2-3 weeks, cut for your make, model and year: how to choose coverage, add the bumper flap, and order before the dogs and gear go in.</p>
+                    <a href="articles/canvasback-bags-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">22 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/casadei-lifestyle-styling.html">Casadei: scegliere lo stivale e il tacco giusto per l'occasione</a></h3>
+                    <p>Sopra il ginocchio, al polpaccio o pump: come orientarsi tra Blade, Nadja e Mammouth, leggere i mezzi numeri e valutare la selezione in saldo.</p>
+                    <a href="articles/casadei-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">20 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/champion-direct-sportswear-styling.html">Champion Direct : acheter l'outillage pro au bon moment</a></h3>
+                    <p>Prix HT, stock, compte pro et opérations datées : comment comparer les offres atelier, EPI et énergie avant d'équiper un chantier ou un atelier.</p>
+                    <a href="articles/champion-direct-sportswear-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">18 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/deepdiscount-lifestyle-styling.html">DeepDiscount: Shopping Box Sets, Labels and the $25 Threshold</a></h3>
+                    <p>How to shop DeepDiscount: box sets against single titles, complete seasons priced side by side, label editions, vinyl, and the $25 free-shipping line.</p>
+                    <a href="articles/deepdiscount-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">16 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/direct-running-sportswear-styling.html">Direct Running : route, trail et textile, dans quel ordre</a></h3>
+                    <p>Chaussures de route ou de trail, textile de pluie, code EXTRA et livraison offerte : comment composer un premier équipement chez Direct Running.</p>
+                    <a href="articles/direct-running-sportswear-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">14 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/eataly-lifestyle-styling.html">Eataly: shop online, collect locally, or go?</a></h3>
+                    <p>Eataly splits into Shop Online, Local Delivery, Stores, Restaurants, Classes and Events. Which route to use for a gift, a dinner or a Thanksgiving ord</p>
+                    <a href="articles/eataly-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">12 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/endnote-software-styling.html">EndNote: six features, two very different buyers</a></h3>
+                    <p>EndNote sells reference management to individuals, universities and government teams. Which of its six features to test first, and which buying route </p>
+                    <a href="articles/endnote-software-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">10 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/ethika-sportswear-styling.html">Ethika: Buying Underwear by Fit, Not by Print</a></h3>
+                    <p>How to shop Ethika without guessing: the four men's fits and the Fit Kit, socks by activity, tees and hoodies, and how the sale rail and 20% code comb</p>
+                    <a href="articles/ethika-sportswear-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">1 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/f-secure-software-styling.html">F-Secure: valitse yksi pilari, älä koko pakettia</a></h3>
+                    <p>F-Securen tuotevalikoima kolmen pilarin kautta: mitä Total, Internet Security, VPN, ID Protection ja Scam Protection maksavat ja milloin yhdistelmä on</p>
+                    <a href="articles/f-secure-software-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">6 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/hampdenclothing-fashion-styling.html">Hampden: one boutique, eleven dresses, one edit</a></h3>
+                    <p>Lemlem, Alemais, Staud, Max Mara and more at Hampden, from $245 to $895. How to shop a multi-label dress floor without buying by brand name.</p>
+                    <a href="articles/hampdenclothing-fashion-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">4 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/hollyskin-beauty-styling.html">HOLLYSKIN: як скласти догляд, а не купити три кислоти</a></h3>
+                    <p>Кислотна сироватка, Calamine, Axillait і SPF 50 від HOLLYSKIN: у якому порядку ставити засоби й чого не купувати першим, ціни від 322 грн.</p>
+                    <a href="articles/hollyskin-beauty-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">2 Oct 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/infobus-travel-styling.html">INFOBUS: как выбрать автобус или поезд и не переплатить</a></h3>
+                    <p>Практический разбор покупки билета на INFOBUS: как сравнивать автобус и поезд, зачем читать отзывы о перевозчиках и что проверить до оплаты.</p>
+                    <a href="articles/infobus-travel-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">30 Sep 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/instasmile-beauty-styling.html">Instasmile: Choose the Arches Before You Choose the Shade</a></h3>
+                    <p>How to buy Instasmile snap-on veneers: top or bottom versus both arches, why the impression kit decides the fit, and what the warranty and free shippi</p>
+                    <a href="articles/instasmile-beauty-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">28 Sep 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/itmag-lifestyle-styling.html">Itmag: як купувати техніку й добавки в одному каталозі</a></h3>
+                    <p>Як не помилитися в змішаному каталозі Itmag: навіщо звіряти артикул техніки, коли добавки варто брати і що перевіряти до оплати.</p>
+                    <a href="articles/itmag-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">26 Sep 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/jinsoon-lifestyle-styling.html">JINsoon: Four Clay Shades and a $2 Shipping Gap</a></h3>
+                    <p>How to build a small JINsoon order: the four clay shades, the trio that beats three singles, the treatment layer, and why one $18 bottle misses free s</p>
+                    <a href="articles/jinsoon-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">24 Sep 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/kassatex-home-styling.html">Kassatex Towels, Robes and Gift Sets: A Buying Order</a></h3>
+                    <p>Which Kassatex towels, robes and gift sets are worth it, what the prices actually buy, and the guest-room formula that works at $100 and up.</p>
+                    <a href="articles/kassatex-home-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">22 Sep 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/keds-footwear-styling.html">Keds: Reaching the $100 Tier Without Overbuying</a></h3>
+                    <p>Keds' GIFTMORE code steps up at $25, $50 and $100, and the effective rate climbs with each tier. Which lines to pair, and where the exclusions bite.</p>
+                    <a href="articles/keds-footwear-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">20 Sep 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/keepersecurity-software-styling.html">Keeper Security: Vault First or PAM First?</a></h3>
+                    <p>Keeper sells password management, KeeperPAM, Secrets Manager and self-managed Keeper. Decide by identity type, then let the certification list filter </p>
+                    <a href="articles/keepersecurity-software-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">18 Sep 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/keywestaloe-supplements-styling.html">Key West Aloe: The After-Sun Routine Worth Building Around</a></h3>
+                    <p>A practical order for shopping Key West Aloe: what Save A Tan actually won, which facial products to pair, and where the minis and sets fit.</p>
+                    <a href="articles/keywestaloe-supplements-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">1 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/kobo-lifestyle-styling.html">Kobo eReaders: The Ladder Is Not a Straight Line</a></h3>
+                    <p>Kobo's five eReaders run from $159.99 to $269.99 and the cheapest is not the smallest. Read the price ladder before the colour screen decides for you.</p>
+                    <a href="articles/kobo-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">14 Sep 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/lahomedecor-home-styling.html">Lahome Washable Rugs: Choosing Pattern, Size and Room</a></h3>
+                    <p>How to pick a Lahome washable rug: pattern intensity by room, the sizes that actually fit, what the sale prices buy, and two rugs to avoid first.</p>
+                    <a href="articles/lahomedecor-home-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">12 Sep 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/lancome-beauty-styling.html">Lancôme Polska: Black Friday -40% bez zbędnego koszyka</a></h3>
+                    <p>Rabat do -40% na wszystko kusi, ale najlepiej działa na to, co już znasz. Refille, zestawy i progi 399/499 zł — jak poukładać jedno zamówienie w Black</p>
+                    <a href="articles/lancome-beauty-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">10 Sep 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/merrell-footwear-styling.html">Merrell winter boots for a Canadian city</a></h3>
+                    <p>Snow grip, thermal linings and GORE-TEX: which Merrell boot suits deep snow, which suits icy pavements, and which is only for the trail.</p>
+                    <a href="articles/merrell-footwear-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">8 Sep 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/merrell-footwear-styling-2.html">Merrell: trail shoe or town shoe, not both</a></h3>
+                    <p>One boot for wet trails, one for the school run, and a sale that cuts up to 40 per cent. How to split a Merrell order so each pair does one job.</p>
+                    <a href="articles/merrell-footwear-styling-2.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">6 Sep 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/miliboo-beauty-styling.html">Miliboo : la livraison décide de la commande</a></h3>
+                    <p>Livraison gratuite mais au rez-de-chaussée, expédition en 24/72h et 10 % dès 200 € avec le code BLACK. Comment préparer une commande de meuble.</p>
+                    <a href="articles/miliboo-beauty-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">4 Sep 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/newbalance-footwear-styling.html">New Balance السعودية: أين الخصم الحقيقي بين 9060 و327</a></h3>
+                    <p>في متجر New Balance السعودية تتفاوت نسب الخصم بين 30% و62%. كيف تختار بين 9060 و1080 و327 و574، ومتى يستحق المقاس الكبير الانتظار.</p>
+                    <a href="articles/newbalance-footwear-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">2 Sep 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/northsails-sportswear-styling.html">North Sails DACH: Segel und Apparel folgen zwei Regeln</a></h3>
+                    <p>Ein Shop, zwei Geschäfte: bis 30 % auf Apparel, 10 % auf One Design Segel. Wie du in Deutschland, Österreich und der Schweiz richtig auswählst.</p>
+                    <a href="articles/northsails-sportswear-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">31 Aug 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/petstock-pet-styling.html">Petstock: Buy Food and Parasite Control by Weight, Not by Sale</a></h3>
+                    <p>A practical Petstock guide: reading weight bands on parasite chews, choosing a dry food brand, and using Autoship, Click &amp; Collect and the price guara</p>
+                    <a href="articles/petstock-pet-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">29 Aug 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/pond-planet-home-styling.html">Pond Planet: The Order to Buy Pond Gear in, and Why</a></h3>
+                    <p>Buy pond kit in the right order: volume first, then filtration and UV, then treatments and food. What Pond Planet's range and £49 threshold mean.</p>
+                    <a href="articles/pond-planet-home-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">27 Aug 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/relxnow-services-styling.html">RELX UK: Choosing a Device, Then the Right Pods</a></h3>
+                    <p>RELX's four devices, the 18mg/ml pod range and the running-cost maths, plus how the £39 shipping threshold, rewards and autoship actually work.</p>
+                    <a href="articles/relxnow-services-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">25 Aug 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/revo-sunglasses-styling.html">Revo Sunglasses: Lens, Frame and Face, in That Order</a></h3>
+                    <p>Fourteen pairs from $199 to $369, nine within $30 of each other. What the price bands do not tell you, how to size a frame, and when Care+ beats a spa</p>
+                    <a href="articles/revo-sunglasses-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">23 Aug 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/saucony-footwear-styling.html">Saucony: Pick the Rotation Slot, Not the Model Number</a></h3>
+                    <p>Daily trainer, tempo, race or max cushion: how Saucony's Endorphin line splits by plate and feel, and where the 25% code changes the maths on a $175 s</p>
+                    <a href="articles/saucony-footwear-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">21 Aug 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/scalextric-toys-styling.html">Scalextric UK: pick the right slot car set first</a></h3>
+                    <p>Which Scalextric set to buy in the UK: the £109.99 to £279.99 range compared, why the ARC AIR EU plug matters, and when a twin car set beats a full la</p>
+                    <a href="articles/scalextric-toys-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">19 Aug 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/selfridges-lifestyle-styling.html">Selfridges gifts: what the “exclusive” label is really worth</a></h3>
+                    <p>A $9.50 chocolate bar next to a $2,980 necklace: how to read Selfridges gift pricing, the exclusive label and the sets that quote a “worth” figure.</p>
+                    <a href="articles/selfridges-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">17 Aug 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/shefit-sportswear-styling.html">Shefit sports bras: match support to the workout</a></h3>
+                    <p>Shefit bras by support level and price — Flex at $69, Boss Longline at $54, Lounge at $34 — with the zip, cinch and lift adjustments explained before </p>
+                    <a href="articles/shefit-sportswear-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">15 Aug 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/shopfavoritedaughter-fashion-styling.html">Favorite Daughter: buying The Major as one suit</a></h3>
+                    <p>The Major jacket and pant bought as a suit: matching two sizes, what the Cameron coat adds, and how 25% off and the $250 shipping line change the math</p>
+                    <a href="articles/shopfavoritedaughter-fashion-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">13 Aug 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/simonmillerusa-sportswear-styling.html">Simon Miller: build one look, not five separate purchases</a></h3>
+                    <p>The Simon Miller homepage sells an outfit, not a grid. How to read the embellished coat, the taffeta skirt and the tassel bags before buying any of th</p>
+                    <a href="articles/simonmillerusa-sportswear-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">11 Aug 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/sixityauto-automotive-styling.html">Sixity Auto: how to order the part that actually fits your car</a></h3>
+                    <p>Sixity Auto promises a fitment guarantee and fast dispatch from three US warehouses: how to use the vehicle selector, pick a house brand or OEM, and b</p>
+                    <a href="articles/sixityauto-automotive-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">9 Aug 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/love-pet-styling.html">Spot pet insurance: what the three buckets cover</a></h3>
+                    <p>Illness, accidents and optional preventive care: how a Spot plan is built, what it reimburses, and which rules decide whether the policy is worth its </p>
+                    <a href="articles/love-pet-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">7 Aug 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/statelinetack-lifestyle-styling.html">State Line Tack: What to Buy First for a Horse</a></h3>
+                    <p>Blankets, boots, helmets and stall gear: which categories to buy first, what the listed prices look like, and how rewards and returns actually work.</p>
+                    <a href="articles/statelinetack-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">5 Aug 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/thebodyshop-beauty-styling.html">The Body Shop: building a $75 holiday basket</a></h3>
+                    <p>Free shipping starts at $75, collections cost $40 or $65, limited editions run from $6 to $23: how to reach the threshold without a filler.</p>
+                    <a href="articles/thebodyshop-beauty-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">3 Aug 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/totallywicked-eliquid-drinks-styling.html">Totally Wicked: Pods, Kits and E-Liquid, in That Order</a></h3>
+                    <p>How to shop Totally Wicked without buying three devices: pods first, kits second, 10ml e-liquid last, plus where the NOV15 code and free UK delivery a</p>
+                    <a href="articles/totallywicked-eliquid-drinks-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">1 Aug 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/uriage-beauty-styling.html">Uriage : trois produits suffisent pour commencer</a></h3>
+                    <p>Eau thermale, crème d'eau, soin ciblé : quel ordre suivre chez Uriage, comment fonctionne l'offre Xemose C8+ et pourquoi le seuil de 49 € décide du pa</p>
+                    <a href="articles/uriage-beauty-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">30 Jul 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/velvet-tees-lifestyle-styling.html">Velvet Tees: Which Tee Earns Its Price Per Wear</a></h3>
+                    <p>Velvet by Graham &amp; Spencer prices tees from $67 to $145. Work out which rung you actually wear, then use the $250 free-shipping line to finish the bag</p>
+                    <a href="articles/velvet-tees-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">28 Jul 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/versedskin-beauty-styling.html">Versed Skin: A Starter Bag That Clears the $40 Line</a></h3>
+                    <p>Free shipping starts at $40 and the new gel cleanser costs exactly that. Build a first Versed bag around three jobs instead of the whole bestseller sh</p>
+                    <a href="articles/versedskin-beauty-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">26 Jul 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/welzo-lifestyle-styling.html">Welzo: Tests First, Supplements Second, Devices Last</a></h3>
+                    <p>Welzo sells blood tests, supplements and red-light devices under one sale. Spend in that order, and the 20% and 30% lines stop being confusing.</p>
+                    <a href="articles/welzo-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">24 Jul 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/youprice-lifestyle-styling.html">Comparer une offre d'énergie: les clauses qui comptent</a></h3>
+                    <p>Prix du kWh, abonnement, durée et frais: comment lire une fiche tarifaire, estimer la bonne puissance et éviter les options payées pour rien.</p>
+                    <a href="articles/youprice-lifestyle-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">1 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/desigual-italia-styling.html">Desigual: quanta fantasia accanto ai basici, per occasione</a></h3>
+                    <p>Quanta stampa e quanti capi a tinta unita servono per un outfit che funziona: come scegliere la fantasia per occasione, cosa abbinare e cosa evitare.</p>
+                    <a href="articles/desigual-italia-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">13 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/felina-lingerie-styling.html">Felina: Pick the Cup, Then Pick the Cut for the Occasion</a></h3>
+                    <p>Felina covers bras to 44H and underwear to 3X, so size is rarely the problem. How to choose by occasion: T-shirt bra, convertible, cotton packs, lace.</p>
+                    <a href="articles/felina-lingerie-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">11 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/victoriassecret-styling.html">Victoria's Secret UAE: Read the Band and the Cup First</a></h3>
+                    <p>The band is a circumference and the cup is a difference. Measure both, convert with sister sizes, then use free delivery over AED 199 and free returns</p>
+                    <a href="articles/victoriassecret-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">13 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/lysse-leggings-styling.html">Lyssé: How to Choose by Fabric Weight and Silhouette, Not Price</a></h3>
+                    <p>Which Lyssé pieces to buy first, how weight and volume decide season and occasion, and why one embellished piece per outfit is the rule.</p>
+                    <a href="articles/lysse-leggings-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">10 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/emergent-sh-styling.html">Emergent: The Shortest Path From Idea to Working Prototype</a></h3>
+                    <p>How to use Emergent (app.emergent.sh) without wasting the free start: one screen, one prompt, four claims to verify, and the checks that prove it work</p>
+                    <a href="articles/emergent-sh-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">9 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/bus-online-ticket-styling.html">Cross-Border Bus and Ferry Tickets: How to Choose the Route and the Time Slot</a></h3>
+                    <p>A practical guide to picking a departure that survives the border: which mode fits the corridor, how to read a cross-border timetable, and which booking details decide the price on</p>
+                    <a href="articles/bus-online-ticket-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">7 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/nofly-store-styling.html">Moustiquaires et accessoires : dans quel ordre acheter pour la maison</a></h3>
+                    <p>Mesurer, choisir l'encombrement, puis seulement le modèle : l'ordre d'achat d'une moustiquaire sur mesure chez NoFlyStore, avec les modèles et les prix affichés en vitrine.</p>
+                    <a href="articles/nofly-store-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">5 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/vix-swimwear-styling.html">ViX Paula Hermanny: Match the Swimsuit to the Trip, Not the Trend</a></h3>
+                    <p>ViX files its resort swimwear by setting and coverage rather than by trend. How to pick a bikini top shape, choose a bottom off the coverage ladder, and layer the dress that finish</p>
+                    <a href="articles/vix-swimwear-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">3 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/vitality-store-styling.html">Shop Vitality: Read the Compression Tier, Then Build the Set</a></h3>
+                    <p>Vitality sells its training kit by compression level rather than by size number. What the low, medium-low and medium-high lines are for, how to pair a bra with a bottom, and what t</p>
+                    <a href="articles/vitality-store-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">1 Nov 2026</span></div>
+                <div class="body">
+                    <h3><a href="articles/alexanderwang-styling.html">Alexander Wang: Read the Silhouette, Then Decide the Occasion</a></h3>
+                    <p>Alexander Wang sells shape before it sells price. How the cropped, draped and oversized pieces divide between day, commute and night, and which ones cross all three.</p>
+                    <a href="articles/alexanderwang-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">%d / 10</span></div>
+                <div class="body">
+                    <h3><a href="articles/chow-sang-sang-jewellery-styling.html">周生生官方網店選購指南：黃金、鑽飾與三個必看系列</a></h3>
+                    <p>999 黃金與 18K 金的分工、文化祝福與 Charme 等系列、鑽飾的切工與鑲嵌取捨，以及第一次下單該買什麼。</p>
+                    <a href="articles/chow-sang-sang-jewellery-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="top"><span class="cat">Reality Check</span><span class="date">%d / 10</span></div>
+                <div class="body">
+                    <h3><a href="articles/saucony-running-styling.html">Saucony: Which Endorphin and Triumph Model You Actually Need</a></h3>
+                    <p>Endorphin Speed 6 at $180, Pro 5 at $240, Triumph 24 at $170 and last season's Speed 5 at $129.95.</p>
+                    <a href="articles/saucony-running-styling.html" class="go">Read it</a>
+                </div>
+            </article>
+
+            <article class="post">
+                <div class="top"><span class="cat">Denim &amp; Outerwear</span><span class="date">10 / 10</span></div>
+                <div class="body">
+                    <h3><a href="articles/denim-jacket-louder-than-ever.html">The Denim Jacket Is Back, Louder Than Ever</a></h3>
+                    <p>Oversized, raw-hem and covered in patches. We wore five for a month to see which ones actually earn the look.</p>
+                    <a href="articles/denim-jacket-louder-than-ever.html" class="go">Read it</a>
+                </div>
+            </article>
+            <article class="post">
+                <div class="top"><span class="cat">Sneakers</span><span class="date">10 / 10</span></div>
+                <div class="body">
+                    <h3><a href="articles/chunky-sneakers-wear-or-not.html">Chunky Sneakers: Wear Them or Don't</a></h3>
+                    <p>The divisive thick sole, tested for comfort, grip and whether it truly goes with everything.</p>
+                    <a href="articles/chunky-sneakers-wear-or-not.html" class="go">Read it</a>
+                </div>
+            </article>
+            <article class="post">
+                <div class="top"><span class="cat">Beauty</span><span class="date">10 / 10</span></div>
+                <div class="body">
+                    <h3><a href="articles/bold-lip-colour-lasts.html">Bold Lip Colour That Actually Lasts</a></h3>
+                    <p>Six reds and berries put through coffee, lunch and a night out. We found the ones that stay put.</p>
+                    <a href="articles/bold-lip-colour-lasts.html" class="go">Read it</a>
+                </div>
+            </article>
+            <article class="post">
+                <div class="top"><span class="cat">Thrift &amp; Finds</span><span class="date">10 / 10</span></div>
+                <div class="body">
+                    <h3><a href="articles/thrift-flipping-spot-real-gold.html">Thrift Flipping: How to Spot Real Gold</a></h3>
+                    <p>Hallmarks, weight and the tests that save you from a very expensive mistake at the charity shop.</p>
+                    <a href="articles/thrift-flipping-spot-real-gold.html" class="go">Read it</a>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <div class="container">
+        <div class="about">
+            <span class="tag">// The manifesto</span>
+            <h2 class="display">We buy everything. <span class="g">We wear it hard.</span> Then we tell you the truth.</h2>
+            <p>Verdant Zine is run by four people who refuse to feature anything we would not wear ourselves. No loaned samples that go back in the box, no paid placements, no scores for sale.</p>
+            <p>Some links earn us a small commission if you buy &mdash; it never changes a single word we write.</p>
+        </div>
+    </div>
+</section>
+
+<section style="padding-top:0;">
+    <div class="container">
+        <div class="stats">
+            <div class="stat"><div class="k">410</div><div class="l">Pieces worn</div></div>
+            <div class="stat"><div class="k">30 days</div><div class="l">Min. test per item</div></div>
+            <div class="stat"><div class="k">0%</div><div class="l">Sponsored</div></div>
+            <div class="stat"><div class="k">88K</div><div class="l">Monthly readers</div></div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <div class="sub">
+            <div>
+                <h2 class="display">Get the drop first.</h2>
+                <p>One email a week. New reviews, thrift finds and the odd strong opinion.</p>
+            </div>
+            <form class="sub-form">
+                <input type="email" placeholder="Your email">
+                <button type="submit">Sign up</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="#reads">Denim &amp; Outerwear</a>
+                    <a href="#reads">Sneakers</a>
+                    <a href="#reads">Beauty</a>
+                    <a href="#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="#home">Home</a>
+                    <a href="#reads">All Reviews</a>
+                    <a href="#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+        var t = document.querySelector(this.getAttribute('href'));
+        if(t){ e.preventDefault(); t.scrollIntoView({behavior:'smooth'}); }
+    });
+});
+</script>
+</body>
+</html>

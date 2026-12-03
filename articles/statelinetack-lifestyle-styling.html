@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>State Line Tack: What to Buy First for a Horse | Verdant Zine</title>
+    <meta name="description" content="Blankets, boots, helmets and stall gear: which categories to buy first, what the listed prices look like, and how rewards and returns actually work.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Lifestyle &nbsp;&middot;&nbsp; <time datetime="2026-08-07">7 Aug 2026</time></div>
+    <span class="chip">Lifestyle</span>
+    <h1 class="display">State Line Tack: What to Buy First for a Horse</h1>
+        <p>The first winter with a horse teaches you what a tack list is really for. Nobody warns you that the hay net tears on a Tuesday, that the bell boots disappear in mud, or that a turnout sheet gives up its waterproofing in the one week you cannot get to the barn. State Line Tack has been selling into that exact panic since 1980 — the site claims 500,000+ riders and calls itself horse people serving horse people for over 45 years — and the catalogue is organised around the emergencies rather than around the brands. Useful, and also how a first order becomes four. The order below keeps a horse comfortable and a bank balance intact.</p>
+        <h2>Buy in the Order Things Fail</h2>
+        <p>Work down from the horse's skin outward. First the layer that touches the coat: a sheet or turnout rug, because a wet horse in cold wind is the expensive problem. Then the legs, because boots and wraps are cheap and lameness is not. Then the head, because a helmet protects the rider and is the one item where a bargain is a false economy. Then the stall and the aisle: hay nets, forks, buckets, grooming kit. The popular categories follow roughly this logic — horse clothing, western tack, english tack, stable supplies, grooming, boots and wraps — and the trending aisle is where the small consumables live, which is also why the basket quietly grows there.</p>
+        <h2>Read the Denier Before the Picture</h2>
+        <p>Turnout rugs are sold on two numbers that matter more than the colour: the denier of the outer shell and the fill weight. A 1680D shell is a tough weave for a horse that leans on fences; lighter shells are for horses that do not. Fill decides the season — a medium-weight rug is the workhorse for a clipped horse in steady cold, a no-fill sheet is for wet autumn days and for layering. The listings show the spread plainly: a Tough1 Super Tough 1680D sheet with a snuggit neck at $87.99, down from $136.36, and an Amigo Bravo 12 Plus turnout in 250g medium at $252.95. Those two figures — 1680D and 250g — are what to write down first.</p>
+        <table>
+            <thead><tr><th>Item</th><th>Listed price</th><th>When it earns its place</th><th>Check first</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Shires Slow Feed Hay Net</td><td>From $10.99</td><td>A horse that bolts its feed</td><td>Mesh size</td></tr>
+            <tr>
+            <td>Shires ARMA Bell Boots</td><td>$21.99</td><td>Turnout and overreaching</td><td>The closure</td></tr>
+            <tr>
+            <td>IRH Equi-Pro II Helmet</td><td>$56.65, was $69.95</td><td>Every ride</td><td>Certification and fit</td></tr>
+            <tr>
+            <td>Dublin Ladies River Boots IV</td><td>$199.99</td><td>Wet yard work</td><td>Calf width</td></tr>
+            <tr>
+            <td>Tough1 1680D Sheet</td><td>$87.99, was $136.36</td><td>A destructive horse in rain</td><td>Neck style</td></tr>
+            <tr>
+            <td>Amigo Bravo 12 Plus, 250g</td><td>$252.95</td><td>A clipped horse in winter</td><td>Fill and shoulder</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=da62Xkbuxb2g41cORfn_bNzXn0VFeLnY9zXPUu1Fk6HSJD09_avUJ6bjW7JvCTVem6n3Ij3WbIrV9vyD_aygGqWWzCrRRyj4vX5LkICgw_c_c&new=https%3A%2F%2Fwww.statelinetack.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Statelinetack</a>.</p>
+        <p>The hay net is the cheapest line in that table and often the one that changes the most: a slow feed net turns a ten-minute bucket into an hour of picking, which is exactly what you want for a horse that bolts its feed. Start there before spending on the rug.</p>
+        <h2>The Helmet Is Not a Fashion Purchase</h2>
+        <p>The IRH Equi-Pro II Deluxe Schooling Helmet sits at $56.65 against a $69.95 list, which is a sensible daily helmet for lessons and hacking. But the only things that matter are whether it fits your head shape and carries the certification your discipline needs. Fit is a twenty-minute job: the helmet sits level, the harness tightens without pressure points, and a shake of the head does not move the shell. Fall on it and replace it, whatever it cost.</p>
+        <h2>Boots and Wraps Are the Cheap Insurance</h2>
+        <p>Bell boots at $21.99 are the least glamorous purchase on the site and the one that most reliably pays for itself, because they protect the heel from the hind shoe of the same horse. The rule is simple: boots for work, wraps for support and for the horse that lives out. Buy two pairs of whatever you choose, because the first pair will be wet when you need it. The same logic applies to grooming and stable supplies — a second hay net, a spare bucket, a spare fork.</p>
+        <ul>
+            <li>Measure the horse, not the rug label: chest to tail, plus the drop you want.</li>
+            <li>Write denier and fill on the rug's storage bag so next season is a glance.</li>
+            <li>Buy the helmet in person or with a returns plan; shape beats size.</li>
+            <li>Stock two hay nets and two pairs of bell boots before winter, not during it.</li>
+            <li>Check the rewards page at checkout: 2% back on purchases, plus brand bonuses.</li>
+        </ul>
+        <h2>Rewards, Returns and the Delivery Promise</h2>
+        <p>Rewards are straightforward: 2% back on product purchases, bonus rewards on selected brands, and a cart prompt at $99 for 500 bonus points, worth knowing when a hay net and boots are already in the basket. Delivery is covered in a more interesting way — every package is described as insured against loss or damage in transit, with a replacement or refund if something goes wrong. Returns run through an optional Checkout+ service that covers return shipping with a prepaid label and no restocking fees, and support says most issues resolve within 48 hours. Read the condition rules before turning a horse out in a new rug, because a muddy rug is a harder return than a clean one.</p>
+        <blockquote><p>Buy the item that fails first, at a price you can replace without flinching — the horse does not care what the rug cost.</p></blockquote>
+        <h2>What Not to Buy in the First Order</h2>
+        <p>Skip the matched set. Skip the saddle until you have sat in three and know what fits both of you, which is why the English saddle test ride programme — buy it, test it, love it or send it back — exists at all. Skip supplements bought on someone else's recommendation. And skip the western tack bundle while you are still borrowing a saddle: the brands here (Tough1, Gatsby, Weatherbeeta, Amigo, Kensington, TuffRider) are worth browsing once you know the size and the discipline. The giveaway and subscriber offers are worth a look, but an entry is not a reason to buy.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=da62Xkbuxb2g41cORfn_bNzXn0VFeLnY9zXPUu1Fk6HSJD09_avUJ6bjW7JvCTVem6n3Ij3WbIrV9vyD_aygGqWWzCrRRyj4vX5LkICgw_c_c&new=https%3A%2F%2Fwww.statelinetack.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop State Line Tack</a></p>
+        </div>
+        <p>A yard that runs on a spare hay net, a spare pair of bell boots and a rug whose denier you actually know is a yard that stops having emergencies. Start there; the rest of the catalogue will still be there next season.</p>
+        <p style="font-size:13px;color:#888;">Statelinetack 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=da62Xkbuxb2g41cORfn_bNzXn0VFeLnY9zXPUu1Fk6HSJD09_avUJ6bjW7JvCTVem6n3Ij3WbIrV9vyD_aygGqWWzCrRRyj4vX5LkICgw_c_c&new=https%3A%2F%2Fwww.statelinetack.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

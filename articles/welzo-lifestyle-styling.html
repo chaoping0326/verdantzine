@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welzo: Tests First, Supplements Second, Devices Last | Verdant Zine</title>
+    <meta name="description" content="Welzo sells blood tests, supplements and red-light devices under one sale. Spend in that order, and the 20% and 30% lines stop being confusing.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Lifestyle &nbsp;&middot;&nbsp; <time datetime="2026-07-26">26 Jul 2026</time></div>
+    <span class="chip">Lifestyle</span>
+    <h1 class="display">Welzo: Tests First, Supplements Second, Devices Last</h1>
+        <p>The most expensive mistake on this site is buying the device first. Welzo runs three very different product lines through one checkout — home blood tests, Ultra Purity supplements and a shelf of red-light and infrared hardware — and the Black Friday page throws 30% at one line, 20% at two others and a £35 code at a fourth. That looks like a discount problem. It is actually an order-of-purchase problem: the test tells you what to supplement, the supplement is cheap to change, and the device is the only purchase you cannot undo with a fortnight of patience.</p>
+        <h2>Begin With the Question, Not the Bottle</h2>
+        <p>The test shelf is the part of the site that produces information rather than hope. The Advanced 11 sexual health test sits at £99.99, and alongside it the page lists a full blood count, a cortisol test, a Wellman test, a Well Woman test and a liver function test, each priced per item. The useful way to choose is to name the question you want answered — energy, hormones, liver, general screening — and buy the test that answers it. One specific test beats a basket of supplements chosen from a description of a feeling.</p>
+        <h2>Where the 30% Actually Applies</h2>
+        <p>Ultra Purity is the line carrying the deepest cut, and it is also the line where a discount makes sense, because supplements are consumables bought on a cycle. NMN Pro 1000 at £26.99, Longevity Elite at £34.99, Trans-Resveratrol at £24.99, MitoRenew Urolithin A at £33.99, Akkermansia and Astaxanthin and Berberine at £21.99 each, and collagen peptides at £19.99. At 30% off, the £34.99 Longevity Elite lands near £24.50, which is roughly what one single-ingredient bottle costs before the discount. That is the arithmetic worth doing: the blends are where the sale bites hardest.</p>
+        <h2>Two Hair Caps, One Decision</h2>
+        <p>The device shelf has an overlap problem. There are two red-light hair products — the Red Light Infrared Hat at £99.99 and the BluePrint Hat at 650NM for £129.99 — and they answer the same question. Buy one. The cheaper cap is the rational first device if you have never used red light consistently; the dearer one is for someone who already knows they will sit under it three times a week. The infrared sauna blanket at £129.99 is a third option that competes for the same money and does a different job, so decide which job you want before comparing prices.</p>
+        <table>
+            <thead><tr><th>Group</th><th>Example on the page</th><th>Price</th><th>Discount stated</th><th>Buy it when</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Home blood test</td><td>Advanced 11 sexual health test</td><td>£99.99</td><td>20%</td><td>You have a specific question to answer</td></tr>
+            <tr>
+            <td>Home blood test</td><td>Full blood count, cortisol, liver, Wellman, Well Woman</td><td>listed per test</td><td>20%</td><td>You want a baseline rather than a guess</td></tr>
+            <tr>
+            <td>Ultra Purity</td><td>NMN Pro 1000</td><td>£26.99</td><td>30%</td><td>A single-ingredient start</td></tr>
+            <tr>
+            <td>Ultra Purity</td><td>Longevity Elite: NMN, resveratrol and TMG</td><td>£34.99</td><td>30%</td><td>You would otherwise buy three bottles</td></tr>
+            <tr>
+            <td>Red light for hair</td><td>Red Light Infrared Hat</td><td>£99.99</td><td>20%</td><td>Your first device</td></tr>
+            <tr>
+            <td>Red light for hair</td><td>BluePrint Hat, 650NM</td><td>£129.99</td><td>20%</td><td>You already know you will keep using it</td></tr>
+            <tr>
+            <td>Full-body device</td><td>PEMF infrared therapy mat</td><td>£299.99</td><td>20%</td><td>Recovery is the goal, not hair</td></tr>
+            <tr>
+            <td>Full-body device</td><td>Ultimate Max panel, 1000W</td><td>£379.99</td><td>20%</td><td>You have the space and the habit</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=57c8l0hG05P_b1HCpjkDIOYkrhbQNHdC_aBO7mn2_aDb_bBa75mWmed9v2MUQm1QrJQJM5ymOaEtm4GiYoDIwMPtYkSm_bRp96n6GYT3upg_c_c&new=https%3A%2F%2Fwww.welzo.com" target="_blank" rel="sponsored nofollow noopener">Shop Welzo</a>.</p>
+        <p>The right-hand column is the one to read twice. Everything above it is a discount; the last column is the reason a device either earns its price or becomes an expensive coat stand.</p>
+        <h2>Which Code Belongs to Which Basket</h2>
+        <ul>
+            <li>The 30% applies to Ultra Purity, so put the supplements in their own order rather than mixing lines.</li>
+            <li>Red light therapy and health tests carry 20%, which is the code to use if the basket is a device or a test.</li>
+            <li>The £35 code is for the mobility offers, not for longevity or red light; the page states which lines it covers.</li>
+            <li>Some lines advertise 30% plus an extra 20% with the same code — read the line you are buying, not the banner.</li>
+            <li>Delivery is free in the UK, so there is no reason to pad an order to reach a threshold.</li>
+            <li>Check that the code has actually applied before paying, because sale codes usually apply once per order.</li>
+        </ul>
+        <h2>The Order That Makes Sense Financially</h2>
+        <p>If you have £150, buy a test and one supplement, not a device. The test is £99.99 before any discount, the supplement is £20 to £35, and together they produce a plan you can act on. If you have £300, a test, a supplement cycle and one modest device is a coherent basket. If you have £600, the full-body panel at £379.99 plus the mat at £299.99 is not a coherent basket — they overlap in what they claim to do for recovery, and buying both before you know whether you will use either is how home wellness equipment ends up in a cupboard.</p>
+        <h2>What to Skip</h2>
+        <p>Skip the second hair device, whichever pair you are looking at. Skip the most expensive panel on a first order: 1000W of full-body red light is a commitment to a routine and to floor space, not a purchase that improves with wattage alone. Skip buying three single-ingredient bottles when a blend covers the same ground for less. And skip supplementing before testing if the symptom is specific enough to have a test — the test is the cheaper way to find out you did not need the bottle.</p>
+        <blockquote><p>Test to get a number, supplement to act on it, and buy the device only once the routine already exists.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Start with the test that answers your question at 20% off. Move to Ultra Purity for the 30%, and prefer a blend to three singles. Choose one hair device, not two, and treat the mat and the panel as alternatives rather than a set. Use the £35 code only on the mobility lines it covers, keep the supplement order separate so the 30% applies cleanly, and let free UK delivery remove any temptation to pad the basket. Order once, set a reminder for the next test, and leave the device purchase until the supplement routine has survived a month of ordinary weekdays.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=57c8l0hG05P_b1HCpjkDIOYkrhbQNHdC_aBO7mn2_aDb_bBa75mWmed9v2MUQm1QrJQJM5ymOaEtm4GiYoDIwMPtYkSm_bRp96n6GYT3upg_c_c&new=https%3A%2F%2Fwww.welzo.com" target="_blank" rel="sponsored nofollow noopener">Shop Welzo</a></p>
+        </div>
+        <p>Prices, discount codes and the lines each offer covers are stated on the page, and sale terms change, so confirm the figure and the code before you check out.</p>
+        <p style="font-size:13px;color:#888;">Welzo 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=57c8l0hG05P_b1HCpjkDIOYkrhbQNHdC_aBO7mn2_aDb_bBa75mWmed9v2MUQm1QrJQJM5ymOaEtm4GiYoDIwMPtYkSm_bRp96n6GYT3upg_c_c&new=https%3A%2F%2Fwww.welzo.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

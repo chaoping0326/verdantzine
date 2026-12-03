@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petstock: Buy Food and Parasite Control by Weight, Not by Sale | Verdant Zine</title>
+    <meta name="description" content="A practical Petstock guide: reading weight bands on parasite chews, choosing a dry food brand, and using Autoship, Click & Collect and the price guarantee.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Pet Supplies &nbsp;&middot;&nbsp; <time datetime="2026-08-31">31 Aug 2026</time></div>
+    <span class="chip">Pet Supplies</span>
+    <h1 class="display">Petstock: Buy Food and Parasite Control by Weight, Not by Sale</h1>
+        <p>The most expensive mistake in a pet shop is not buying the wrong brand. It is buying the right brand in the wrong weight band. Parasite control is dosed by the animal's kilos, dry food is priced by the bag, and a discount on a two-kilo bag that your dog finishes in ten days is not a discount at all. Petstock puts the brands in front of you — Black Hawk, Hill's Science Diet, Royal Canin, Ivory Coat — but the numbers on the pack are what actually decide the basket.</p>
+        <h2>Read the weight band before you read the discount</h2>
+        <p>NexGard Spectra is the clearest example on the page. The same six-pack of chews is listed at $85.00 for the 1.35 to 3.5 kilo band, $89.00 for 3.6 to 7.5 kilos, $92.00 for 7.6 to 15 kilos, $93.00 for 15.1 to 30 kilos, and $105.00 for 30.1 to 60 kilos. The cats' spot-on versions sit at $81.00 for 0.8 to 2.4 kilos and $84.00 for 2.5 to 7.5 kilos. Giving a small dog a large-breed chew to save money is not a saving; it is a dosing error.</p>
+        <p>Weigh the animal first, then buy. If your dog sits near a boundary — 7.5 kilos is the one that catches most people — the honest answer is to weigh again on the vet's scale rather than guess. Petstock runs vet clinics, grooming, DIY wash, puppy school and even water testing alongside the retail floor, so a weigh-in is not a separate trip.</p>
+        <h2>The basket, priced</h2>
+        <p>The table pulls the numbers off the page so the arithmetic is visible. These are sale prices on named products, not a budget for a whole month.</p>
+        <table>
+            <thead><tr><th>Item</th><th>What it covers</th><th>Price on the page</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Acana Adult Limited Ingredient Duck & Pear Dry Dog Food, 2kg</td><td>A leaner dry food for a dog with a sensitive coat or stomach</td><td>$32.99</td></tr>
+            <tr>
+            <td>Acana Indoor Entrée Chicken & Turkey Dry Cat Food, 1.8kg</td><td>Indoor cat food, smaller bag for a single cat</td><td>$23.99</td></tr>
+            <tr>
+            <td>Acana Adult Free-Run Poultry Recipe Dry Dog Food, 2kg</td><td>The plainest poultry recipe in the Acana run</td><td>$24.59</td></tr>
+            <tr>
+            <td>NexGard Spectra Chews, extra small breed, 6pk</td><td>Six months of flea, tick and worming for 1.35 to 3.5 kilos</td><td>$85.00</td></tr>
+            <tr>
+            <td>NexGard Spectra Chews, extra large breed, 6pk</td><td>Six months for 30.1 to 60 kilos</td><td>$105.00</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=40d533n6I2zalz0zy4oVqlWjHkGetNqQnbZsTEyBVm3qucMgyABCKtITRg0yut2blgtOSprMF_aD8b6pZpMQdFQLtg1i2hCsjf_al7Qw_c_c&new=https%3A%2F%2Fwww.petstock.com.au%2F" target="_blank" rel="sponsored nofollow noopener">Shop Petstock</a>.</p>
+        <p>Two things follow from that table. First, a six-pack is roughly six months of cover, so the effective monthly cost of the largest band is about $17.50, not $105. Second, the gap between the smallest and largest chew pack is only $20, which is why buying by band rather than by price is the whole game: the difference between a correct pack and a wrong one is small in dollars and large in risk.</p>
+        <h2>Which food brand, honestly</h2>
+        <p>The page leads with four names and they do different jobs. Black Hawk appears under both dog and cat food, Hill's Science Diet is presented as a dry dog and cat range, Royal Canin as a dry dog range, and Ivory Coat across dog and cat food. Below those, the brand shelf widens to Snooza for bedding, Advance and Ziwi Peak for food, Trouble N Trips for cat litter, Kong for toys and Be Frank for treats. A first order should stay inside one food brand so you can judge the result; switching foods every fortnight tells you nothing except that the dog is confused.</p>
+        <p>If your pet is already on a prescription or a veterinary diet, ignore the sale tiles and start from the vet clinic instead. A discounted bag of the wrong diet is the one purchase in this store that can cost more than it saves.</p>
+        <h2>Free shipping, Click & Collect and the price guarantee</h2>
+        <p>Standard delivery is free on orders over $25, which is a low threshold in a category where a bag of food clears it alone — so the useful question is not how to reach $25 but whether the heavier items are cheaper to collect. Click & Collect lets you order and pick up in store, and the site asks for your postcode to show delivery and availability, which matters more in Australia than in most markets: the range that reaches a city address is not always the range that reaches a regional one.</p>
+        <p>The Smart Price Guarantee is the other lever. The store states that you will always pay the lowest price, which means a price you find elsewhere is worth raising before you check out rather than after. Between that, the free delivery threshold and the rewards programme, the discounts on the page are the smallest of the four ways to pay less.</p>
+        <h2>Autoship, rewards and the two loyalty schemes</h2>
+        <ul>
+            <li>Autoship is for the items you rebuy on a schedule: dry food and parasite control, not toys.</li>
+            <li>Everyday Rewards gives one point per dollar in store and online, and the page runs a five-times-points promotion on selected products.</li>
+            <li>Pet Cash is earned on specially marked products and is for members only, so it is invisible unless you join first.</li>
+            <li>Pet Cash has its own expiry rule, and both schemes exclude services, gift cards, adoption fees and freight, so do not expect points on a vet booking.</li>
+            <li>Points and Pet Cash are only useful if you spend them, so treat them as a discount on the next order rather than as savings.</li>
+        </ul>
+        <blockquote><p>The cheapest bag of food is the one your pet finishes. Everything else is storage.</p></blockquote>
+        <h2>What to skip</h2>
+        <p>Skip the multi-brand stock-up on the first visit. Buy one food, one parasite pack and one bag of treats, then judge. Skip the seasonal summer aisle unless the dog actually needs cooling products, and skip the sale tiles for categories your pet does not use at all: the page currently pushes up to 30% off selected food and parasite treatments, and a markdown on cat litter is irrelevant in a dog-only house. Also skip buying parasite control in a band you have not confirmed on a scale.</p>
+        <h2>A first order that works</h2>
+        <p>Enter your postcode first, so the availability you see is the availability you can actually get. Weigh the animal, choose the correct NexGard Spectra band, and buy the six-pack because it is six months. Add one bag of the dry food you intend to try, sized to about a month. Then decide between delivery and Click & Collect on the weight of the basket, and set Autoship only for the two items you know you will rebuy. Keep the rest for the second visit, when you know what the pet actually ate.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=40d533n6I2zalz0zy4oVqlWjHkGetNqQnbZsTEyBVm3qucMgyABCKtITRg0yut2blgtOSprMF_aD8b6pZpMQdFQLtg1i2hCsjf_al7Qw_c_c&new=https%3A%2F%2Fwww.petstock.com.au%2F" target="_blank" rel="sponsored nofollow noopener">Shop Petstock</a></p>
+        </div>
+        <p>One last thing worth knowing: the store runs a Christmas project with Smart Pups and Assistance Dogs Australia, where buying a Buddy dog toy or donating $2 goes towards a fundraising target. It is not a reason to shop, but it is a reasonable way to spend the difference between the small and large chew pack.</p>
+        <p style="font-size:13px;color:#888;">Petstock 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=40d533n6I2zalz0zy4oVqlWjHkGetNqQnbZsTEyBVm3qucMgyABCKtITRg0yut2blgtOSprMF_aD8b6pZpMQdFQLtg1i2hCsjf_al7Qw_c_c&new=https%3A%2F%2Fwww.petstock.com.au%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

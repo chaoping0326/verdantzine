@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITESHOP: how to shop a multi-brand store without guessing | Verdant Zine</title>
+    <meta name="description" content="A checklist for a store you have not ordered from: read the sizing chart, the return window and the stock status on the site itself before you commit.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Fashion &nbsp;&middot;&nbsp; <time datetime="2026-10-06">6 Oct 2026</time></div>
+    <span class="chip">Fashion</span>
+    <h1 class="display">ITESHOP: how to shop a multi-brand store without guessing</h1>
+        <p>Buying from a multi-brand store you have not used before is mostly an information problem, not a taste problem. The item is usually the easy part; what catches people out is the four or five pages nobody reads — the size chart, the return window, the shipping table, the stock note, the release date. Every one of those is on the site, in the store's own words, and reading them in the right order is the difference between a normal order and a month of email.</p>
+        <h2>Read the pages the store controls first</h2>
+        <p>A marketplace listing, a social post and a search snippet are all second-hand accounts of the same product. The product page and the policy pages are the only places where the store states its own terms, and they are the only places worth quoting to yourself before checkout. If a detail matters — the return window, whether a size runs small, whether an item ships now or later — find it there or treat it as unknown.</p>
+        <p>This is not caution for its own sake. Multi-brand stores differ enormously from one another on exactly the points that decide whether an order is reversible, and the differences are rarely advertised on the home page. Two stores selling the same item can have completely different answers on returns, dispatch time and whether an out-of-stock size can be ordered at all.</p>
+        <h2>The five things to settle before your first order</h2>
+        <table>
+            <thead><tr><th>Question</th><th>Where the answer lives</th><th>Why it decides the order</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>What size do I need in this specific item?</td><td>The size chart on the product page, plus any fit note in the description</td><td>A brand's own chart and a store's conversion table can disagree by a full size</td></tr>
+            <tr>
+            <td>Can I send it back, and for how long?</td><td>The returns policy page</td><td>A short window changes what you are willing to try</td></tr>
+            <tr>
+            <td>Is this in stock, or a pre-order?</td><td>The stock line on the item page, not the collection grid</td><td>Collection pages often show sold-out items as available</td></tr>
+            <tr>
+            <td>What does shipping actually cost and take?</td><td>The shipping table, including any threshold</td><td>A threshold decides whether a second item saves money or adds it</td></tr>
+            <tr>
+            <td>Who handles a faulty item?</td><td>The returns or support page</td><td>This is the one case where a marketplace listing is useless</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e280PJYSyZbqqcozdLfA3TALPcZNDK_aoq2fdZjT88IXBT_bWvCM_aFkUN_acyKNaizZAGEGHYYkpSeHwvQ4EKEgQjDQT_a7cgHqJgV5ZKg_c_c&new=https%3A%2F%2Fcn.iteshop.com" target="_blank" rel="sponsored nofollow noopener">Shop Cn</a>.</p>
+        <p>One more check belongs on the item page: whether the description is specific enough to be useful. A listing that names the material, the measurements and the care instructions was written by someone who handled the product. A listing that repeats the colour name four times is a template. That difference predicts how well the store will answer a question after the sale, and on a first order it is worth more than a small discount.</p>
+        <h2>Sizing: the chart beats the label every time</h2>
+        <p>The single most common cause of a return is buying the size you wear in one brand and assuming it carries across a store that stocks dozens. Measure once, write the numbers down, and compare them against the specific chart on the specific product page. Where a description adds a fit note — runs small, relaxed through the shoulder, narrow at the waist — believe the note over the number, because the note is written by someone who handled the item.</p>
+        <p>If the chart is missing or ambiguous, do not guess upward or downward to be safe. Either ask before ordering or skip the item. A store that does not publish measurements is telling you something about the level of detail you will get after the sale as well.</p>
+        <p>Treat every price as an estimate, too. A multi-brand store carries stock it does not hold indefinitely, and a figure on a collection page can belong to a variant that has already gone. The only numbers that matter are the ones on the confirmation screen: item, size, shipping and total.</p>
+        <h2>Stock status and release timing</h2>
+        <p>On a multi-brand site, the collection page and the product page are often not in sync. The collection grid is built for browsing and may keep showing an item after its sizes have gone, sometimes because a single size remains. The product page is where availability is actually stated. Before you plan a purchase around a date, open the item itself and look for a stock line, a dispatch estimate, or a note about a later release.</p>
+        <p>The same applies to anything described as a new arrival. Newness is a sorting order, not a promise of dispatch speed. If an order has to arrive by a particular date, the date to trust is the one printed on the shipping and dispatch information, and the only safe plan is to leave a margin between the two.</p>
+        <h2>A first-order routine</h2>
+        <ul>
+            <li>Open the returns policy before the product page, and note the deadline in days from delivery rather than from order.</li>
+            <li>Measure yourself once against the chart on the exact item, and record the number you chose.</li>
+            <li>Check the stock line on the product page rather than the collection grid.</li>
+            <li>Confirm whether the shipping threshold counts before or after a discount.</li>
+            <li>Order one item, not three, on a first order from a store you have not used.</li>
+            <li>Keep the packing slip and the confirmation email until the return window closes.</li>
+        </ul>
+        <h2>What to skip</h2>
+        <p>Skip the second colour of the same item before the first has arrived. Skip buying two sizes to try unless you have read the return terms and are willing to pay for the return. Skip any item whose measurements you cannot find. Skip ordering to hit a shipping threshold — the threshold is a pricing device, and the extra item is usually worth less than the shipping you avoided. And skip judging availability from a search result, which can be days out of date.</p>
+        <blockquote><p>The store's own product page is the only description that the store is accountable for.</p></blockquote>
+        <h2>Order of decision</h2>
+        <p>Read the returns and shipping pages, then the product page, then the size chart, then the stock line. Decide the item last, once those four are settled, and place a single-item order the first time. Terms, stock and prices on a multi-brand site change constantly, so check the item page and the policy pages again on the day you buy rather than trusting a screenshot.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e280PJYSyZbqqcozdLfA3TALPcZNDK_aoq2fdZjT88IXBT_bWvCM_aFkUN_acyKNaizZAGEGHYYkpSeHwvQ4EKEgQjDQT_a7cgHqJgV5ZKg_c_c&new=https%3A%2F%2Fcn.iteshop.com" target="_blank" rel="sponsored nofollow noopener">Shop ITESHOP</a></p>
+        </div>
+        <p>This guide is method rather than catalogue: it makes no claim about specific products, prices or current terms, because those belong to the store's own pages and change. Confirm every detail there before checkout.</p>
+        <p style="font-size:13px;color:#888;">Cn 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e280PJYSyZbqqcozdLfA3TALPcZNDK_aoq2fdZjT88IXBT_bWvCM_aFkUN_acyKNaizZAGEGHYYkpSeHwvQ4EKEgQjDQT_a7cgHqJgV5ZKg_c_c&new=https%3A%2F%2Fcn.iteshop.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

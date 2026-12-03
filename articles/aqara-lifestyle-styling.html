@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aqara: Buy the Hub Before the Lock, Then Add One Camera | Verdant Zine</title>
+    <meta name="description" content="Hub M3 at $159.99, Smart Lock U400 at $269.99, a wired doorbell at $99.99. The build order that keeps a smart home working, and what to leave for later.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Lifestyle &nbsp;&middot;&nbsp; <time datetime="2026-11-01">1 Nov 2026</time></div>
+    <span class="chip">Lifestyle</span>
+    <h1 class="display">Aqara: Buy the Hub Before the Lock, Then Add One Camera</h1>
+        <p>Buy the hub before the lock. That one ordering decision prevents most of the regret in a smart-home build, because every device on this page is worth more once something is holding the automations together. The shop is arranged around locks, cameras, sensors and heating, and those categories are not alternatives to each other. They are stages, and the first stage is the one most people skip.</p>
+        <h2>The Hub Is the First Purchase, Not the Last</h2>
+        <p>Hub M3 at $159.99 is what turns a shelf of gadgets into a system: it gives every device one place to report and one place for the automations to live. A lock that reports to a hub can turn on a light; a lock without one is a lock with a phone app. The thermostat is the second consideration here, because its own name puts hub duty in the product - if heating is already on your list, compare the Thermostat Hub W200 at $159.99 against a separate hub instead of buying both on assumption.</p>
+        <h2>Locks: U400 and U600</h2>
+        <p>Smart Lock U400 at $269.99 is the flagship on this page, and the U600 is the other lock listed - its price and stock sit on its own product page rather than the front one, so check there before assuming the two are interchangeable. The practical difference between any two locks is rarely the app: it is whether the lock replaces the deadbolt you have or needs a new bore, and whether the door frame lines up with the strike without a carpenter. The store also publishes guidance on resetting a lock and changing a code, which matters more than it sounds - a code you have forgotten should never become a service call.</p>
+        <h2>Cameras and Doorbells: Wired or Not</h2>
+        <p>Doorbell Camera G400 is listed as wired at $99.99, and that word decides the installation: wired means it draws power from existing doorbell wiring, which is cheaper to live with and impossible if there is no wiring to draw from. Camera Hub G5 Pro at $199.99 carries hub duty in its name, so it can anchor a small setup on its own; Camera G100 and Camera Hub G2H Pro fill the cheaper and indoor ends of the same shelf. Buy one camera for the door and one for the room you worry about, not four for a coverage map you will never look at.</p>
+        <h2>The First Four Devices</h2>
+        <table>
+            <thead><tr><th>Device</th><th>Price</th><th>What it solves</th><th>Add it after</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Hub M3</td><td>$159.99</td><td>Holds the automations together</td><td>Nothing - start here</td></tr>
+            <tr>
+            <td>Smart Lock U400</td><td>$269.99</td><td>Keyless entry, codes you control</td><td>The hub</td></tr>
+            <tr>
+            <td>Doorbell Camera G400 (Wired)</td><td>$99.99</td><td>Seeing who is at the door</td><td>Checking your wiring</td></tr>
+            <tr>
+            <td>Camera Hub G5 Pro</td><td>$199.99</td><td>Watching a room or a path</td><td>The hub, or instead of one</td></tr>
+            <tr>
+            <td>Thermostat Hub W200</td><td>$159.99</td><td>Heating schedule plus hub duty</td><td>Deciding on a hub</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dd53hbb8qlwsytzYAvaVAG5c1YPa_bp2nF2AZhbpZf7gG2Tns9T4DskFzMUmkAUacCZTo_ak7ahhzhP2u9YguTeOJraBnrTeWF85_bKvQ_c_c&new=https%3A%2F%2Fus.aqara.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Aqara</a>.</p>
+        <p>Read that table as a queue rather than a menu. Each row assumes the row above it exists, which is why the total on the first order should stay small: a hub and one lock teach you more about the system in a fortnight than four devices installed in one weekend.</p>
+        <h2>Sensors Do the Work the App Cannot</h2>
+        <p>A Door and Window Sensor and a Presence Sensor FP2 are the cheapest way to make a smart home feel automatic rather than remote-controlled, because they give the system something to react to. The store's own guidance on Zigbee presence sensors is worth reading before you choose one, since presence detection is the difference between a light that turns on when you walk in and a light that turns on when you wave at a switch. Sensors also fail quietly: a battery that dies at month eight looks exactly like a broken automation, so put the battery date in the calendar the day you install them.</p>
+        <h2>Heating, Including the Renter's Version</h2>
+        <p>The heating shelf is where the store is most useful to people who do not own the building. A Radiator Thermostat W600 fits an existing radiator valve, which means it can be removed when the tenancy ends, while a thermostat wired into a boiler is a permanent change. If you rent, buy the radiator version and leave the boiler alone. If you own, decide whether the thermostat's hub duty is part of the plan before buying a separate hub.</p>
+        <h2>What to Check Before the First Order</h2>
+        <ul>
+            <li>Measure the door and the existing deadbolt before choosing a lock.</li>
+            <li>Confirm whether the doorbell position has wiring, or plan for a battery model.</li>
+            <li>Check the hub you choose covers the devices you actually plan to add.</li>
+            <li>Set a battery reminder for every sensor on the day it is installed.</li>
+            <li>Add devices one at a time, naming each one in the app as you go.</li>
+            <li>Keep the old keys and the old doorbell for the first month.</li>
+        </ul>
+        <h2>What to Skip in the First Order</h2>
+        <p>Skip the extra cameras, skip the sensor for the room you never use, and skip any device whose job can be done by one you already bought. A camera that watches a corridor nobody walks through is a subscription to nothing. The homepage offers free shipping on eligible orders, easy returns and a one-year limited warranty, so the cost of correcting one wrong device is low - but the cost of correcting five is a weekend.</p>
+        <blockquote><p>Hub first, lock second, camera third, sensors fourth - and only then the devices that make the system look clever.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Anchor the system with Hub M3, add one lock you have measured for, then one camera, then the sensors that give it something to react to. Heating comes last, and the radiator version is the one to choose if you rent. Everything on this page depends on the hub, so the hub is the purchase that should never be postponed.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dd53hbb8qlwsytzYAvaVAG5c1YPa_bp2nF2AZhbpZf7gG2Tns9T4DskFzMUmkAUacCZTo_ak7ahhzhP2u9YguTeOJraBnrTeWF85_bKvQ_c_c&new=https%3A%2F%2Fus.aqara.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Aqara</a></p>
+        </div>
+        <p>Prices and stock vary by product page, and compatibility with Apple Home and with the rest of the range is stated per device - confirm both for the model you are buying rather than for the family.</p>
+        <p style="font-size:13px;color:#888;">Aqara 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dd53hbb8qlwsytzYAvaVAG5c1YPa_bp2nF2AZhbpZf7gG2Tns9T4DskFzMUmkAUacCZTo_ak7ahhzhP2u9YguTeOJraBnrTeWF85_bKvQ_c_c&new=https%3A%2F%2Fus.aqara.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

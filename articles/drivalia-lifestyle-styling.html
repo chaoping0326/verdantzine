@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drivalia: What All-Inclusive Car Hire Should Cover | Verdant Zine</title>
+    <meta name="description" content="How to book Drivalia car hire without surprises: what to verify in an all-inclusive rate, where the 15% and 20% codes apply, and what to check before pickup.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Travel &nbsp;&middot;&nbsp; <time datetime="2026-11-08">8 Nov 2026</time></div>
+    <span class="chip">Travel</span>
+    <h1 class="display">Drivalia: What All-Inclusive Car Hire Should Cover</h1>
+        <p>Car hire pricing is designed to be compared on one number and paid on another. Drivalia's site tries to cut through that by leading with a specific promise — <strong>all-inclusive car rental</strong> — and then offering 15% off a booking with a code, a 20% off Black Friday banner, an app-only offer and a promotional code box on the booking flow. Two things are being sold at once: a rate structure you have to verify, and discounts you have to apply correctly.</p>
+        <h2>The word all-inclusive does a lot of work</h2>
+        <p>In car rental, the gap between the headline rate and the final bill is almost always made of the same few extras: the insurance excess, the fuel policy, the mileage allowance and the extras added at the counter. An all-inclusive structure is supposed to fold those in. Whether it does for your specific booking is what you check, and the only place to check it is the rate details for the exact vehicle and dates you have chosen.</p>
+        <p>This is not a criticism of the phrase, it is a description of how the industry works. The same vehicle can be rented at three prices by the same company, and the cheapest one is usually the one with the largest excess and the strictest fuel rule. Reading the inclusions is not paranoia. It is the difference between a rate you can budget and a rate you discover at the desk.</p>
+        <table>
+            <thead><tr><th>What to check</th><th>Why it decides the real price</th><th>Where to look</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Insurance and excess</td><td>A low rate with a high excess can cost more than a higher rate with a low one</td><td>The rate inclusions, not the headline price</td></tr>
+            <tr>
+            <td>Fuel policy</td><td>Full-to-full and full-to-empty differ by roughly a tank of fuel</td><td>The booking summary before you pay</td></tr>
+            <tr>
+            <td>Mileage</td><td>Unlimited and capped allowances price very differently on a long trip</td><td>The vehicle's rate details</td></tr>
+            <tr>
+            <td>Driver and licence rules</td><td>The named driver, licence age and holding period must match the booking</td><td>The terms page, before you enter card details</td></tr>
+            <tr>
+            <td>Deposit and card type</td><td>The hold on your card is taken at pickup, not at booking</td><td>The pickup instructions in your confirmation</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=d950DonIoT9ZafysNkuogLjSttdhUVdZbMeB_bUzUQCxdYBARNPidzQ5Hi0PBBil_a1W_bILeU829oMMlTnvccXLt60hxM2P0Lvj0WiOw_c_c&new=https%3A%2F%2Fdrivalia.co.uk%2F" target="_blank" rel="sponsored nofollow noopener">Shop Drivalia</a>.</p>
+        <h2>Applying a code without losing it</h2>
+        <p>The site handles discount codes in a way worth understanding: the code is copied from the banner, and there is an explicit instruction to paste it into the promo code box in the booking flow. The page confirms when a code is accepted, and it also has a field marked as a promotional code, which is where the pasted value has to land. The failure mode is simple and common — copying a code, choosing a vehicle, and paying without ever pasting it, because the box sits further down the form than the price.</p>
+        <p>So the order is: paste the code first, then confirm the price changed, then continue. If the discount does not appear in the total, the code has not been applied, regardless of what the banner said when you copied it. And do not stack expectations: a 15% code and a 20% campaign are almost always alternative offers, not cumulative ones, and the system will typically accept only one.</p>
+        <h2>The three offers on the site, sorted</h2>
+        <ul>
+            <li>The 15% booking code: a straightforward discount applied in the promo box before payment.</li>
+            <li>The Black Friday 20% campaign: a seasonal offer, larger than the standing code and time-limited, so check the dates before planning around it.</li>
+            <li>The app-only offer: a separate incentive for booking through Drivalia's app rather than the website, which means comparing the two channels before you commit.</li>
+            <li>The Drop Off Mobility Store: a separate service line on the site rather than a discount, worth reading if you are returning a vehicle and need onward mobility.</li>
+        </ul>
+        <h2>Booking for the trip you are actually taking</h2>
+        <p>The most expensive mistake in car hire is choosing a vehicle by price and then discovering it does not fit the trip. Four people with four large cases do not fit a city car, whatever the rate says, and a long motorway journey in a small engine is a false economy once fuel is counted. Decide the size from the luggage and the passengers first, then look at what the discount does to that class of vehicle.</p>
+        <p>The same logic applies to pickup and drop-off. A branch that is convenient at nine in the morning can be a problem at eleven at night, and returning to a different location usually carries a fee that the discount does not touch. Read the branch hours and the return instructions before the code, because a 15% saving on a booking you cannot collect is not a saving.</p>
+        <h2>What to do in the last hour before pickup</h2>
+        <p>Photograph the car before you drive away. Walk the bodywork with your phone, capture the fuel gauge and the odometer, and keep the images until the deposit is released. This is the single habit that prevents most damage disputes, and it costs a minute. Check the fuel level against the policy on your booking confirmation rather than against what the desk tells you.</p>
+        <p>Then check what the included protection actually covers before you are offered an upgrade at the counter. If the all-inclusive rate has already folded in the excess reduction, the additional cover pitched at pickup is a duplicate, and declining it is easy when you know what you already bought. If it has not, that is the moment to decide, not after the keys are in your hand.</p>
+        <blockquote><p>In car hire the discount is the smallest number in the deal. The excess, the fuel and the mileage are the big ones.</p></blockquote>
+        <h2>The short version</h2>
+        <p>Choose the vehicle from your luggage and your route, read the inclusions rather than the headline, paste the code into the promo box and watch the total change before you pay. Then photograph the car at pickup. Rates, codes and campaign dates are shown on the site; confirm them on your own booking summary before you pay.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=d950DonIoT9ZafysNkuogLjSttdhUVdZbMeB_bUzUQCxdYBARNPidzQ5Hi0PBBil_a1W_bILeU829oMMlTnvccXLt60hxM2P0Lvj0WiOw_c_c&new=https%3A%2F%2Fdrivalia.co.uk%2F" target="_blank" rel="sponsored nofollow noopener">Book with Drivalia</a></p>
+        </div>
+        <p>The all-inclusive positioning, the 15% code, the Black Friday banner and the app offer described here come from Drivalia's UK site; offers and rates change, so confirm the current terms on your booking.</p>
+        <p style="font-size:13px;color:#888;">Drivalia 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=d950DonIoT9ZafysNkuogLjSttdhUVdZbMeB_bUzUQCxdYBARNPidzQ5Hi0PBBil_a1W_bILeU829oMMlTnvccXLt60hxM2P0Lvj0WiOw_c_c&new=https%3A%2F%2Fdrivalia.co.uk%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

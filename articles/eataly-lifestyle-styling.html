@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eataly: shop online, collect locally, or go? | Verdant Zine</title>
+    <meta name="description" content="Eataly splits into Shop Online, Local Delivery, Stores, Restaurants, Classes and Events. Which route to use for a gift, a dinner or a Thanksgiving order.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Lifestyle &nbsp;&middot;&nbsp; <time datetime="2026-10-14">14 Oct 2026</time></div>
+    <span class="chip">Lifestyle</span>
+    <h1 class="display">Eataly: shop online, collect locally, or go?</h1>
+        <p>The most useful thing on Eataly’s homepage is not a product — it is the row of section links. Shop Online, Local Delivery, Stores, Restaurants, Classes, Events, Thanksgiving and Holidays at Eataly sit next to each other, and they are not variations on the same shop. They are four different ways of buying, and each one solves a different problem. Someone ordering a gift for a client, someone planning dinner on Saturday, and someone who wants to give an evening rather than an object should not be clicking the same link. Working out which route you are on takes a minute and saves the frustration of discovering, halfway through a basket, that the thing you want is only available the other way.</p>
+        <h2>Four routes, four different jobs</h2>
+        <p><strong>Shop Online</strong> is the route for anything that has to travel. It is the widest of the channels, it does not depend on where you live, and it is the one to use when the recipient is somewhere you are not. <strong>Local Delivery</strong> is the narrower, faster route: it exists because a store is near enough to send things out, which also means its usefulness depends entirely on your address. <strong>Stores</strong> is the route for anything you want to see, weigh, smell or taste before committing, and for anything fragile enough that you would rather carry it home than trust a courier. <strong>Restaurants</strong> is not a shopping route at all — it is the answer when the occasion is the purchase.</p>
+        <table>
+            <thead><tr><th>Section</th><th>What it is for</th><th>Use it when</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Shop Online</td><td>The broad, shipped range</td><td>The recipient is elsewhere, or you are building a larger order</td></tr>
+            <tr>
+            <td>Local Delivery</td><td>Fast delivery from a nearby store</td><td>You are inside the delivery area and need it soon</td></tr>
+            <tr>
+            <td>Stores</td><td>Seeing and choosing in person</td><td>The item is a gift you need to inspect, or is fragile</td></tr>
+            <tr>
+            <td>Restaurants</td><td>Eating there</td><td>The occasion matters more than the object</td></tr>
+            <tr>
+            <td>Classes</td><td>Learning to cook or taste</td><td>You want a gift that is an experience</td></tr>
+            <tr>
+            <td>Events</td><td>Dated happenings</td><td>The gift has to land on a specific day</td></tr>
+            <tr>
+            <td>Thanksgiving</td><td>The seasonal hub</td><td>The holiday is the reason for the order</td></tr>
+            <tr>
+            <td>Holidays at Eataly</td><td>The wider festive range</td><td>You are buying across several occasions at once</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5dcbhR58jaoi8Mt6wgjeOmAP1cRoh784UYEGPPcj_b9HFK_aLvv6NDsg0vBWu_bMF34CkfnBm241GBisZq0WTwiM_bJFgoHRcX5FXxwQmw_c_c&new=http%3A%2F%2Feataly.com" target="_blank" rel="sponsored nofollow noopener">Shop Eataly</a>.</p>
+        <h2>The line between local delivery and shipping</h2>
+        <p>This is the single most common wasted click on the site. Local delivery sounds like a faster version of shipping, but it is a different service with a geographical condition attached: it only works where a store can reach you. Before you plan a menu or a gift around it, check the delivery area for the store nearest to the address that will receive the order — not the address you are typing from. If the delivery address sits outside that area, the order has to go through the shipping route, which changes both the timing and what can travel. Two orders that look identical in a basket can behave completely differently depending on which of those two services is actually serving the postcode.</p>
+        <h2>When the present should be an evening, not a parcel</h2>
+        <p>Classes and events solve the problem that hampers do not: they are hard to duplicate, they do not need shelf space, and they come with a date. If the person you are buying for already has a kitchen full of equipment, adding another object is a low-value gesture, whereas a class is a reason to turn up somewhere. The trade-off is timing and fit — a class is only a good gift if the recipient can attend on the date offered, which makes it a weaker choice for someone whose schedule you do not know. Events carry the same constraint more sharply: a dated ticket is a wonderful present for a person with a free evening and an awkward one for a person with three children and no babysitter.</p>
+        <h2>Restaurants are a buying route too</h2>
+        <p>It is easy to skip the restaurant section when the task is a purchase, but it answers a question the other sections cannot: whether the thing you are about to buy in quantity is actually good. Eating there first is the cheapest form of product research available on the site, and it also settles the occasions when a table is a better gift than a box — a birthday, a thank-you, a meeting that needs to happen somewhere neutral. The constraint is capacity rather than choice: tables and dates are finite, so a restaurant booking is a gift to arrange early rather than a purchase to make late.</p>
+        <h2>Thanksgiving and the holiday hub: sequence beats selection</h2>
+        <p>The presence of a separate Thanksgiving section next to Holidays at Eataly is a hint about how to plan: the two overlap but they are not the same order. Thanksgiving has a fixed date and a menu attached to it, so the risk is late rather than wrong — the useful question is how far ahead the items you want need to be ordered, and whether the ones you are counting on sit in the shipped range or the local one. The holiday hub is broader and more forgiving, which makes it the right place to buy for several people in one go, including the colleagues and hosts you do not know well enough to buy a specific ingredient for.</p>
+        <ul>
+            <li>Decide the route first — shipped, local, in store, or an experience — then start browsing.</li>
+            <li>Check the delivery area against the address that will receive the order, not the one you are ordering from.</li>
+            <li>For Thanksgiving, order the items that carry the meal before the items that decorate it.</li>
+            <li>For gifts you cannot inspect, prefer the shipped range and check what the packaging looks like.</li>
+            <li>For dated classes and events, confirm the recipient can attend before you pay.</li>
+        </ul>
+        <blockquote><p>Pick the channel before the product: the same shop behaves like three different shops depending on how the order has to arrive.</p></blockquote>
+        <h2>What to confirm before paying</h2>
+        <p>Four details are worth checking on the listing rather than the homepage: whether the item is available through the route you have chosen, what the delivery window looks like for that specific item rather than for the store as a whole, whether the packaging is suitable if the order is going straight to someone else, and what the returns position is on food that has travelled. The homepage does not carry prices; the individual listings do, and a basket built from the seasonal hub can behave differently from one built from the main online shop because seasonal items tend to have their own availability.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5dcbhR58jaoi8Mt6wgjeOmAP1cRoh784UYEGPPcj_b9HFK_aLvv6NDsg0vBWu_bMF34CkfnBm241GBisZq0WTwiM_bJFgoHRcX5FXxwQmw_c_c&new=http%3A%2F%2Feataly.com" target="_blank" rel="sponsored nofollow noopener">Shop Eataly online</a></p>
+        </div>
+        <p>The short version: shipped range for distance, local delivery for speed inside the area, stores for anything you need to see, and classes or events when the gift should be a date rather than a parcel. Choose that route before you browse, and the rest of the site stops feeling like eight competing shops.</p>
+        <p style="font-size:13px;color:#888;">Eataly 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5dcbhR58jaoi8Mt6wgjeOmAP1cRoh784UYEGPPcj_b9HFK_aLvv6NDsg0vBWu_bMF34CkfnBm241GBisZq0WTwiM_bJFgoHRcX5FXxwQmw_c_c&new=http%3A%2F%2Feataly.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

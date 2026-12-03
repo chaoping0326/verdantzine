@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Direct Running : route, trail et textile, dans quel ordre | Verdant Zine</title>
+    <meta name="description" content="Chaussures de route ou de trail, textile de pluie, code EXTRA et livraison offerte : comment composer un premier équipement chez Direct Running.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Sportswear &nbsp;&middot;&nbsp; <time datetime="2026-10-16">16 Oct 2026</time></div>
+    <span class="chip">Sportswear</span>
+    <h1 class="display">Direct Running : route, trail et textile, dans quel ordre</h1>
+        <p>Sur Direct Running, la première décision n'est pas une marque : c'est un <strong>terrain</strong>. Le catalogue range ses chaussures par usage — route, trail, compétition — et les modèles qui reviennent en tête des ventes couvrent ces trois familles à des prix très proches. Comprendre ce classement vaut mieux que comparer les fiches une par une, parce qu'une chaussure excellente sur route devient un mauvais achat sur un sentier boueux.</p>
+        <h2>Trois paires qui font trois métiers</h2>
+        <p>Voici les modèles mis en avant par la boutique, avec leur prix affiché, pour situer les familles avant d'entrer dans le détail.</p>
+        <table>
+            <thead><tr><th>Modèle</th><th>Prix affiché</th><th>À quel usage</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Saucony Peregrine 16</td><td>150,00 €</td><td>Trail : sorties sur chemins, terrain souple ou caillouteux</td></tr>
+            <tr>
+            <td>Saucony Endorphin Speed 5</td><td>170,00 €</td><td>Route : séances de qualité et allures soutenues</td></tr>
+            <tr>
+            <td>Saucony Triumph 24</td><td>180,00 €</td><td>Route : entraînement quotidien et sorties longues</td></tr>
+            <tr>
+            <td>Puma Fast-R Nitro Elite 3</td><td>180,00 €</td><td>Route : jour de course, pas d'entraînement ordinaire</td></tr>
+            <tr>
+            <td>adidas Hyperboost Edge</td><td>200,00 €</td><td>Route : usage polyvalent, budget plus large</td></tr>
+            <tr>
+            <td>New Balance 1080v15 Breathe (femme)</td><td>300,00 €</td><td>Route : haut de gamme, sorties longues</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dda0z0zGPY8MTqKhQyz_bAc_aE3Z7F0uMBoShd6U_aw73Bv3DC0_aYVHsO6ycVnWl2b1ShNcrtYgBHBWAMHF3avg3UjIXkuLjia62_aKeFw_c_c&new=https%3A%2F%2Fdirect-running.fr%2F" target="_blank" rel="sponsored nofollow noopener">Shop Direct Running</a>.</p>
+        <h2>Route ou trail : la vraie question</h2>
+        <p>La question n'est pas « quel terrain est le plus dur », mais « sur quoi vais-je courir cette semaine ». Quelqu'un qui fait trois sorties sur route et une sur chemin n'a pas besoin d'une chaussure de trail : il a besoin d'une chaussure de route et d'accepter que la sortie en forêt soit un peu moins confortable. À l'inverse, quelqu'un qui habite à dix minutes d'un sentier et court deux fois par semaine dehors paiera le trail au prix fort s'il prend d'abord une paire de route.</p>
+        <p>Le budget serré se règle donc par l'ordre des achats, pas par la remise. Une paire de route polyvalente autour de 170 à 180 € couvre l'immense majorité des besoins, et une deuxième paire ne se justifie qu'une fois la première usée ou le terrain changé. Acheter deux paires d'un coup pour « couvrir les deux usages » revient souvent à payer deux fois le même besoin.</p>
+        <p>Méfiance aussi avec les modèles de compétition. La Puma Fast-R Nitro Elite 3 à 180,00 € n'est pas une chaussure d'entraînement : elle est faite pour un jour précis et n'encaissera pas trois sorties par semaine. C'est le genre d'achat qui semble raisonnable parce que le prix est proche de celui d'une chaussure d'entraînement, et qui coûte cher en remplacement.</p>
+        <p>Une dernière règle, qui vaut pour toutes les marques du catalogue : la paire qui convient est celle qui correspond à la sortie la plus fréquente, pas à la plus impressionnante. Si vous courez trois fois par semaine sur bitume et une fois sur chemin, la chaussure de route est votre paire principale, et celle de trail reste un achat secondaire, à faire quand le budget le permet. L'inverse — acheter le trail d'abord parce que c'est le terrain qui fait rêver — est la façon la plus courante de se retrouver avec une paire chère et peu portée.</p>
+        <h2>Le textile : protéger d'abord, exhiber ensuite</h2>
+        <p>La boutique a une section textile séparée, et l'ordre d'achat y est plus simple que pour les chaussures. La priorité est la protection contre la pluie et le froid, pas la couleur de la tenue. Deux vestes imperméables sont affichées: la Patagonia Storm Racer femme et l'Odlo Performance, toutes deux à 110,00 €, et le catalogue propose aussi une Black Diamond Deploy 3L Shell — une troisième option quand on court vraiment sous la pluie plutôt qu'entre deux averses.</p>
+        <p>Quand cette base est couverte, le reste suit un ordre logique :</p>
+        <ul>
+            <li>Une veste imperméable d'abord, parce que c'est ce qui décide si une sortie a lieu en hiver.</li>
+            <li>Un legging ou un short ensuite, selon la saison : le legging Patagonia Endless Run 7/8 est affiché à 169,99 €.</li>
+            <li>Les chaussettes et les manches longues en dernier, quand les deux premières couches tiennent la route.</li>
+            <li>Les tenues complètes de course sur route seulement si vous avez un objectif daté, pas par anticipation.</li>
+        </ul>
+        <h2>Le code EXTRA et la livraison offerte</h2>
+        <p>La boutique signale deux niveaux de remise avec le code EXTRA : 5 % sur une partie du catalogue et 10 % sur une autre, ce qui signifie que le taux dépend de l'article et non du montant du panier. La livraison offerte est annoncée de son côté, et une page Black Friday existe séparément pour les périodes de promotions.</p>
+        <p>Concrètement, cela impose un ordre : choisir le modèle et la taille, appliquer le code, et vérifier le total avant de payer. Un code saisissant ne vaut rien si la réduction n'apparaît pas dans le récapitulatif, et sur des articles déjà en promotion les deux mécanismes ne se cumulent pas toujours. La livraison offerte, elle, dépend généralement du panier : elle peut disparaître si vous retirez l'article qui l'avait déclenchée, ce qui transforme une bonne affaire en commande plus chère que prévu.</p>
+        <h2>Ce qu'il ne faut pas acheter en premier</h2>
+        <p>Les superpositions techniques haut de gamme : une veste imperméable à trois couches se justifie pour qui court dehors toute l'année, pas pour qui débute en janvier et s'arrêtera en mars. Les chaussures de compétition, ensuite, qui ne servent qu'à une date et se remplacent vite. Et les accessoires achetés par cohérence visuelle plutôt que par besoin : la ceinture porte-bidon, le coupe-vent de secours et la troisième paire de chaussettes ne changent pas la qualité d'une sortie.</p>
+        <p>Un dernier point sur les tailles. Les chaussures de trail et de route n'ont pas la même tolérance à la demi-pointure, et l'hiver, avec une chaussette plus épaisse, la chaussure parfaite d'été devient juste. Si vous hésitez entre deux tailles, gardez celle que vous portez déjà dans la même marque plutôt que de vous fier à la conversion d'une autre marque.</p>
+        <blockquote><p>On n'achète pas une chaussure de trail parce que le sentier est plus beau : on l'achète parce qu'on y court vraiment.</p></blockquote>
+        <h2>Le résumé</h2>
+        <p>Choisissez le terrain avant le modèle, une paire d'entraînement avant une paire de compétition, et une veste imperméable avant tout le reste. Appliquez le code EXTRA et vérifiez le total, livraison comprise, avant de valider. Les prix et les remises affichés sur le site évoluent : confirmez-les sur la fiche du produit avant de commander.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dda0z0zGPY8MTqKhQyz_bAc_aE3Z7F0uMBoShd6U_aw73Bv3DC0_aYVHsO6ycVnWl2b1ShNcrtYgBHBWAMHF3avg3UjIXkuLjia62_aKeFw_c_c&new=https%3A%2F%2Fdirect-running.fr%2F" target="_blank" rel="sponsored nofollow noopener">Voir la boutique Direct Running</a></p>
+        </div>
+        <p>Modèles, prix et mentions de livraison relevés sur Direct Running ; ce contenu ne remplace pas la fiche produit, où les tailles et la disponibilité sont à jour.</p>
+        <p style="font-size:13px;color:#888;">Direct Running 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dda0z0zGPY8MTqKhQyz_bAc_aE3Z7F0uMBoShd6U_aw73Bv3DC0_aYVHsO6ycVnWl2b1ShNcrtYgBHBWAMHF3avg3UjIXkuLjia62_aKeFw_c_c&new=https%3A%2F%2Fdirect-running.fr%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

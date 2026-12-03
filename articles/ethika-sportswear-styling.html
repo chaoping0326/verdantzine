@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethika: Buying Underwear by Fit, Not by Print | Verdant Zine</title>
+    <meta name="description" content="How to shop Ethika without guessing: the four men's fits and the Fit Kit, socks by activity, tees and hoodies, and how the sale rail and 20% code combine.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Sportswear &nbsp;&middot;&nbsp; <time datetime="2026-10-10">10 Oct 2026</time></div>
+    <span class="chip">Sportswear</span>
+    <h1 class="display">Ethika: Buying Underwear by Fit, Not by Print</h1>
+        <p>Ethika is a brand you find through a print and buy again for a fit, which is the opposite of how most clothing shops are arranged. The homepage leads with colour and pattern, but the men's section is organised by cut — Staple, Mid, Alternate, Boxer and a Fit Kit — and those five words decide whether the pair you order is the pair you keep wearing. Start with the fit names and the prints become the easy part.</p>
+        <p>The shop is also split by audience rather than by product: Men, Women, Boys, Girls and Toddlers. That is a useful structure if you are buying for a household and a frustrating one if you are buying a gift, because the same print can exist in several sections. Decide the person first, then the section, then the print.</p>
+        <h2>Four Fits and One Kit</h2>
+        <p>The men's underwear menu lists Staple, Mid, Alternate and Boxer as separate fits, plus a Fit Kit. The honest way to read that is as a vocabulary: each name is a cut, and the difference between them is the thing you cannot see in a product photograph. Nobody can tell you which one suits you from a screen, which is exactly why the Fit Kit exists — it is the brand admitting that the choice is physical.</p>
+        <table>
+            <thead><tr><th>Section</th><th>What is in it</th><th>Sale examples seen</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Underwear fits</td><td>Staple, Mid, Alternate, Boxer, Fit Kit</td><td>Ignite Mid at $10 from $22</td></tr>
+            <tr>
+            <td>Underwear, patterned</td><td>Embossed prints in the same fits</td><td>Embossed Python Staple at $15 from $28</td></tr>
+            <tr>
+            <td>Socks</td><td>No-Show, Crew, Low Crew, Moto</td><td>Sold alongside the underwear fits</td></tr>
+            <tr>
+            <td>Tanks and tees</td><td>Ribbed Tank, Slim Fit, Classic Fit, Graphic, Graphic LS</td><td>Part of the same size run</td></tr>
+            <tr>
+            <td>Bottoms</td><td>Basketball Short, ¾ Tight, Lounge Pant</td><td>Embossed Python ¾ Tight at $15 from $42</td></tr>
+            <tr>
+            <td>Outer layers and hats</td><td>Hoodie, Polo Shirt, Athletic, Trucker, Boonie, Beanies, Shiesty</td><td>One-size items, so no fit risk</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c3e0mu0vztC_b_bAz3PCbX1_adpafTiIJTzwbFw5yAWQKT2gTbCPBYxmUdLo_aP6WrBMH2L_bSZS_apKObJWODR4x_aNEXARHGySbNxT7CyVg_c_c&new=https%3A%2F%2Fwww.ethika.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Ethika</a>.</p>
+        <h2>Use the Sale Rail as a Fit Test</h2>
+        <p>The markdowns on this site are unusually useful for a first order, because they let you test a cut for $10 to $15 instead of at full price. Ignite in the Mid fit at $10 against $22, Embossed Python in the Staple fit at $15 against $28, and the ¾ Tight at $15 against $42 are all cheap experiments. Buy two different fits rather than two prints of the same fit — the second print teaches you nothing.</p>
+        <p>There is a second reason to shop the sale rail first: the discounted pairs are the ones the brand has already committed to, so you are not paying a premium for this season's print. If the cut is right, the print being last season is irrelevant. If the cut is wrong, you have lost $15 rather than $30.</p>
+        <p>That is the single most useful piece of advice for this brand. A drawer of ten pairs in one cut that turns out to be wrong is an expensive lesson; two cheap pairs in different cuts is a measurement.</p>
+        <h2>Socks Are Their Own Product Line</h2>
+        <p>The sock menu is more specific than most underwear brands bother with: No-Show, Crew, Low Crew and Moto. Those four are not colour variants, they are answers to different shoes. No-show for low trainers, crew for boots and cold weather, low crew for the middle ground, moto for whatever you ride in. If you are replacing a drawer, buy one of each and let the washing machine tell you which one you actually reach for. Socks are also the cheapest way to test whether the brand's sizing runs the way you expect before committing to underwear.</p>
+        <h2>Tees, Hoodies and the One-Size Shortcut</h2>
+        <p>The clothing beyond underwear is where the site is easiest and least risky. Tanks and tees come in Slim Fit and Classic Fit, which is the only meaningful decision, and graphic tees are a print choice on top of it. Hoodies, polos and hats sit at the end of the page where fit matters least — hats are one-size, so a Trucker, Boonie, Beanie or Athletic Hat is a purchase you cannot get wrong. The Shiesty mask is the one item that depends entirely on how you intend to wear it.</p>
+        <h2>What Not to Buy</h2>
+        <ul>
+            <li>Five pairs of one fit before you have worn one. Buy two fits, then commit.</li>
+            <li>Two prints in the same cut as a first order. It doubles the price and halves what you learn.</li>
+            <li>Socks in a single style if you have never bought the brand before. The four styles exist for four situations.</li>
+            <li>A graphic tee in Slim Fit because the print looked good. The cut is the purchase; the print is the decoration.</li>
+            <li>A Shiesty mask as an everyday item. It is a specific piece with a specific use.</li>
+            <li>Toddler or kids sizes bought in the men's section. The audience split exists to prevent exactly this.</li>
+        </ul>
+        <blockquote><p>With underwear, the print is what makes you pick it up and the fit is what makes you buy it again. Shop in that order and you only pay once.</p></blockquote>
+        <h2>The 20% Code and the Sizing Maths</h2>
+        <p>Joining the list gets 20% off a first order, and the sign-up is on the homepage rather than buried at checkout. Read the terms before you use it, since the offer is tied to marketing messages, and decide whether that trade is worth 20% on a first order — for a $60 basket it usually is, for a single pair on sale it is not worth the inbox traffic. The code is a first-order incentive, so build the whole basket before you apply it rather than testing it on one item. A first order built around two fits and a sock style, with the code applied once, is the cleanest way to use it.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c3e0mu0vztC_b_bAz3PCbX1_adpafTiIJTzwbFw5yAWQKT2gTbCPBYxmUdLo_aP6WrBMH2L_bSZS_apKObJWODR4x_aNEXARHGySbNxT7CyVg_c_c&new=https%3A%2F%2Fwww.ethika.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Ethika</a></p>
+        </div>
+        <p>Two fits, one sock style, one print. That is a first order that produces information rather than just underwear, and the second order is the one where you buy the drawer. The prints will change by then; the fit names will not.</p>
+        <p style="font-size:13px;color:#888;">Ethika 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c3e0mu0vztC_b_bAz3PCbX1_adpafTiIJTzwbFw5yAWQKT2gTbCPBYxmUdLo_aP6WrBMH2L_bSZS_apKObJWODR4x_aNEXARHGySbNxT7CyVg_c_c&new=https%3A%2F%2Fwww.ethika.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

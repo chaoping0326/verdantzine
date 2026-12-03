@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALLDATA DIY: Picking a Plan Length That Fits the Job | Verdant Zine</title>
+    <meta name="description" content="A practical look at ALLDATA DIY plans: the one-month, one-year and three-year options, what the 30,000-vehicle library includes, and when it pays off.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Automotive &nbsp;&middot;&nbsp; <time datetime="2026-11-05">5 Nov 2026</time></div>
+    <span class="chip">Automotive</span>
+    <h1 class="display">ALLDATA DIY: Picking a Plan Length That Fits the Job</h1>
+        <p>Three prices decide almost everything on ALLDATA DIY: $19.99 for one month, $59.99 for one year and $129.99 for three years. They buy exactly the same information for one vehicle — the only thing that changes is how long you can keep looking at it. That is an unusually clean pricing structure, and it is worth thinking about properly, because the wrong plan is either an expensive weekend or a subscription you forget to cancel.</p>
+        <h2>The plan ladder is about time, not content</h2>
+        <p>Because the content is identical, the only question is how much time the job will take. A brake job, a coolant leak or a single diagnostic trouble code is a one-month purchase. A year covers a service interval cycle, a set of tyres and the MOT-adjacent work that piles up on an older car. The three-year plan exists for people maintaining one vehicle long term, and it is the one the site labels as best value.</p>
+        <table>
+            <thead><tr><th>Plan</th><th>Price seen</th><th>Realistic use</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>1 month</td><td>$19.99</td><td>One repair, one diagnosis, one weekend</td></tr>
+            <tr>
+            <td>1 year</td><td>$59.99</td><td>A full service cycle plus two or three repairs</td></tr>
+            <tr>
+            <td>3 years</td><td>$129.99</td><td>Long-term ownership of one car</td></tr>
+            <tr>
+            <td>Extra vehicles</td><td>Added before checkout</td><td>Second car, project car, family car</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3707_bRzddISWbyuH_aQrtlVhrd9oibCTdSohcy_aRqEAs3M2vdMCohi9LKV9oZpyG0Lh3PcpIkqF7WY8tw39Ps8FyrE4vFfWEhjXYK3Q_c_c&new=https%3A%2F%2Fwww.alldatadiy.com" target="_blank" rel="sponsored nofollow noopener">Shop Alldatadiy</a>.</p>
+        <p>All three are one-time payments rather than rolling subscriptions, which changes the maths. There is no cancellation to remember, so the question is not how long you will keep paying but how long you will keep needing the information. If you are unsure, buy the month, finish the job, and buy again only if a second job appears.</p>
+        <h2>What you are actually buying access to</h2>
+        <p>The library covers more than 30,000 vehicles, and the structure follows what a technician would use rather than what a bookshop would sell. Four layers matter most. Maintenance: service interval tables and maintenance charts. Diagnosis: technical service bulletins, recalls, diagnostic trouble codes and diagnostic flow charts. Repair: step-by-step procedures straight from the manufacturer, with diagrams. Wiring: interactive colour wiring diagrams that let you trace a circuit rather than squint at a scanned page.</p>
+        <ul>
+            <li><strong>Maintain</strong> — service interval tables and maintenance charts for your exact model.</li>
+            <li><strong>Diagnose</strong> — TSBs, recalls, DTCs and diagnostic flow charts.</li>
+            <li><strong>Repair</strong> — unedited manufacturer procedures with supporting diagrams.</li>
+            <li><strong>Wiring</strong> — interactive colour diagrams for tracing wires, circuits and components.</li>
+            <li><strong>Vehicle selection</strong> — year, make and model specific, with extra vehicles added before checkout.</li>
+        </ul>
+        <p>The phrase the site uses is factory-direct, and it means the information is not rewritten for a consumer audience. That is the main reason people pay: the procedure matches what a dealer technician would follow, including torque figures, fluid specifications and the order of operations that generic manuals compress or skip.</p>
+        <h2>Which kind of owner gets value</h2>
+        <p>The site splits its audience three ways, and the split is a fair description of who benefits. Heavy DIYers get the same factory information professionals use, which is the whole point. Light DIYers get recalculated value from routine maintenance and the diagnostic layer, especially the TSBs and recall information that may affect a safety issue. Student mechanics get the tools they will be expected to use in a workshop.</p>
+        <p>The honest read is that this is not a beginner's product. Two of the published testimonials say so directly: one notes that the level of detail and nomenclature requires more than entry-level knowledge, particularly on electrical diagrams, and another praises the search function precisely because most factory manuals do not have one. If you cannot identify a component by name, the wiring section will be hard work.</p>
+        <blockquote><p>ALLDATA DIY saved my butt multiple times. Better than any off-the-shelf repair book.</p></blockquote>
+        <h2>The workflow, in three steps</h2>
+        <p>The site reduces the process to finding your vehicle, choosing a plan and subscribing, with extra vehicles added before checkout. Do the vehicle step carefully: the value of the whole subscription depends on selecting the exact year, make and model, because procedures and wiring diagrams change between facelifts and engine codes. If a job is for a second car, add it in the same order rather than buying a second subscription later.</p>
+        <p>One practical habit: save the pages you use to PDF before the subscription lapses. The information is licensed rather than sold, so access ends when the term ends, and a brake procedure you have already used is worth keeping. That is also the argument for the three-year plan — not more content, but less risk of losing it mid-job.</p>
+        <h2>Who should buy the month instead</h2>
+        <p>If you are diagnosing a single fault, buy the month and be disciplined about it. The trap is paying $19.99 intending to cancel, then finding a second fault a fortnight later and buying a second month. Two months is a third of the annual price, so the crossover arrives faster than it feels.</p>
+        <p>Where the product is weaker is anything outside the vehicle: it is not a forum, not a video course and not a substitute for a torque wrench you do not own. It is a reference library with a search box, and its parentage is worth knowing — ALLDATA is an AutoZone company and has been since 1996, with AutoZone operating more than 6,000 stores across the US, Puerto Rico and Mexico. That background explains both the depth of the OEM data and the retail tone of the site.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3707_bRzddISWbyuH_aQrtlVhrd9oibCTdSohcy_aRqEAs3M2vdMCohi9LKV9oZpyG0Lh3PcpIkqF7WY8tw39Ps8FyrE4vFfWEhjXYK3Q_c_c&new=https%3A%2F%2Fwww.alldatadiy.com" target="_blank" rel="sponsored nofollow noopener">Choose your ALLDATA DIY plan</a></p>
+        </div>
+        <p>The decision, reduced: one job, one month; one year of ownership, one year; a car you intend to keep, three years. Add every vehicle you own to the same order, save what you read, and pick the plan by the calendar rather than by the discount. Prices and plan labels are shown on the site, so confirm them before you subscribe.</p>
+        <p style="font-size:13px;color:#888;">Alldatadiy 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3707_bRzddISWbyuH_aQrtlVhrd9oibCTdSohcy_aRqEAs3M2vdMCohi9LKV9oZpyG0Lh3PcpIkqF7WY8tw39Ps8FyrE4vFfWEhjXYK3Q_c_c&new=https%3A%2F%2Fwww.alldatadiy.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

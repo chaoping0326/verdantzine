@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clash Tested: CLOT Gazelle and Superstar, Worn Loud | Verdant Zine</title>
+    <meta name="description" content="How to style the CLOT Gazelle in Linen Khaki/Blue and all four CLOT Superstar colourways, with trouser shapes, colour collisions and the CLOT Track Top, Pink Quarter Zip and graphic tees.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Sneakers &nbsp;&middot;&nbsp; <time datetime="2026-11-11">11 Nov 2026</time></div>
+    <span class="chip">Sneakers</span>
+    <h1 class="display">Clash Tested: CLOT Gazelle and Superstar, Worn Loud</h1>
+
+    <p>Here is the problem with a very good sneaker. Everyone styles it the same way. Black track top, black trousers, shoe as the only colour, done. It is safe, it is clean, and it makes a pair that was designed to be looked at disappear into a uniform.</p>
+    <p>CLOT &mdash; Edison Chen's label &mdash; has five colourways sitting in the adidas Originals by EDC section right now: the <strong>Gazelle in Linen Khaki/Blue</strong>, the <strong>Superstar in Tan</strong>, the <strong>Superstar in Orange</strong> (the FW26 colour), the <strong>CLOT x BAPE&reg; Superstar in White</strong>, and the <strong>Patchwork Superstar in Multi</strong>. Five shoes, five completely different jobs. Treat them as one family and you will wear them all badly. Treat them as five separate decisions and the wardrobe opens up.</p>
+    <p>All of it is on <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a22eR191p_bDQV7WQ0moSEb9P84_b1Yp0geYu2Q8ZpELK8uXeF1A5Ax3_aucVGpDEBK_aD9uJtl6RJf_bwd5_bWPqMqpy560CZCmNNUuUUDw_c_c&new=https%3A%2F%2Fjuicestore.com%2F" rel="sponsored nofollow noopener">JUICESTORE's CLOT line-up</a> &mdash; the Hong Kong retailer that carries the whole thing, plus the track top, the pink quarter zip and the graphic tees. Prices move with the page and the 11.11 sale, so check the live tag before calling anything a bargain.</p>
+
+    <h2>Start With the Trouser, Not the Shoe</h2>
+    <p>Ninety percent of bad sneaker outfits are trouser failures. The shoe is fine. The hem is wrong. A Gazelle is a low, narrow terrace shoe, and it wants a hem that stops at or just above the ankle &mdash; straight leg, cropped, or a wide leg that breaks once. A Superstar sits on a shell toe and a thicker sole, so it can carry a wider trouser &mdash; and it will swallow a skinny jean.</p>
+    <p>Two shapes do almost all the work. <strong>Straight and slightly cropped</strong> for the Gazelle. <strong>Wide, with one clean break</strong> for the Superstar. Everything else is a variation. If your trousers pool on the floor, no colourway will save the look.</p>
+
+    <div class="pull"><p>Fix the hem before you buy the colourway.</p></div>
+
+    <h2>The Gazelle: Linen Khaki/Blue Is a Neutral</h2>
+    <p>The quietest shoe in the line-up, and the one you will wear the most. Linen khaki with a blue accent behaves like a desert boot with a stripe: it eats earth tones, sits next to olive, cream, sand and mid-blue denim, and makes a plain white tee look considered.</p>
+    <p>Where people go wrong is matching the blue. Do not put a bright blue top on with a shoe that has a blue accent &mdash; that is not a colour story, that is a highlight. Let the blue be a detail and keep everything above it in <strong>black, ecru, olive or indigo</strong>. A black CLOT Track Top and a straight olive trouser is the safest excellent outfit in this entire article.</p>
+    <p>Wear it with: black, olive, ecru, indigo. Do not wear it with: a second khaki that is two shades off, or anything neon.</p>
+
+    <h2>The Superstar: Four Colourways, Four Jobs</h2>
+    <p>The Tan Superstar is the everyday one. Tan leather-adjacent uppers love brown, olive, cream and grey, and they look best with a pleated straight trouser and a white tee. This is the pair you can wear to a meeting and to a bar on the same day, and nobody will think you changed.</p>
+    <p>The Orange FW26 is the loud one, and it is the only piece in your outfit that is allowed to be orange. Navy, charcoal or full black above it, always. The moment a second warm colour appears &mdash; a tan bag, a red cap, a brown jacket &mdash; the shoe stops being a statement and starts being an accident. Orange plus grey is the most underrated combination in menswear and the one we would pick first.</p>
+    <p>The CLOT x BAPE&reg; Superstar in White is the cleanest and the most photogenic, which makes it the one that needs the most discipline. White shoes want contrast above them, or they want an entirely tonal outfit. Black track top and dark trousers: contrast. Cream knit, ecru trouser, white shoe: tonal. White shoe, mid-blue jean, graphic tee: fine on a Tuesday, not on a night out.</p>
+    <p>The Patchwork Superstar in Multi is the one that is ugly just right. It is deliberately mismatched, it is not subtle, and it is the only piece of pattern you should be wearing. <strong>Plain black trouser, plain tee, no logo, no second print.</strong> Then it is the best thing in the room. Add a graphic tee and it becomes a costume.</p>
+
+    <h2>Colour Collisions That Actually Work</h2>
+    <p>Three pairings that look wrong on paper and right on a person.</p>
+    <ul>
+        <li><strong>Pink quarter zip + Linen Khaki/Blue Gazelle + navy trouser.</strong> Pink and khaki is a classic collision, and the blue accent on the shoe quietly links back to the trouser. Loud on top, calm below.</li>
+        <li><strong>Orange FW26 Superstar + grey wide trouser + black track top.</strong> Grey is the only neutral that makes orange look expensive instead of sporty. Nothing else in the outfit gets to be warm.</li>
+        <li><strong>Patchwork Multi + all black + one white graphic.</strong> The patchwork supplies every colour at once, so the rest of the outfit is a frame. A white CLOT FC T-Shirt is the only print allowed, and only because it is monochrome.</li>
+    </ul>
+    <p>The rule underneath all three: <strong>two colours plus a neutral, and the shoe is allowed to be the second colour.</strong> If the shoe is multicolour, you get zero other colours. That is the trade.</p>
+
+    <h2>What Goes Up Top</h2>
+    <p>The <strong>CLOT Track Top in Black</strong> is the piece that makes every one of these shoes easier. Black above, colour below, done &mdash; it works with the BAPE white for contrast, with the Patchwork as a frame, and with the Tan as a straight-up tonal outfit.</p>
+    <p>The <strong>CLOT Quarter Zip Up in Pink</strong> is the loud option, and it only works with two of the five shoes: the Tan Superstar and the Gazelle. Pink plus orange is a fight, and pink plus patchwork is a carnival. Wear it with grey or navy trousers and let the pink be the only warm thing you have on.</p>
+    <p>Graphic tees: the <strong>CLOT FC Flower T-Shirt in Black</strong>, the <strong>CLOT Dragon T-Shirt in Pink</strong> and the <strong>CLOT FC T-Shirt in White</strong> are three different volumes of the same idea. One graphic per outfit, maximum. If the tee is the Pink Dragon, the pink quarter zip is now off-limits &mdash; two pinks is one too many, always.</p>
+
+    <h2>The Full Matrix</h2>
+    <p>Five shoes, five outfits, one column for how loud you will be. Read it as a menu, not a ranking.</p>
+    <table>
+        <tr><th>Shoe</th><th>Trouser</th><th>Top</th><th>Colour play</th><th>Volume</th></tr>
+        <tr><td><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a22eR191p_bDQV7WQ0moSEb9P84_b1Yp0geYu2Q8ZpELK8uXeF1A5Ax3_aucVGpDEBK_aD9uJtl6RJf_bwd5_bWPqMqpy560CZCmNNUuUUDw_c_c&new=https%3A%2F%2Fjuicestore.com%2F" rel="sponsored nofollow noopener">Gazelle</a> (Linen Khaki/Blue)</td><td>Straight, cropped, olive</td><td>Black Track Top</td><td>Khaki + blue detail</td><td><b>Quiet</b></td></tr>
+        <tr><td>Superstar (Tan)</td><td>Pleated straight, brown</td><td>White FC T-Shirt</td><td>Tonal earth</td><td>Medium</td></tr>
+        <tr><td>Superstar (Orange FW26)</td><td>Wide, black</td><td>Black Track Top</td><td>Orange is the only warm tone</td><td><b>Loud</b></td></tr>
+        <tr><td>Superstar x BAPE&reg; (White)</td><td>Dark straight</td><td>Pink Quarter Zip</td><td>White + pink, nothing else</td><td>Loud</td></tr>
+        <tr><td>Patchwork Superstar (Multi)</td><td>Plain black wide</td><td>Plain tee, no print</td><td>No other colour permitted</td><td><b>Maximum</b></td></tr>
+    </table>
+
+    <h2>Buying It Without Getting Buried</h2>
+    <p>Practical notes, because this is a Hong Kong retailer and the shipping maths matter. <strong>U.S. orders ship free above $300</strong>; Hong Kong orders ship free above HK$800, excluding sale, collaboration and special items. There is a <strong>LOYALTY PROGRAM</strong> if you are going to buy more than one pair, and there are physical <strong>LOCATIONS</strong> in Hong Kong if you would rather try the fit first. There is also an official iOS and Android app.</p>
+    <p>On the 11.11 sale: the discount badges on the site range from around -9% to -65%, and that spread tells you everything. Deep cuts sit on the slow movers. Collaboration pieces &mdash; which is most of what is in this article &mdash; tend to sit at the shallow end, and several carry a LIMITED STOCK flag. So do not wait for a collab to hit -65%. Buy the colourway you actually want at the price on the page, and treat the sale as a bonus if it happens to land.</p>
+    <p>And do not buy the sale colourway you did not want. A discounted shoe you feel lukewarm about is the most expensive thing in this article, because you will never wear it and you will buy the right one anyway.</p>
+
+    <div class="verdict">
+        <h4>The verdict</h4>
+        <div class="n">4 / 4</div>
+        <p>Four Superstar colourways, four clean jobs, one Gazelle that quietly out-works all of them. The trick is not the shoe. It is refusing to let anything else in the outfit compete. Fix the hem, pick two colours, and let the loud pair be the loudest thing you own that night.</p>
+    </div>
+
+    <div class="pros-cons">
+        <div class="pros"><h3>We loved</h3><ul><li>Five colourways that do not overlap in function</li><li>Gazelle works with almost any trouser you own</li><li>Track top and quarter zip make styling decisions easy</li></ul></div>
+        <div class="cons"><h3>Not so much</h3><ul><li>Patchwork and orange punish a busy outfit</li><li>Collab stock is thin and flagged LIMITED STOCK</li><li>The sale rarely reaches the collaboration pieces</li></ul></div>
+    </div>
+
+    <div class="cta">
+        <h3 class="display">Shop the CLOT line</h3>
+        <p>We link the official JUICESTORE store. Authentic by default, and the price you pay is the price on the page.</p>
+        <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a22eR191p_bDQV7WQ0moSEb9P84_b1Yp0geYu2Q8ZpELK8uXeF1A5Ax3_aucVGpDEBK_aD9uJtl6RJf_bwd5_bWPqMqpy560CZCmNNUuUUDw_c_c&new=https%3A%2F%2Fjuicestore.com%2F" target="_blank" class="btn" rel="sponsored nofollow noopener">See Every Colourway</a>
+    </div>
+</article>
+<div class="related">
+    <h2 class="display">Read next</h2>
+    <a href="johnnie-o-holiday-party-dressing.html">Top Shelf, Front Door: Three Johnnie-O Party Looks</a>
+    <a href="adidas-originals-loud-styling-rules.html">Five Rules for Wearing adidas Originals Loud</a>
+    <a href="chunky-sneakers-wear-or-not.html">Chunky Sneakers: Wear Them or Don't</a>
+</div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

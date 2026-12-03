@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLUETTI US: Base Unit First, Expansion Battery Second | Verdant Zine</title>
+    <meta name="description" content="The US store sells three stations, not fourteen products. How to read the Apex and Elite tiers by watts and watt-hours, and when the TT-30 and 50A kits pay off.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Lifestyle &nbsp;&middot;&nbsp; <time datetime="2026-10-28">28 Oct 2026</time></div>
+    <span class="chip">Lifestyle</span>
+    <h1 class="display">BLUETTI US: Base Unit First, Expansion Battery Second</h1>
+        <p>Most of the BLUETTI US page is not a product list, it is a configurator written as a price list. The same station appears alone, with one expansion battery, with two, with a charger, with a charging cable, with a trolley. Once you notice that, the fourteen or so line items collapse into three machines and a handful of accessories, and the buying question stops being which model to buy and becomes how far to extend the one you already chose. The page even organises the rest under headings that admit it — Most Popular, FridgePower, and a strip called one stop to get all kinds of power solutions.</p>
+        <h2>Three Machines, Priced Four Ways</h2>
+        <p>The <strong>BLUETTI Elite 300</strong> at <strong>$1,199</strong> is listed as 2,400W and 3,014Wh. The <strong>Apex 300 Versatile Power Station</strong> at <strong>$1,499</strong> is listed as 3,840W and 2,764.8Wh. The <strong>BLUETTI Elite 400</strong> at <strong>$1,499</strong> is listed as 2,600W and 3,840Wh. Read those three lines together and the shape of the range appears: at the same <strong>$1,499</strong>, the Apex 300 sells output and the Elite 400 sells storage. That single split is the most useful fact on the page, because it tells you which spec you are actually paying for.</p>
+        <h2>Where Each Starting Point Lands</h2>
+        <table>
+            <thead><tr><th>Starting point</th><th>Listed spec</th><th>Price</th><th>Right call when</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Elite 300</td><td>2,400W / 3,014Wh</td><td>$1,199</td><td>One heavy appliance plus a fridge, on a budget</td></tr>
+            <tr>
+            <td>Apex 300</td><td>3,840W / 2,764.8Wh</td><td>$1,499</td><td>You need headroom for a big motor start</td></tr>
+            <tr>
+            <td>Elite 400</td><td>2,600W / 3,840Wh</td><td>$1,499</td><td>You need hours, not peak watts</td></tr>
+            <tr>
+            <td>Apex 200</td><td>Versatile station</td><td>$1,099</td><td>A small rig or a single circuit, expandable later</td></tr>
+            <tr>
+            <td>10kWh RV Kit</td><td>Kit</td><td>$5,499</td><td>You own the vehicle and the install already</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=f5f1qaW7GVCC7M8fC0Crt4gs_bcbkjLcp9007pDwbkDFLYMG1iArYJHiV9QTOjTeO_bkv7iN_a6YOHx6RRIE_bEtRd_bKFtjaqEOceWcfiQ_c_c&new=https%3A%2F%2Fbluettipower.com" target="_blank" rel="sponsored nofollow noopener">Shop Bluettipower</a>.</p>
+        <p>The table is deliberately short, because the rest of the catalogue is the same three machines wearing accessories. Note that the <strong>Apex 200</strong> at <strong>$1,099</strong> is the cheapest way into the expandable Apex line, and that everything above it in the Apex column is a bundle of that station plus a battery, a charger or a cable rather than a different machine.</p>
+        <h2>Watts First, Watt-Hours Second</h2>
+        <p>The order in which you check the two numbers decides whether you buy the right unit. Watts decide what will start: a compressor, a pump or a motor draws a surge well above its running figure, so a 2,400W station and a 3,840W station behave very differently on the same appliance even though their stored energy is close. Watt-hours decide how long it runs afterwards. If your problem is one appliance that trips the station, pay for the Apex 300's 3,840W. If your problem is a long night of small loads, the Elite 400's 3,840Wh is the better <strong>$1,499</strong> — and the Elite 300 at <strong>$1,199</strong> is the honest compromise when you cannot fix both.</p>
+        <h2>The RV Pieces Are Not Upgrades</h2>
+        <p>Three line items only make sense if you already own the vehicle. The <strong>Apex 200 + B500K + 30A TT-30 AC Charging Cable</strong> at <strong>$2,799</strong> is priced around the 30-amp RV pedestal, which is the standard hookup at most North American campsites. The <strong>Apex 300 + B300K + 50A AC Charging Cable</strong> at <strong>$2,928</strong> is the larger-pedestal version of the same idea. The <strong>10kWh RV Kit</strong> at <strong>$5,499</strong> is a different category of purchase altogether — that is an installed system, not a portable one. If you are not plugging into a pedestal, all three are money spent on a connector you will not use.</p>
+        <h2>Two Accessories Worth Their Line Item</h2>
+        <p>The <strong>Foldable Trolley 2</strong> appears bundled with the Apex 300 at <strong>$3,048</strong>, and the difference against the cable bundle at <strong>$2,928</strong> is the trolley. For a station in this weight class, moving it is a real problem, so the trolley is the accessory that changes how often you use the thing. The second is solar input: the <strong>Apex 200 + Charger 2 + 2 × 350W</strong> at <strong>$2,599</strong> is the only configuration on the page that prices a serious panel array, and panels are what turn a blackout backup into something you use every week.</p>
+        <h2>A Buying Order That Avoids Two Stations</h2>
+        <ul>
+            <li>Measure the appliance first: write down its running watts and its startup surge before you look at prices.</li>
+            <li>Buy the base station that clears the surge, not the one that clears the budget.</li>
+            <li>Add one expansion battery before you add a second station — two stations do not share a load, one station with more capacity does.</li>
+            <li>Add the trolley if the station will move between rooms or into a vehicle.</li>
+            <li>Add panels last, and only if you have somewhere to put them that gets direct sun.</li>
+        </ul>
+        <h2>What to Skip</h2>
+        <p>Skip the 10kWh RV Kit unless the vehicle and the install are already decided; it is the largest single number on the page and the one with the least flexibility. Skip the charger bundle if you already own a compatible charger. Skip any configuration whose only difference from the one below it is a cable, because cables are the cheapest thing to buy later and the most common reason a bundle looks like better value than it is. And skip the largest station on your first purchase: the <strong>Black Friday Early Access</strong> section is where the discounts sit, and a discount on the wrong size is still the wrong size.</p>
+        <blockquote><p>Buy the watts you need to start the load, then buy the watt-hours you need to outlast it. Everything else on this page is a carrying handle.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Pick the base unit by startup surge, decide between output and storage at the <strong>$1,499</strong> step, extend with one battery before considering a second station, and treat RV cables, trolleys and panels as accessories you buy when the reason appears. Current pricing and bundle contents change by promotion, so confirm the configuration on the product page before ordering.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=f5f1qaW7GVCC7M8fC0Crt4gs_bcbkjLcp9007pDwbkDFLYMG1iArYJHiV9QTOjTeO_bkv7iN_a6YOHx6RRIE_bEtRd_bKFtjaqEOceWcfiQ_c_c&new=https%3A%2F%2Fbluettipower.com" target="_blank" rel="sponsored nofollow noopener">Shop BLUETTI</a></p>
+        </div>
+        <p>Model names, listed specifications and prices were read from the US storefront, along with its Black Friday Early Access, FridgePower and RV sections. Bundles and promotions change, so verify the exact configuration and current price on the product page.</p>
+        <p style="font-size:13px;color:#888;">Bluettipower 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=f5f1qaW7GVCC7M8fC0Crt4gs_bcbkjLcp9007pDwbkDFLYMG1iArYJHiV9QTOjTeO_bkv7iN_a6YOHx6RRIE_bEtRd_bKFtjaqEOceWcfiQ_c_c&new=https%3A%2F%2Fbluettipower.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

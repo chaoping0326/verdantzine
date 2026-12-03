@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>North Sails DACH: Segel und Apparel folgen zwei Regeln | Verdant Zine</title>
+    <meta name="description" content="Ein Shop, zwei Geschäfte: bis 30 % auf Apparel, 10 % auf One Design Segel. Wie du in Deutschland, Österreich und der Schweiz richtig auswählst.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Sportswear &nbsp;&middot;&nbsp; <time datetime="2026-09-02">2 Sep 2026</time></div>
+    <span class="chip">Sportswear</span>
+    <h1 class="display">North Sails DACH: Segel und Apparel folgen zwei Regeln</h1>
+        <p>Wer die Seite zum ersten Mal öffnet, bekommt zuerst keine Produkte, sondern eine Frage: Lieferland und Sprache. Für Deutschland, Österreich und die Schweiz ist die Antwort unspektakulär, denn alle drei laufen in Euro — und trotzdem entscheidet genau diese Auswahl, welche Preise, welche Lieferbedingungen und welche Aktionen du danach überhaupt zu sehen bekommst. Erst danach beginnt der Einkauf, und der ist bei North Sails kein Einkauf, sondern zwei: Segel auf der einen Seite, Kleidung auf der anderen.</p>
+        <h2>Zwei Geschäfte unter einem Logo</h2>
+        <p>North Sails beschreibt sich selbst als weltweiter Marktführer im Segelmachen, und dieses Selbstverständnis erklärt den Aufbau des Shops. Die eine Hälfte ist Handwerk: Segel, One-Design-Klassen, Ausrüstung für Regatta und Fahrtensegeln. Die andere Hälfte ist Bekleidung: Apparel und Sailing Gear, vom Funktionslayer bis zur Winterjacke mit Segelwurzeln. Die beiden Hälften haben unterschiedliche Kaufzyklen, unterschiedliche Preise und — wichtig für die Kalkulation — unterschiedliche Rabattregeln. Wer beides in einen Warenkorb legt und einen Rabatt erwartet, hat die Struktur des Shops nicht gelesen.</p>
+        <h2>Die Black-Friday-Rechnung in der DACH-Region</h2>
+        <p>Die Aktion ist auf der Startseite in zwei Zeilen gefasst: bis zu 30 Prozent auf Apparel und Sailing Gear, dazu 10 Prozent auf One Design Segel inklusive kostenloser Lieferung. Das Wort „bis zu“ steht nur bei der Kleidung, und das ist kein Zufall: 30 Prozent sind eine Obergrenze über viele Artikel, 10 Prozent auf Segel dagegen eine feste Größe. Für die Bestellung heißt das, dass du bei Kleidung prüfen musst, welcher Artikel tatsächlich reduziert ist, während du bei einem One-Design-Segel von vornherein weißt, was der Rabatt wert ist.</p>
+        <table>
+            <thead><tr><th>Bereich</th><th>Regel</th><th>Was das für deine Bestellung heißt</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Apparel</td><td>bis zu 30 % Rabatt</td><td>pro Artikel prüfen, nicht vom Maximum ausgehen</td></tr>
+            <tr>
+            <td>Sailing Gear</td><td>bis zu 30 % Rabatt</td><td>gleiche Aktion, andere Kollektion</td></tr>
+            <tr>
+            <td>One Design Segel</td><td>10 % Rabatt, Lieferung frei</td><td>feste Rate, kalkulierbar, gilt nicht für alle Segeltypen</td></tr>
+            <tr>
+            <td>Newsletter-Code</td><td>10 % auf die nächste Apparel-Bestellung</td><td>Segel und North Actionsports Group ausgeschlossen</td></tr>
+            <tr>
+            <td>Mitgliedskonto</td><td>Mitgliederangebote, Deals, Events</td><td>nur sichtbar, wenn du eingeloggt bist</td></tr>
+            <tr>
+            <td>Rabattcode aus dem Newsletter</td><td>einmalig auf Apparel</td><td>nicht für Segel, nicht für Actionsports</td></tr>
+            <tr>
+            <td>Lieferziel</td><td>Deutschland, Österreich, Schweiz in EUR</td><td>die Auswahl bestimmt Preis und Lieferweg</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=6cdbF1xhiHqZD8CDWnTmBooDyroiRr1xokgHKMOdDUeQxU668AsyiDoP1462FEhzVjbXdL5EjkRv5pFtmuF_aoeofBavlnI0qtSQ_asQ_c_c&new=https%3A%2F%2Fwww.northsails.com%2Fen-dach%2F" target="_blank" rel="sponsored nofollow noopener">Shop Northsails</a>.</p>
+        <h2>Der Newsletter-Code ist ein Apparel-Code</h2>
+        <p>Auf der Seite steht ein Angebot, das viele überlesen: 10 Prozent Rabatt auf die nächste Apparel-Bestellung, ausdrücklich unter Ausschluss von Segeln und Produkten der North Actionsports Group. Das ist der zweite Hebel neben der Aktion, und er zeigt sehr klar, wo die Marke ihre Marge schützt. Praktisch bedeutet es: Wer ohnehin eine Jacke oder einen Pullover kauft, kann den Code einsetzen; wer ein Segel bestellt, sollte ihn gar nicht erst einplanen. Ob sich der Code mit der laufenden Aktion kombinieren lässt, steht nicht in der Zeile — kläre das im Warenkorb, bevor du dich auf die Summe verlässt.</p>
+        <h2>Einloggen lohnt sich, aber nicht für alles</h2>
+        <p>Der Shop weist darauf hin, dass Mitglieder Zugang zu Mitgliederangeboten, Deals und Events haben, und dass man sich dafür anmelden muss. Für die DACH-Region ist das der dritte, unsichtbare Preishebel: Manche Konditionen erscheinen erst nach dem Login, und wer als Gast bestellt, sieht sie nie. Der Aufwand ist gering, der Nutzen aber begrenzt — ein Konto macht aus einem Segel kein Sonderangebot. Sinnvoll ist es für alle, die regelmäßig Kleidung kaufen, weil sich die Newsletter- und Mitgliedervorteile dort stapeln, und für alle, die Veranstaltungen in der Region im Blick behalten wollen.</p>
+        <h2>Was diesen Winter neu ist</h2>
+        <p>Unter der Überschrift „Winter Style with Sailing Roots“ zeigt der Shop zwei neue Linien. <strong>Archive</strong> ist die Herrenlinie mit Wollmischungen, Vintage-Branding und Details, die aus der Segelgarderobe kommen; <strong>Ocean Outdoor</strong> ist die Damenlinie mit kräftigeren Texturen, Cocooning-Schnitten und erdigen Wintertönen. Beide sind modisch positioniert, nicht funktional — wer eine Ölzeugjacke für echte Bedingungen sucht, ist im Sailing Gear besser aufgehoben. Wer dagegen eine Jacke für die Stadt sucht, die nach Hafen aussieht, findet sie hier, und die 30 Prozent machen den Unterschied zwischen einer Überlegung und einem Kauf.</p>
+        <h2>Der Newsletter fragt nach deinem Segeltyp</h2>
+        <p>Beim Anmelden stellt der Shop zwei Fragen: welche Art von Segeln dich interessiert — Cruising, Racing oder One Design — und ob du Menswear oder Womenswear sehen willst. Diese zwei Fragen verraten mehr über den Aufbau des Sortiments als jede Kategorieseite, denn die Marke denkt zuerst in Segeltypen und erst danach in Kleidungsgrößen. Wenn dir beim Stöbern vorkommt, du seist in drei verschiedenen Shops gleichzeitig, dann deshalb, weil die Angebote tatsächlich entlang dieser Achsen geschnitten sind.</p>
+        <h2>Der Segel-Finder ist der richtige Einstieg für Segel</h2>
+        <p>Neben Apparel und Sailing Gear führt der Shop einen eigenen Einstieg für Segel, den Sail Finder, dazu getrennte Seiten für Sails, One Design und Sailing Gear. Wer ein Segel sucht, sollte dort beginnen und nicht über die Startseite, weil die Startseite in der Aktionszeit fast nur Kleidung zeigt. Die drei Wege entsprechen drei Käufertypen: Fahrtensegler, Regattasegler und Klassenboot-Segler. Erst wenn klar ist, zu welcher Gruppe du gehörst, wird ein Rabatt auf Segel überhaupt zu einer sinnvollen Größe — vorher ist er nur eine Zahl auf einem Banner.</p>
+        <h2>Sechs Prüfungen vor der Bestellung</h2>
+        <ul>
+            <li>Wähle zuerst Lieferland und Währung, sonst rechnest du mit Preisen, die für dich nicht gelten.</li>
+            <li>Prüfe bei Apparel den einzelnen Artikel: „bis zu 30 %“ ist eine Obergrenze, keine Zusage.</li>
+            <li>Kalkuliere Segel mit den festen 10 Prozent und der kostenlosen Lieferung, nicht mit 30.</li>
+            <li>Setze den Newsletter-Code nur auf Apparel ein, weil Segel und Actionsports ausgeschlossen sind.</li>
+            <li>Logge dich vor dem Vergleich ein, damit Mitgliederangebote überhaupt sichtbar werden.</li>
+            <li>Trenne Mode von Funktion: Archive und Ocean Outdoor sind Wintermode, Sailing Gear ist Ausrüstung.</li>
+        </ul>
+        <blockquote><p>Zwei Produktwelten mit einer Rabattzeile zu vergleichen ist der schnellste Weg, den falschen Artikel zum richtigen Preis zu kaufen.</p></blockquote>
+        <h2>Die Reihenfolge für DACH-Kunden</h2>
+        <p>Erst Region und Währung, dann die Frage, ob du segelst oder dich kleidest, dann die konkrete Linie. Wenn die Antwort Kleidung lautet, prüfe den einzelnen Artikel gegen die 30-Prozent-Obergrenze und setze den Newsletter-Code ein, sofern er sich mit der Aktion verträgt. Wenn die Antwort Segel lautet, rechne mit 10 Prozent und freier Lieferung und ignoriere die Kleidungsprozente. Und wenn du beides brauchst, bestelle getrennt: zwei Bestellungen mit je einer klaren Rabattlogik sind billiger als eine Bestellung, in der du einen Code auf die falsche Hälfte anwendest.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=6cdbF1xhiHqZD8CDWnTmBooDyroiRr1xokgHKMOdDUeQxU668AsyiDoP1462FEhzVjbXdL5EjkRv5pFtmuF_aoeofBavlnI0qtSQ_asQ_c_c&new=https%3A%2F%2Fwww.northsails.com%2Fen-dach%2F" target="_blank" rel="sponsored nofollow noopener">Zum Shop</a></p>
+        </div>
+        <p>Rabatte, Ausschlüsse und Lieferbedingungen sind Aktionsangaben der Seite und können sich ändern; für Deutschland, Österreich und die Schweiz gelten die Preise in Euro nach Auswahl des Lieferziels. Prüfe die Bedingungen im Warenkorb, bevor du bestellst.</p>
+        <p style="font-size:13px;color:#888;">Northsails 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=6cdbF1xhiHqZD8CDWnTmBooDyroiRr1xokgHKMOdDUeQxU668AsyiDoP1462FEhzVjbXdL5EjkRv5pFtmuF_aoeofBavlnI0qtSQ_asQ_c_c&new=https%3A%2F%2Fwww.northsails.com%2Fen-dach%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

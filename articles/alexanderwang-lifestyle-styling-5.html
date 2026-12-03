@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexander Wang Australia: Reading the Range by Hemline, Not Category | Verdant Zine</title>
+    <meta name="description" content="Choose the Location selector, then read the range by hemline: cropped tailoring, drape pieces and single-piece dresses, at the prices the page lists.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Lifestyle &nbsp;&middot;&nbsp; <time datetime="2026-11-09">9 Nov 2026</time></div>
+    <span class="chip">Lifestyle</span>
+    <h1 class="display">Alexander Wang Australia: Reading the Range by Hemline, Not Category</h1>
+        <p>The first choice on alexanderwang.com happens before you look at a single garment: the Location and Language selectors sit in the corner of the page and decide which version of the store you are actually in. Set them once and the rest of the site stays consistent. What does not change between regions is the clothes — the same fourteen pieces appear, listed at the dollar prices the page shows — so the regional question is administrative and the shopping question is the interesting one. That question is not which category you want. It is how much fabric each piece puts on you, and where that lands in your week.</p>
+        <h2>Four Hemlines Do the Work</h2>
+        <p>Ignore the navigation and sort the range by where each piece stops. The first group ends above the hip: the <strong>crystal beltloop cropped blazer</strong> at <strong>$1,295</strong>, the <strong>crystal beltloop mid-rise tailored pant</strong> at <strong>$1,195</strong>, the <strong>crystal beltloop mid-rise mini skort</strong> at <strong>$795</strong> and the <strong>pinstripe skort</strong> at <strong>$525</strong>. The second group falls and drapes: the <strong>asymmetric drape midi dress</strong> at <strong>$695</strong>, the <strong>draped capelet shirt</strong> at <strong>$595</strong> and the <strong>polo dress with heat pressed skirt</strong> at <strong>$795</strong>. The third is a single garment that does the whole outfit, which is the <strong>tweed blazer dress</strong> at <strong>$1,195</strong> and the <strong>pre-styled scarf bustier mini dress</strong> at <strong>$850</strong>.</p>
+        <p>Once you see it that way, the range is not a wardrobe of options but three different arguments about how an outfit gets finished. The crop finishes it at the waist and lets the bottom half do the talking. The drape finishes it with movement and lets the fabric do the talking. The single piece finishes it before you start, and lets you do nothing at all. Almost every genuine decision in this store is a choice between those three, and the prices track the amount of construction each one needs.</p>
+        <h2>The Cropped Tailoring Is the Expensive Register</h2>
+        <p>The two most expensive pieces in the range are both cropped tailoring — the blazer at <strong>$1,295</strong> and the pant at <strong>$1,195</strong> — and they are the ones that behave least like fast fashion. A jacket cut to end above the hip does one specific thing: it raises the visual waist, which is why it makes a straight or wide trouser look deliberate rather than accidental. Worn together with the matching pant, the outfit is complete and office-legal. Worn over a slip dress, the same jacket becomes evening wear. Nothing else in the shop does that much switching, which is the argument for the price.</p>
+        <h2>The Three Registers, Priced</h2>
+        <table>
+            <thead><tr><th>Register</th><th>Pieces</th><th>Price band</th><th>Where it lands</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Cropped tailoring</td><td>Cropped blazer, tailored pant, mini skort</td><td>$795 – $1,295</td><td>Commute, dinner, client-facing days</td></tr>
+            <tr>
+            <td>Drape</td><td>Asymmetric midi dress, capelet shirt, polo dress</td><td>$595 – $795</td><td>Warmer evenings, dinners, travel</td></tr>
+            <tr>
+            <td>Single piece</td><td>Tweed blazer dress, pre-styled mini dress</td><td>$850 – $1,195</td><td>Events where one garment is the outfit</td></tr>
+            <tr>
+            <td>Everyday denim</td><td>Float jean, oversized hoodie, chenille cardigan</td><td>$595 – $695</td><td>Weekends, errands, layering</td></tr>
+            <tr>
+            <td>Tops and knits</td><td>Silk layered cami shirt, crystal twist top</td><td>$495 – $695</td><td>Under tailoring, or alone at night</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dc1fwQTz9qEmWFJMc4B0xlbOuPeaPiQJfERw8lJXqXSbA591eBHvQlmgzuOECQjcOjDWeyEz7AR9KHESBwdVFnQo4vSh0xoEMeupxg_c_c&new=https%3A%2F%2Fwww.alexanderwang.com%2Fau-en%2F" target="_blank" rel="sponsored nofollow noopener">Shop Alexanderwang</a>.</p>
+        <h2>Crystal Is the Connector, Not the Decoration</h2>
+        <p>What links the three registers is the hardware. Crystal belt loops appear on the cropped blazer, the tailored pant, the mini skort and the <strong>float mid-rise relaxed crystal hotfix belt loop jean</strong> at <strong>$595</strong>; crystal also runs through the <strong>crystal twist sleeveless top</strong> at <strong>$695</strong>. That repetition is why a piece bought for work reads correctly at a party without being re-styled: the detail is the through-line, not the fabric or the colour. In practice it means one crystal piece is enough to make the rest of a wardrobe look related, and it means the denim is not the casual exception it appears to be.</p>
+        <h2>The Denim End Is the Practical Half</h2>
+        <p>The <strong>float jean</strong> at <strong>$595</strong> and the <strong>brushed denim oversized hoodie</strong> at <strong>$695</strong> are the two pieces that make the expensive half wearable on a Tuesday. The jean is a relaxed leg on a mid rise, which is the combination that reads casual without reading sloppy, and it is cut to work under the cropped blazer — the proportions were designed to meet. The hoodie is the layer that makes a deliberately oversized silhouette look like a decision rather than a mistake. Add the <strong>textured chenille v-neck cardigan</strong> at <strong>$695</strong> and the daytime half is complete for less than the price of the blazer alone.</p>
+        <h2>An Order That Works</h2>
+        <ul>
+            <li>Set Location and Language first, so the prices and delivery terms you see are the ones that apply to you.</li>
+            <li>Buy one cropped tailored piece before buying two: the blazer and the pant together cost $2,490, and one of them will tell you whether the proportion suits you.</li>
+            <li>Take the denim second — the float jean at $595 extends the life of the tailoring more than a second jacket would.</li>
+            <li>Take a single-piece dress third, and choose between the tweed blazer dress at $1,195 and the pre-styled mini at $850 by whether you want to be tailored or already-styled.</li>
+            <li>Leave the drape pieces until you own something structured; they look best against a hard silhouette.</li>
+        </ul>
+        <blockquote><p>The crop, the drape and the single piece are three ways to finish an outfit. Here the price follows the finishing, not the fabric.</p></blockquote>
+        <h2>What Not to Buy First</h2>
+        <p>The <strong>mini skort</strong> at <strong>$795</strong> and the <strong>crystal twist sleeveless top</strong> at <strong>$695</strong> are the two easiest pieces to buy too early, because both are excellent and both need company. A crystal-hemmed skort with a plain knit reads as half an outfit; the same skort under the cropped blazer reads as the outfit it was designed to be part of. The sleeveless crystal top has the same dependency: it is a layer that wants tailoring over or under it. Buy either one first and you will spend a season trying to build around it.</p>
+        <h2>The Short Version</h2>
+        <p>Choose the register before the garment. Cropped tailoring if you dress for other people, drape if you dress for evenings, a single piece if you want no decisions — and denim underneath all three. The lowest price the page lists is <strong>$175</strong> and the highest is <strong>$1,295</strong>, so there is a way in at every level, but the pieces that carry the range are the tailored ones. The site lists complimentary standard shipping on U.S. orders, so if you are shopping from Australia, confirm your own delivery terms after setting the Location selector rather than assuming the U.S. line applies.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dc1fwQTz9qEmWFJMc4B0xlbOuPeaPiQJfERw8lJXqXSbA591eBHvQlmgzuOECQjcOjDWeyEz7AR9KHESBwdVFnQo4vSh0xoEMeupxg_c_c&new=https%3A%2F%2Fwww.alexanderwang.com%2Fau-en%2F" target="_blank" rel="sponsored nofollow noopener">Shop Alexander Wang</a></p>
+        </div>
+        <p>Product names and prices were read from alexanderwang.com, including the Location and Language selectors and the U.S. shipping line. Regional pricing, stock and delivery terms change, so confirm the current listing in your own region before ordering.</p>
+        <p style="font-size:13px;color:#888;">Alexanderwang 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dc1fwQTz9qEmWFJMc4B0xlbOuPeaPiQJfERw8lJXqXSbA591eBHvQlmgzuOECQjcOjDWeyEz7AR9KHESBwdVFnQo4vSh0xoEMeupxg_c_c&new=https%3A%2F%2Fwww.alexanderwang.com%2Fau-en%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

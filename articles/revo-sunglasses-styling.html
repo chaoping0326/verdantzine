@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revo Sunglasses: Lens, Frame and Face, in That Order | Verdant Zine</title>
+    <meta name="description" content="Fourteen pairs from $199 to $369, nine within $30 of each other. What the price bands do not tell you, how to size a frame, and when Care+ beats a spare pair.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Eyewear &nbsp;&middot;&nbsp; <time datetime="2026-08-25">25 Aug 2026</time></div>
+    <span class="chip">Eyewear</span>
+    <h1 class="display">Revo Sunglasses: Lens, Frame and Face, in That Order</h1>
+        <p>Fourteen pairs, $199 at the bottom and $369 at the top, and nine of them packed between $219 and $249. That clustering is the most useful fact on the page, because it means price is a weak way to choose sunglasses here — a $219 pair and a $249 pair are not a worse and a better product, they are two shapes at almost the same money. So take the decisions in a fixed order: lens, frame, face, price last. By the time the first three are settled, the fourth has usually settled itself, and the pair you end up with is the one that fits rather than the one that cost most.</p>
+        <h2>The Ladder in Numbers</h2>
+        <p>The range breaks into six price positions. Laid out like this, the ladder stops being a ranking and becomes a shape catalogue: the middle bands hold the most choice, and the two ends hold the fewest options rather than the best and worst ones.</p>
+        <table>
+            <thead><tr><th>Band</th><th>Models</th><th>What it means for a buyer</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>$199</td><td>Vertex</td><td>The floor — one pair at the price, no alternatives if the shape does not suit</td></tr>
+            <tr>
+            <td>$219–$229</td><td>Descend N, Harness, Crawler, Caspar</td><td>Four shapes at nearly the same money; choose on fit, not on price</td></tr>
+            <tr>
+            <td>$239–$249</td><td>Annika 2, Cove, Shadow, Winston, Sterling</td><td>Five pairs inside a $10 spread — a shape decision, almost nothing else</td></tr>
+            <tr>
+            <td>$269</td><td>Descend Pro</td><td>The first real step out of the middle</td></tr>
+            <tr>
+            <td>$299</td><td>Jasper</td><td>One pair between the middle and the ceiling</td></tr>
+            <tr>
+            <td>$369</td><td>Horizon, Air 3</td><td>Two pairs share the top of the range</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ef4bTxxhEY7FVr4RbUGNGtve9jSvSBV8HC_b_aBg7qmxuAikEyw6p1LMfPXiu0azAp_bHJbCilXhMHOqncGYyiToQDC7OGtmBaBPJUFwg_c_c&new=https%3A%2F%2Fwww.revo.com" target="_blank" rel="sponsored nofollow noopener">Shop Revo</a>.</p>
+        <h2>Lens: Decide What You Are Looking Through</h2>
+        <p>The page treats the lens as the reason to buy the brand — 'The Revo Difference' is a section heading, not a footnote — so the lens is where the decision starts. But the useful question is not which coating sounds most advanced; it is which light you are buying for. A pair worn for a midday drive and a pair worn for a bright afternoon on water are the same product only on paper: one wants the least tint that still keeps you comfortable, the other wants as much glare control as the lens can give. Read the lens description on the individual product page and match it to the hours you actually wear them, not the two weeks a year you imagine.</p>
+        <h2>Frame: The Only Numbers That Matter</h2>
+        <p>Fit is arithmetic before it is taste. Measure the pair you already wear and like: the total width across the front, the bridge, the temple length. Where the listing gives those figures, hold them against anything you are considering, and treat a drift of more than two or three millimetres as a different pair rather than a variant of the same one. The second fit question is coverage. A frame whose top edge stops below your brow lets light in over the lens, which is why a pair that looks perfect in a photograph can be tiring to wear on a genuinely bright day. Wide face: go wider in the front, not longer in the temple. Narrow face: the reverse, or the frame will rest on your cheeks instead of your nose.</p>
+        <h2>Face Shape Is a Proportion Question</h2>
+        <p>The standard advice — round faces take angular frames, angular faces take round ones — is true and nearly useless, because almost nobody classifies their own face honestly. Two rules that survive that problem: the frame should be as wide as the widest part of your face and no wider, and the frame's shape should differ from the shape of your jaw. A strong square jaw and a square frame compete; a soft jaw and a round frame disappear into the face. Apply both and most of the fourteen pairs eliminate themselves before you have looked at a single price, which is the point of setting the rules before you browse.</p>
+        <h2>Category and Activity Are Two Routes to One Pair</h2>
+        <p>The page offers two ways in, by category and by activity, and they are not duplicates. Category gives you the shape family; activity gives you the use case. Use both, and see whether the pair that wins on shape also wins on use. When the two routes disagree, activity wins — a shape you love that slips, fogs or lets light past the edge will spend its life in the car.</p>
+        <h2>The Ceiling Is Not Automatically the Buy</h2>
+        <p>Horizon and Air 3 share the top price at $369; Vertex stands alone at $199; Descend Pro is the only pair at $269. The $50 between the floor and the middle of the range buys a different shape rather than a different class of product. The honest reading is that a $219 pair that fits you is not a lesser sunglass than a $369 pair; it is a different one. Put the difference into Care+ instead of into the ceiling.</p>
+        <h2>Care+ Is Cheaper Than a Spare Pair</h2>
+        <p>Revo Care+ replaces a lost, stolen or accidentally damaged pair for $59, and the page makes the comparison itself: a premium pair can cost $200 or more, and the cover exists for the day it disappears. The arithmetic is awkward for the classic backup-pair strategy. A second pair at $219 sits in a drawer until you need it and ties up $219 in the meantime, while $59 of cover protects the pair you actually wear. The page also lists free shipping, easy returns and a two-year warranty, and the current Black Friday line is buy one, get one free sitewide — a better deal than Care+ if you genuinely want two different pairs, and a worse one if you want one pair looked after, because two pairs you half-like is not a collection.</p>
+        <h2>Six Rules for Buying One Pair</h2>
+        <ul>
+            <li>Measure your current pair first — frame width, bridge and temple length are the only hard numbers in the decision.</li>
+            <li>Choose the lens for the light you are usually in, not the light you are in on holiday.</li>
+            <li>Treat more than two or three millimetres of frame-width drift as a different pair.</li>
+            <li>Check the top edge against your brow: coverage is what separates a wearable pair from a photograph.</li>
+            <li>Use category and activity together, and let the use case break the tie.</li>
+            <li>Budget $59 for Care+ before you budget for a second pair.</li>
+        </ul>
+        <h2>What Not to Buy</h2>
+        <p>Not the $369 pair as a first purchase unless you have already confirmed the shape — the ceiling is the most expensive place to discover that a frame does not suit you. Not a spare pair as insurance; that is what the $59 replacement is for. Not the $199 Vertex purely as a way of testing the brand if the shape is wrong for you, because a cheap mistake is still a mistake. And not a pair chosen from the activity menu alone: the use case narrows the field, but the frame is what closes the sale.</p>
+        <blockquote><p>The lens is what you buy; the frame is what decides whether you can wear it.</p></blockquote>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ef4bTxxhEY7FVr4RbUGNGtve9jSvSBV8HC_b_aBg7qmxuAikEyw6p1LMfPXiu0azAp_bHJbCilXhMHOqncGYyiToQDC7OGtmBaBPJUFwg_c_c&new=https%3A%2F%2Fwww.revo.com" target="_blank" rel="sponsored nofollow noopener">Shop Revo</a></p>
+        </div>
+        <p>Prices are the ones on the product pages at the time of writing. The Black Friday offer, the warranty terms and stock all change, so confirm both the price and the lens description before checkout.</p>
+        <p style="font-size:13px;color:#888;">Revo 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ef4bTxxhEY7FVr4RbUGNGtve9jSvSBV8HC_b_aBg7qmxuAikEyw6p1LMfPXiu0azAp_bHJbCilXhMHOqncGYyiToQDC7OGtmBaBPJUFwg_c_c&new=https%3A%2F%2Fwww.revo.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

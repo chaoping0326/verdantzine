@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simon Miller: build one look, not five separate purchases | Verdant Zine</title>
+    <meta name="description" content="The Simon Miller homepage sells an outfit, not a grid. How to read the embellished coat, the taffeta skirt and the tassel bags before buying any of them.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Sportswear &nbsp;&middot;&nbsp; <time datetime="2026-08-13">13 Aug 2026</time></div>
+    <span class="chip">Sportswear</span>
+    <h1 class="display">Simon Miller: build one look, not five separate purchases</h1>
+        <p>Simon Miller's homepage does not open with a category grid. It opens with a look: an embellished coat, a sequin mule, a metal clutch and a taffeta skirt, priced apart and photographed together under a single “SHOP NOW” button. That is the argument of the whole store in one banner — the pieces are sold individually, but they are meant to be judged as an outfit. Shopping it like an ordinary multi-brand site, one item at a time, is how you end up with a coat that has nothing to sit next to.</p>
+        <h2>The shop is an outfit, not a catalogue</h2>
+        <p>The navigation lists Dresses, Bags, Tops, Shoes and Skirts as separate collections, and then immediately breaks that logic with edits: New Arrivals, The Holiday Collection, and a seasonal story called Candy Village that gets its own “SHOP NOW” tile several times over. The merchandising is telling you something useful. Categories exist so you can find a replacement; edits exist so you can buy a whole look. If you are shopping for one specific thing — a bag, a pair of shoes — use the category. If you are shopping because you liked the banner, stay in the edit, because that is where the pieces were chosen to work together.</p>
+        <h2>Six pieces and what each one needs</h2>
+        <table>
+            <thead><tr><th>Piece</th><th>Type</th><th>Works with</th><th>Watch out</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Esme Embellished Coat, Lemon Yellow</td><td>Outerwear</td><td>a plain base in black or cream</td><td>reads as evening only, so it is one coat not a daily coat</td></tr>
+            <tr>
+            <td>Effie Taffeta Skirt, Chartreuse</td><td>Skirts</td><td>a fitted knit or a cropped top</td><td>taffeta holds volume at the hip, so check the seat</td></tr>
+            <tr>
+            <td>Gianna Taffeta Tassel Mini Dress, Black Multi</td><td>Dresses</td><td>the metal clutch and a plain shoe</td><td>tassels and embellishment compete if you add more</td></tr>
+            <tr>
+            <td>Sequined Arrow Mule, Chestnut Silver</td><td>Shoes</td><td>cropped hems and bare ankles</td><td>with a metallic clutch it is one shine too many</td></tr>
+            <tr>
+            <td>Metal Concha Clutch, Silver</td><td>Bags</td><td>the mule, and a matte outfit</td><td>hard shell, so check it takes your phone</td></tr>
+            <tr>
+            <td>Carved Fish Bag, Lucky Red</td><td>Bags</td><td>an all-black outfit, as the only colour</td><td>a novelty shape that dates faster than the coat</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=22bbHhF15slOVRPm78Rq4u5AaIsW8Gx7SLxgWT12O2BVyX7FxbwAUBC3VL4tbI5DKeLT2EuzA3pNmW6aSg9FJHZeToY_aINWgM6z5Sg_c_c&new=https%3A%2F%2Fwww.simonmillerusa.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Simonmillerusa</a>.</p>
+        <p>Each piece is strong on its own, and each one has a condition attached. The coat needs a quiet base. The skirt needs a tight top. The mule needs a hem that shows the ankle. The clutch needs a matte outfit to sit against. Nothing here is difficult to wear; the difficulty is that these pieces do not combine at random, which is why the homepage photographs them in fixed groups.</p>
+        <h2>The materials tell you the season</h2>
+        <p>Four materials run through the range and each behaves differently. Taffeta — the Effie skirt, the Gianna mini dress — holds a shape and makes noise when you move, so it is for occasions and small rooms rather than a commute. Velvet, in the Moxie jacket, presses flat where a bag strap sits. Faux leather, in the Nora fringe dress, is the most forgiving of the three in rain and the least forgiving in heat. Sequin and metallic yarn, on the mule and the Roni tassel sweater, catch light and also catch on knitwear. Buy two pieces from the same material family and you get a set; buy across families and you get contrast.</p>
+        <h2>Tassels are the house signature, and the constraint</h2>
+        <p>Tassels appear on the Gianna dress, the Tassel Boxy Clutch and the Roni sweater, and they are the fastest way to recognise the brand in a room. They are also the fastest way to overdo an outfit. A tasselled bag with a tasselled dress is a costume; a tasselled bag with a plain coat is a signature. The same applies to the concha hardware on the Metal Concha Clutch — shell-shaped metal reads best when nothing else on you is metal. The rule for this store is one loud element per outfit, and the rest of the look built to support it.</p>
+        <h2>Lengths, sizes and the fitting you cannot do online</h2>
+        <p>The two things you cannot judge from a styled photograph are length and swing. A mini dress with tassels behaves differently on a 5'2" frame than on a 5'10" one, and a flared skirt that looks cropped on the model may sit at the knee on you. Before ordering, read the stated length and composition on the product page, and check whether the piece is lined — taffeta and velvet almost always need it, faux leather rarely does. Then decide the return plan before the parcel arrives.</p>
+        <ul>
+            <li>Shop the edit, not the category, if you liked the banner: the pieces were chosen to go together.</li>
+            <li>Buy one loud piece per outfit — the tassel bag or the embellished coat, not both.</li>
+            <li>Check the length on the product page before you judge the fit from the photograph.</li>
+            <li>Keep the receipt plan explicit: outerwear and occasion dresses are the two categories most often returned unworn.</li>
+            <li>Ignore the size on the label and use the stated measurements — velvet and taffeta have almost no give.</li>
+        </ul>
+        <h2>What not to buy first</h2>
+        <p>Three pieces are the wrong entry point. The Esme embellished coat is the most distinctive thing on the site and the least versatile — it needs a wardrobe that can support it, not a wardrobe it has to carry. The Carved Fish Bag is the most seasonal; a novelty shape in Lucky Red will look like a different decision in February. And the sequin mule is the piece most likely to be worn once, because a sequinned shoe with a metallic bag and a taffeta dress is three occasions on one evening.</p>
+        <blockquote><p>The homepage is not selling ten products. It is selling one outfit and letting you buy it in instalments.</p></blockquote>
+        <h2>The order that works</h2>
+        <p>If you want the brand's look without the whole bill, build it in this sequence. First a base you already own — black, fitted, quiet. Then the piece that carries the outfit, which for most people is the bag, because a bag survives weight changes and seasons. Then the shoe, once you know which hem you will wear it with. Then the outerwear, and only when you have somewhere to wear it. That order keeps every purchase usable with something you already have.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=22bbHhF15slOVRPm78Rq4u5AaIsW8Gx7SLxgWT12O2BVyX7FxbwAUBC3VL4tbI5DKeLT2EuzA3pNmW6aSg9FJHZeToY_aINWgM6z5Sg_c_c&new=https%3A%2F%2Fwww.simonmillerusa.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Simon Miller</a></p>
+        </div>
+        <p>Pieces, materials and collection names here come from the current homepage and its product tiles; prices sit on each product page and change with the season, so the figure at checkout is the one that applies. Fit claims come from stated measurements, not from styled images.</p>
+        <p style="font-size:13px;color:#888;">Simonmillerusa 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=22bbHhF15slOVRPm78Rq4u5AaIsW8Gx7SLxgWT12O2BVyX7FxbwAUBC3VL4tbI5DKeLT2EuzA3pNmW6aSg9FJHZeToY_aINWgM6z5Sg_c_c&new=https%3A%2F%2Fwww.simonmillerusa.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

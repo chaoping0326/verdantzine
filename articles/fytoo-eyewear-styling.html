@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fytoo: Build a Two-Pair Rotation Instead of One Pair | Verdant Zine</title>
+    <meta name="description" content="Why a second pair costs less than it looks, how the free-shipping threshold changes the basket, and what the 30-day window really covers.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Eyewear &nbsp;&middot;&nbsp; <time datetime="2026-10-12">12 Oct 2026</time></div>
+    <span class="chip">Eyewear</span>
+    <h1 class="display">Fytoo: Build a Two-Pair Rotation Instead of One Pair</h1>
+        <p>Almost everyone owns one pair of glasses and treats the second pair as a luxury, which is backwards. One pair means every scratch is a crisis, every lost frame is an emergency purchase at full price, and every trip becomes a decision about whether to risk the only pair you own. Two pairs turn the same budget into redundancy, and the arithmetic is friendlier than it sounds once you line it up against the store's thresholds. Fytoo's page is a good place to see why, because the offers are stacked in a way that rewards buying twice.</p>
+        <h2>The Second Pair Is Insurance, Not Vanity</h2>
+        <p>Think about where your current pair lives. If the answer is one bag, one bedside table and one car, the pair travels more than you think and takes more punishment than it should. A rotation fixes a practical problem: a pair for the desk, where a screen is always in the same place, and a pair that stays in the bag for the rest. When the bag pair disappears on a train, the desk pair does not stop working.</p>
+        <h2>Match the Pair to the Place</h2>
+        <p>Build the rotation by location rather than by style, because location is what predicts how a frame gets treated. A pair that never leaves the house can be lighter and less protected. A pair that lives in a bag needs a stronger frame and a case that closes. Styling comes after that, and it usually takes care of itself: two frames that suit your face will look different on you anyway.</p>
+        <table>
+            <thead><tr><th>Where the pair lives</th><th>What matters most</th><th>What to spend on</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Desk or home office</td><td>Comfort over hours, stable fit</td><td>A frame you forget you are wearing</td></tr>
+            <tr>
+            <td>Bag or commute</td><td>Frame strength, case quality</td><td>A spare case before a spare style</td></tr>
+            <tr>
+            <td>Car</td><td>Scratch resistance, easy storage</td><td>One dedicated case, kept in the car</td></tr>
+            <tr>
+            <td>Travel and weekends</td><td>Light weight, secure temples</td><td>A frame that grips without pinching</td></tr>
+            <tr>
+            <td>Backup drawer</td><td>Nothing to impress anyone</td><td>The cheapest frame that fits properly</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=f899db3bakhXvzpmekUZB2i0Fapl76hSWBCGD1uDmqUwGfpINeYNYuBS2JFg93yc4whc37AOzVEh_apJbAqIcveQ_bn0_auqSZcsnM3bg_c_c&new=https%3A%2F%2Ffytoo.com" target="_blank" rel="sponsored nofollow noopener">Shop Fytoo</a>.</p>
+        <p>Most households need two of these rows, not five. Pick the two places your current pair actually goes and buy for those.</p>
+        <h2>The Threshold Does the Work</h2>
+        <p>Standard shipping is free on orders of <strong>$69</strong> or more, and that single number reorganises the whole basket. One frame often lands just below it; two frames cross it. Put the shipping you would otherwise pay into the second frame and you have bought redundancy without spending much more than the delivery charge. The same logic applies to the case and the cloth: they are cheap on their own and expensive as a separate shipment.</p>
+        <h2>Stacking the Offers, Honestly</h2>
+        <p>The site runs several promotions at once: a flash sale, a 20% off code, and a buy-one-get-the-second-frame-at-50% offer. Promotions rarely stack the way shoppers hope, so test the combination in the cart before you commit to a plan. What matters is not which code looks biggest but which one applies to the frame you actually want. A 50% second frame is only a bargain if the second frame is one you would have bought anyway.</p>
+        <ul>
+            <li>Put both frames in the cart before applying any code.</li>
+            <li>Check whether the code applies to sale items or only to full-price frames.</li>
+            <li>Compare the 50% second-frame offer with the code on the whole basket.</li>
+            <li>Add a case or cloth if it moves you past the free-shipping threshold.</li>
+            <li>Confirm the pay-in-four option adds no interest or fees before choosing it.</li>
+            <li>Note the loyalty points, but never let them decide the purchase.</li>
+        </ul>
+        <h2>Reading the Price Range</h2>
+        <p>Prices on the page run from <strong>$6.95</strong> to <strong>$42.95</strong>, and they do not all describe the same kind of object: an accessory, a frame and an add-on sit on different lines of the receipt. Add up what you are actually buying rather than comparing the cheapest number with the most expensive one. A rotation built from two modest frames usually costs less than one premium frame plus the shipping you paid twice.</p>
+        <h2>The 30-Day Window, Read Twice</h2>
+        <p>The store advertises a 30-day easy return and exchange, and the detail worth checking before you order is whether a frame that has been fitted with lenses still counts. The frame is returnable in principle; the moment it is cut for your prescription it becomes yours. That single sentence decides whether you should order both frames at once or confirm the first one before the second.</p>
+        <blockquote><p>One pair is a possession. Two pairs are a system, and systems survive bad days.</p></blockquote>
+        <h2>Fit Comes Before Colour</h2>
+        <p>Both frames in a rotation should fit, and fit is three measurements rather than a look: the width across the front, the bridge, and the temple length. A frame that is two millimetres too narrow presses at the temples and leaves a mark by lunchtime; one that is too wide slides and gets pushed up constantly, which is how hinges break. Measure the pair you already own, at home, with a ruler, and buy the second pair close to those numbers.</p>
+        <h2>What to Skip</h2>
+        <p>Skip a second frame in the same shape and a different colour, because it solves nothing the first pair did not. Skip the cheapest frame as the travel pair if the hinges feel loose in your hand. Skip buying two at once if you have never worn this brand before, since the 30-day window is there to be used on one pair first. And skip the points program as a reason to buy — it is a small bonus, not a strategy.</p>
+        <h2>The Order of Operations</h2>
+        <p>Buy the pair you will wear most first, wear it for a week, and note where it slips. Then buy the second pair for the place the first pair does not go, using the free-shipping threshold to decide how much goes in the same basket. Keep the case, keep the receipt, keep an eye on the 30-day window, and treat the promotions as a tiebreaker between two frames you already wanted. That is the whole method, and it survives the next sale.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=f899db3bakhXvzpmekUZB2i0Fapl76hSWBCGD1uDmqUwGfpINeYNYuBS2JFg93yc4whc37AOzVEh_apJbAqIcveQ_bn0_auqSZcsnM3bg_c_c&new=https%3A%2F%2Ffytoo.com" target="_blank" rel="sponsored nofollow noopener">Shop Fytoo</a></p>
+        </div>
+        <p>Prices, codes and return terms change, so check the current listing and the conditions on the product page before ordering.</p>
+        <p style="font-size:13px;color:#888;">Fytoo 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=f899db3bakhXvzpmekUZB2i0Fapl76hSWBCGD1uDmqUwGfpINeYNYuBS2JFg93yc4whc37AOzVEh_apJbAqIcveQ_bn0_auqSZcsnM3bg_c_c&new=https%3A%2F%2Ffytoo.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

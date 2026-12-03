@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Splits59: Airweight, Supplex or French Terry — choose the fabric first | Verdant Zine</title>
+    <meta name="description" content="Splits59 sells the same legging in three fabrics at three prices: how to tell Airweight from Supplex and French Terry, and how to read the sale tiles.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Sportswear &nbsp;&middot;&nbsp; <time datetime="2026-08-09">9 Aug 2026</time></div>
+    <span class="chip">Sportswear</span>
+    <h1 class="display">Splits59: Airweight, Supplex or French Terry — choose the fabric first</h1>
+        <p>Three black leggings, three prices, one shop. Splits59 asks $108 for the Airweight High Waist, $118 for the Icon High Waist Supplex Legging and $134 for the River High Waist Airweight Stirrup — and from the thumbnail alone you cannot tell why. The answer is in the fabric line at the end of each product name, not in the colour. Shopping this site by silhouette is how you end up with two pairs that feel identical and one that does not, so the fabric is the first decision, not the last.</p>
+        <h2>Fabric first, style second</h2>
+        <p>The site organises itself twice. The main menu goes by product type — Leggings, Lifestyle Pants, Flares, Bras & Camis, Sweats, Outerwear — while the second menu goes by material family: Airweight, Rigor, French Terry, Fleece, Rib, Classics, Performance, Made in LA. The second list is the more useful one, because the material decides how the garment behaves in a class, on a plane and in the wash. A legging in Airweight and a legging in Supplex can share a cut and share nothing else.</p>
+        <h2>The fabric map</h2>
+        <table>
+            <thead><tr><th>Fabric</th><th>Where it appears</th><th>What the listing says</th><th>Buy it for</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Airweight</td><td>Robbie and Sara bras, Ella 7/8, Airweight High Waist, Super High Waist 7/8, Pocket Legging, River Stirrup</td><td>nylon and spandex, described as soft Airweight fabric</td><td>hot rooms, travel, a light second-skin layer</td></tr>
+            <tr>
+            <td>Supplex</td><td>Icon High Waist Legging, Raquel Flared Legging</td><td>four-way stretch supplex</td><td>studio work, compression, a held-in feel</td></tr>
+            <tr>
+            <td>French Terry</td><td>Lynx Sherpa Hoodie</td><td>french terry with a sherpa lining in the hood</td><td>warm-up, the walk to the studio, off-duty</td></tr>
+            <tr>
+            <td>Rib and knit</td><td>Madeline Knit Turtleneck, Djuna Jersey Long Sleeve</td><td>rayon and nylon rib; viscose-blend jersey</td><td>layering over a set, not training in it</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=71f3uTnVQcA55NOChDlOf4A0Kq65dAvyNdPvPM9rHUz2pnTybZda9OYdu1GV8fgcsDbs0uqKbW7y54o5XGmjCwFm9hLkioTN9V3_a9A_c_c&new=https%3A%2F%2Fwww.splits59.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Splits59</a>.</p>
+        <p>The pattern is straightforward once written down. Airweight is the lightest family and by far the widest — bras at $82 and $88, leggings at $108 and $118, and the stirrup at $134 — so most silhouettes are available in the light fabric. Supplex is the denser option, appearing mostly in leggings and peaking in the flared Raquel. French Terry and the knits are the top half: a $168 hoodie, a $168 turtleneck, a $78 long sleeve. Want one purchase that covers the most use? Buy Airweight. Want one that feels like equipment? Buy Supplex.</p>
+        <h2>Why the “sale price” often equals the regular price</h2>
+        <p>Several tiles show the same number twice. The Robbie bra reads $88.00 as regular price and $88.00 as sale price; the Ella 7/8 reads $128.00 twice; the Airweight High Waist reads $108.00 twice, and its sale-price field is blank. That is a storefront display habit, not a discount. The real markdowns live in the separate sale section, advertised with “SALE UP TO 70% OFF. MORE STYLES ADDED” and its own shop-sale link. Judge a price by that section, not by the double number on a new-arrival tile.</p>
+        <h2>Lengths and rises: the detail that decides fit</h2>
+        <p>The Raquel flared legging carries a “4 Lengths!” note on the homepage, and that single note is the most useful thing on the page for anyone who has returned a flare that pooled at the ankle. The same silhouette also appears in two colourways at two prices — $118 in black and $134 in black and white — which is a reminder that in this range colour can cost more than fabric. The Airweight range adds a stirrup option at $134 and a super-high-rise 7/8 at $118 alongside the standard 7/8 pocket legging at $118, so height and rise, not just size, are the variables to check.</p>
+        <h2>Five checks before you check out</h2>
+        <ul>
+            <li>Read the fabric word in the product name: Airweight, Supplex, French Terry and knit behave differently at the same price.</li>
+            <li>Ignore a sale tile whose two prices match — check the dedicated sale section instead.</li>
+            <li>Pick the length, not just the size: the Raquel comes in four lengths and the Airweight range mixes 7/8, super high rise and stirrup.</li>
+            <li>Count the colours you actually need — several pieces list two, three or four additional colourways, which is how a one-item order grows.</li>
+            <li>Watch the free-shipping line: US orders ship free over $75, and almost every single piece already clears it.</li>
+        </ul>
+        <h2>The $75 threshold is the real promotion</h2>
+        <p>Free shipping applies to US orders over $75, and with bras starting at $82 and leggings from $108, one item already clears the bar. That changes the logic of a first order: there is no reason to add a filler item to reach the threshold, and every reason to order the one piece you want and test the fit. The page also notes that taxes, discounts and shipping are calculated at checkout, and it carries a shipping-location selector for customers outside the United States, so the price you see on a tile is not necessarily the price you pay at the door.</p>
+        <h2>What not to buy first</h2>
+        <p>Do not start with the flared legging. It is the most distinctive shape in the range and the one most sensitive to length, so it is the piece to buy after you know your size in the brand. Do not buy a matching set in a jewel tone — the Pine Green story is strong, and a bra at $88 plus a 7/8 at $128 is a $216 commitment to one colour before you know the fit. And do not buy a knit turtleneck for training: the rib and jersey pieces are layering garments, and the site itself prices them alongside sweats and outerwear, not alongside the leggings.</p>
+        <h2>The loyalty programme is not a discount</h2>
+        <p>Splits 59 Rewards invites you to earn points and exclusive rewards each time you shop, and the site runs a separate join-the-club block for members. Treat it as a reason to come back, not to buy now: points accrue on what you spend, so a first order placed to earn points costs more than the points are worth. The partnership worth a look is LUV AJ x Splits59 — sweatproof jewellery designed to pair with the sets — the rare collaboration here that solves a problem rather than adding a colour.</p>
+        <blockquote><p>The colour is the last decision on this site. The fabric word at the end of the product name is the first one.</p></blockquote>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=71f3uTnVQcA55NOChDlOf4A0Kq65dAvyNdPvPM9rHUz2pnTybZda9OYdu1GV8fgcsDbs0uqKbW7y54o5XGmjCwFm9hLkioTN9V3_a9A_c_c&new=https%3A%2F%2Fwww.splits59.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Splits59</a></p>
+        </div>
+        <p>Prices, fabric descriptions and collection names come from the current homepage and its product tiles; the fabric behaviour described here follows the site's own material names and listings. Stock, colourways and the sale section change frequently, so the price at checkout is the one that applies.</p>
+        <p style="font-size:13px;color:#888;">Splits59 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=71f3uTnVQcA55NOChDlOf4A0Kq65dAvyNdPvPM9rHUz2pnTybZda9OYdu1GV8fgcsDbs0uqKbW7y54o5XGmjCwFm9hLkioTN9V3_a9A_c_c&new=https%3A%2F%2Fwww.splits59.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

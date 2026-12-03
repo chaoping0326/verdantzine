@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC Carpet & Home: Build a Room Around the Sale Tiers | Verdant Zine</title>
+    <meta name="description" content="A practical route through ABC Carpet & Home: how the Buy More, Save More tiers work, which categories to start with, and what to add to reach the next one.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Home & Living &nbsp;&middot;&nbsp; <time datetime="2026-11-13">13 Nov 2026</time></div>
+    <span class="chip">Home & Living</span>
+    <h1 class="display">ABC Carpet & Home: Build a Room Around the Sale Tiers</h1>
+        <p>A furniture showroom that has been trading since 1897 has one advantage over a website: it can let you stand in front of a rug and a sofa together. ABC Carpet & Home carries that advantage online through categories rather than photographs, which is why an order from here rewards a plan. The plan is not complicated — pick the room, fix the two pieces that set the tone, then use the tier thresholds to decide the order of everything else.</p>
+        <h2>The tier structure, before anything else</h2>
+        <p>The Black Friday promotion is a Buy More, Save More ladder: 20% off orders from $250 to $999, 25% from $999 to $3,000, 30% from $3,000 to $6,000, and 35% above $6,000. Exclusions apply, and the terms page is the only place that settles which products are eligible. That structure changes the arithmetic of a single item: a $900 chair bought alone is a 20% order, while the same chair inside a $1,050 order is a 25% order and costs less than it did by itself. The cart applies the discount, but you decide which basket it lands on, and that decision is where the money is.</p>
+        <table>
+            <thead><tr><th>Order value</th><th>Discount</th><th>What that order usually looks like</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>$250–$999</td><td>20%</td><td>One accent chair, a pair of table lamps, or a rug for a small room</td></tr>
+            <tr>
+            <td>$999–$3,000</td><td>25%</td><td>A sofa, or a rug plus lighting for one room</td></tr>
+            <tr>
+            <td>$3,000–$6,000</td><td>30%</td><td>A living room: seating plus rug plus lighting</td></tr>
+            <tr>
+            <td>$6,000+</td><td>35%</td><td>Two rooms, or one room with a made-to-order rug</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=da8f0VExzS6RW506nel9AP5Smlv_boEVNU_avs6aK6A_bpwF_ahSasBAtxfZf0i8MAbfxDNy5AJpvJodXWNgJV_aNLQGcH8b7n3WtquvXiA_c_c&new=https%3A%2F%2Fabchome.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Abchome</a>.</p>
+        <p>Two rules follow from the table. First, never land a few dollars under a threshold: the fix is a $40 cushion, a pair of napkins or a candle, and the discount on the whole order pays for it several times over. Second, do not stretch into the next tier for the discount alone. The jump from 25% to 30% at $3,000 is a $150 gain, so spending an extra $1,000 of your own money to capture it is a loss dressed as a saving.</p>
+        <h2>Start with the rug, or start with the sofa — not both</h2>
+        <p>Rugs are the category this shop is known for, and they are also the least forgiving thing to buy last. The rug sets the scale of the room and the colour of everything else, so buying it after the sofa usually means returning one of them. If you have nothing, buy the rug first and read the Rug Guide before you filter: it explains how size, weave and pile change a room in ways photographs cannot. There are custom-sized rugs, vintage and antique pieces, and filters by size, style, type, colour and collection, plus a Custom Rug Studio and a Broadloom Studio for anything wall-to-wall. If instead you already own a rug you love, buy the sofa first and pull its colour from the floor rather than from a paint chip.</p>
+        <h2>Furniture: in-stock versus made-to-order</h2>
+        <p>The furniture menu separates into in-stock and quick-ship pieces against everything else, and that split matters more than style when you are buying for a date. Sofas and sectionals, accent and lounge chairs, dining tables and chairs, beds and bedroom, coffee and side tables, ottomans and poufs, storage and shelving, outdoor and vintage sit in one list, but only part of it will arrive soon. If the room has to be usable in three weeks, filter to in-stock first and accept a smaller choice; if you are planning a spring project, order the piece you actually want and use the time. The Upholstery Guide is the page that tells you what a fabric will do after two years of Sundays, and it is worth ten minutes before you commit to a light-coloured sectional.</p>
+        <h2>Lighting, and the small things that carry a room</h2>
+        <p>Lighting is where a modest order can change the most: chandeliers and pendants set the room, table and floor lamps make it usable in the evening, wall sconces and flush mounts handle hallways, and portable lighting solves the corner that has no socket. Buy one layer, not four — a room with a pendant and two table lamps reads finished, while five sources of light in four styles reads confused. In the smaller categories, pillows and throws are the legitimate threshold-filler: a pair of cushion covers or a throw picks up the rug's accent colour and pushes an order over the line. Décor and gift has mirrors, vases and vessels, candles and home fragrance, trays and bowls, books, art and wallpaper, crystals and games — all of them easy to add and easy to over-add.</p>
+        <h2>Services worth knowing about</h2>
+        <ul>
+            <li>Rug Guide and Custom Rug Studio: read before choosing a size, and use when nothing standard fits the room.</li>
+            <li>Broadloom Studio: for wall-to-wall carpet rather than an area rug.</li>
+            <li>The Upholstery Guide: what each fabric and fill will feel like after a few years of use.</li>
+            <li>Interior Design services: a route to the trade pricing and a coherent scheme rather than one item at a time.</li>
+            <li>abcTrade: for designers and trade buyers; the Brooklyn Outlet and the stores are the offline options.</li>
+        </ul>
+        <h2>What not to buy in the first order</h2>
+        <p>Do not buy art, mirrors and a rug in the same order. Each of them is a statement, and three statements in one room cancel out. Do not buy pillows before the rug arrives, because the accent colour comes from it. Do not use the top tier as a target: a $6,000 basket assembled to reach 35% is a basket assembled badly. And do not shop the sale collection before you have decided the room — the sale is organised by category, not by project, and it will happily sell you a second floor lamp because the first one was reduced.</p>
+        <blockquote><p>The tiers do not reward spending more; they reward landing the basket you were already going to buy, on the right side of a line.</p></blockquote>
+        <h2>A working sequence</h2>
+        <p>Fix the room and the budget first. Then the rug, with the Rug Guide open, sized to the furniture layout rather than the wall. Then seating, filtered to in-stock if the date is close. Then one lighting layer. Then fill the gap to the next tier with textiles or tableware, and stop there. If a custom or made-to-order piece is in the plan, put it in its own order so its lead time does not hold the rest of the room hostage. Prices, eligibility and exclusions sit on the product pages and in the offer terms, so check them at checkout rather than at the moment you fall for a photograph.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=da8f0VExzS6RW506nel9AP5Smlv_boEVNU_avs6aK6A_bpwF_ahSasBAtxfZf0i8MAbfxDNy5AJpvJodXWNgJV_aNLQGcH8b7n3WtquvXiA_c_c&new=https%3A%2F%2Fabchome.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop ABC Carpet & Home</a></p>
+        </div>
+        <p>Start in rugs and furniture, read the offer terms for the tier you are actually in, and treat the sale collections as a place to fill a gap rather than a place to begin.</p>
+        <p style="font-size:13px;color:#888;">Abchome 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=da8f0VExzS6RW506nel9AP5Smlv_boEVNU_avs6aK6A_bpwF_ahSasBAtxfZf0i8MAbfxDNy5AJpvJodXWNgJV_aNLQGcH8b7n3WtquvXiA_c_c&new=https%3A%2F%2Fabchome.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

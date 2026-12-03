@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miliboo : la livraison décide de la commande | Verdant Zine</title>
+    <meta name="description" content="Livraison gratuite mais au rez-de-chaussée, expédition en 24/72h et 10 % dès 200 € avec le code BLACK. Comment préparer une commande de meuble.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Home & Living &nbsp;&middot;&nbsp; <time datetime="2026-09-06">6 Sep 2026</time></div>
+    <span class="chip">Home & Living</span>
+    <h1 class="display">Miliboo : la livraison décide de la commande</h1>
+        <p>Chez Miliboo, la livraison est gratuite, et c'est précisément là qu'il faut lire la petite ligne. La gratuité s'applique aux livraisons au rez-de-chaussée, avec une expédition annoncée sous 48 à 72 heures. Un canapé qui arrive devant l'immeuble n'est pas un canapé installé au troisième étage sans ascenseur. Cette seule condition change la façon de commander, bien avant de choisir la couleur du tissu.</p>
+        <h2>Ce que veut dire rez-de-chaussée</h2>
+        <p>Le site précise que la livraison gratuite vaut uniquement pour les livraisons au rez-de-chaussée. Concrètement, le transporteur dépose le colis au niveau de la rue ou du hall, pas dans l'appartement. Si vous habitez en étage, il faut donc prévoir deux choses : un ascenseur assez large pour les cartons, ou des bras pour monter. Un meuble arrive démonté, mais les colis restent volumineux et lourds. Mesurez la cage d'escalier et la porte avant de commander, pas après la livraison.</p>
+        <table>
+            <thead><tr><th>Budget</th><th>Ce que l'on trouve</th><th>À vérifier</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Moins de 100 €</td><td>Petit mobilier, assises d'appoint</td><td>Dimensions et poids du colis</td></tr>
+            <tr>
+            <td>100 à 140 €</td><td>Chaises, tabourets, petits rangements</td><td>Nombre de pièces à assembler</td></tr>
+            <tr>
+            <td>Autour de 200 €</td><td>Seuil du code BLACK</td><td>Frais de livraison hors rez-de-chaussée</td></tr>
+            <tr>
+            <td>460 à 580 €</td><td>Tables, canapés, meubles principaux</td><td>Accès et montage à deux</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=aad7NY16NZeS3HAJnKLS9RVOTwM1mpnWQRftZNaeB4Ifa1S2Wx47eluwIrtYCHDL63QjkXGzdRrvAK7SrTgZoJfSw_beanJaeI4wlnQ_c_c&new=http%3A%2F%2Fwww.miliboo.be" target="_blank" rel="sponsored nofollow noopener">Shop Miliboo</a>.</p>
+        <h2>Le code BLACK et son seuil</h2>
+        <p>La boutique propose <strong>10 % supplémentaires dès 200 € d'achat avec le code BLACK</strong>. Le mot important est « supplémentaires » : la remise s'ajoute à une promotion en cours, mais elle a un seuil. Si votre panier est à 190 €, ajouter un tabouret à 99,99 € pour dépasser les 200 € coûte plus que les 10 % rapportés. Le calcul se fait donc en deux temps : vérifier le total, puis vérifier si le code passe. Sur un meuble à 579,99 €, les 10 % représentent une vraie différence ; sur une petite commande, ils ne la justifient pas.</p>
+        <h2>Expédition en 24/72h : ce que cela couvre</h2>
+        <p>Le site annonce une <strong>expédition en 24/72h</strong>. C'est un délai de départ d'entrepôt, pas une promesse de livraison à votre porte le surlendemain. La distinction compte si vous emménagez : un colis expédié en 48 heures peut arriver plusieurs jours plus tard selon le transporteur et la région. Pour un déménagement, la bonne question n'est pas « quand part le colis » mais « quand puis-je être chez moi pour le réceptionner ». Commandez le lit et la table en premier, le reste ensuite.</p>
+        <h2>Les avis clients disent trois choses</h2>
+        <p>Les témoignages affichés sur la page reviennent sur la qualité des produits, la rapidité de livraison et l'emballage. Un client note que les chaises étaient bien emballées et le montage facile. Un autre parle de la communication et du sérieux de l'expédition. Ce sont des indicateurs utiles sur la partie logistique, qui est justement le point faible du meuble en ligne. En revanche, aucun avis ne parle de la tenue dans le temps : sur un canapé, c'est l'information qui manque, et elle ne s'obtient qu'en lisant la composition et les conseils d'entretien.</p>
+        <p>La liste à vérifier avant de valider :</p>
+        <ul>
+            <li>Mesurer la porte, l'ascenseur et l'escalier, pas seulement la pièce.</li>
+            <li>Vérifier si la livraison gratuite s'applique au rez-de-chaussée uniquement.</li>
+            <li>Contrôler le total du panier avant d'appliquer le code BLACK.</li>
+            <li>Lire la composition du tissu et les conseils d'entretien.</li>
+            <li>Compter le nombre de colis et prévoir une deuxième personne pour le montage.</li>
+            <li>Conserver l'emballage jusqu'à la vérification complète du meuble.</li>
+        </ul>
+        <h2>Le montage, la vraie variable</h2>
+        <p>Un meuble démonté se monte en une heure ou en une après-midi, selon la visserie et le nombre de pièces. Les avis mentionnent un montage facile sur les chaises, ce qui est cohérent avec des assises simples. Sur une table ou un canapé, prévoyez de la place au sol, un tournevis et un second adulte. Et vérifiez toutes les vis avant de serrer à fond : un meuble monté de travers se redémonte mal. Gardez la notice, elle sert pour un déménagement ultérieur.</p>
+        <h2>Collections et nouveautés : par où commencer</h2>
+        <p>La page d'accueil organise le catalogue en <strong>collections</strong> et en <strong>nouveautés</strong>, et cette distinction évite un piège classique : composer une pièce autour d'un meuble tout neuf dont la couleur sera indisponible dans six mois. Si vous achetez une table, regardez la collection à laquelle elle appartient, parce que les chaises assorties y sont souvent. Si vous achetez une pièce isolée, partez des nouveautés et acceptez qu'elles ne se complètent pas plus tard.</p>
+        <h2>Le petite prix, et ce qu'il faut accepter</h2>
+        <p>Les prix affichés vont d'environ <strong>89,99 €</strong> à <strong>579,99 €</strong> selon les produits. En bas de cette fourchette, on achète du mobilier d'appoint : tabourets, petites tables, rangements. Ce n'est pas un défaut, c'est un usage. Un tabouret à 89,99 € ne remplace pas un canapé à 579,99 €, et attendre du premier la tenue du second est la source de déception la plus fréquente. Définissez l'usage avant le budget, puis regardez ce que la fourchette permet.</p>
+        <blockquote><p>Un meuble gratuit devant l'immeuble coûte le prix d'un monte-charge. Vérifiez l'accès avant le prix.</p></blockquote>
+        <h2>Les erreurs à éviter</h2>
+        <p>Éviter de commander sans avoir mesuré l'accès : c'est la cause numéro un d'un meuble qui reste dans le hall. Éviter d'appliquer le code BLACK sans regarder le total, parce que le seuil de 200 € pousse à ajouter un article inutile. Éviter de choisir un tissu clair pour une pièce de passage sans lire les conseils d'entretien. Et éviter de jeter les cartons le jour de la livraison : un retour se fait dans l'emballage d'origine.</p>
+        <p>L'ordre qui fonctionne : définir l'usage, mesurer l'accès, choisir la collection, vérifier le seuil du code, prévoir le montage. La livraison gratuite et l'expédition rapide sont de vrais avantages, à condition d'avoir réglé la question du rez-de-chaussée avant de payer.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=aad7NY16NZeS3HAJnKLS9RVOTwM1mpnWQRftZNaeB4Ifa1S2Wx47eluwIrtYCHDL63QjkXGzdRrvAK7SrTgZoJfSw_beanJaeI4wlnQ_c_c&new=http%3A%2F%2Fwww.miliboo.be" target="_blank" rel="sponsored nofollow noopener">Voir la boutique Miliboo</a></p>
+        </div>
+        <p>Les collections, les nouveautés et les promotions évoluent avec les arrivages. Mesurez, vérifiez le seuil de la remise et l'accès à votre logement, puis commandez : ce sont les trois points qui décident si un bon prix reste un bon achat.</p>
+        <p style="font-size:13px;color:#888;">Miliboo 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=aad7NY16NZeS3HAJnKLS9RVOTwM1mpnWQRftZNaeB4Ifa1S2Wx47eluwIrtYCHDL63QjkXGzdRrvAK7SrTgZoJfSw_beanJaeI4wlnQ_c_c&new=http%3A%2F%2Fwww.miliboo.be" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

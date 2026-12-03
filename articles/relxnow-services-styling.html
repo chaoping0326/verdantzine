@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RELX UK: Choosing a Device, Then the Right Pods | Verdant Zine</title>
+    <meta name="description" content="RELX's four devices, the 18mg/ml pod range and the running-cost maths, plus how the £39 shipping threshold, rewards and autoship actually work.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Services &nbsp;&middot;&nbsp; <time datetime="2026-08-27">27 Aug 2026</time></div>
+    <span class="chip">Services</span>
+    <h1 class="display">RELX UK: Choosing a Device, Then the Right Pods</h1>
+        <p>Vape shopping runs in the opposite order to most electronics: you pick the pod first, because the pod is the part you keep buying, and the device second, because the device is the part you keep. RELX's UK shop is built the other way round on the page — devices get the banners — which is why so many first orders end up with a device and a flavour that do not match how the buyer actually vapes. Get the order right and the cost per week becomes predictable; get it wrong and you own a drawer of half-used pods.</p>
+        <h2>Device first, pods second</h2>
+        <p>Start with how you use it. If the device lives in a pocket and comes out a dozen times a day, a compact, sealed pod system is the right shape; if it sits on a desk and gets used in longer sessions, battery life and draw consistency matter more than size. RELX sells four device families — Essential 2, Infinity 2 Plus, Artisan Plus and Creator Pro — and each is a different answer to that question rather than a step up a ladder. The pod ranges then follow from the device, not the other way round.</p>
+        <table>
+            <thead><tr><th>Device</th><th>Position in the range</th><th>Best for</th><th>Check before buying</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Essential 2</td><td>The straightforward entry device</td><td>A first pod system, used through the day</td><td>Which pod range it takes</td></tr>
+            <tr>
+            <td>Infinity 2 Plus</td><td>The everyday premium option</td><td>Consistent draw, regular all-day use</td><td>Battery life against your usage</td></tr>
+            <tr>
+            <td>Artisan Plus</td><td>The more design-led option</td><td>Buyers who care how it looks and feels</td><td>Colour and finish availability</td></tr>
+            <tr>
+            <td>Creator Pro</td><td>The device with its own Creator Pod range</td><td>Vapers who want that specific pod line</td><td>That the pods you want exist for it</td></tr>
+            <tr>
+            <td>RELX Pod Pro</td><td>The pod, not the device — £8.99</td><td>Anyone already on a Pod Pro device</td><td>Strength and flavour before quantity</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=7900gsLE17imT4zshTCZ5xIgwdeg3zNmKBQ3BCLx5EvbU833wkddzjV_aaqdIRni_akhI56_azOfONWNnx9B8teQHSmbh9TKkdyWtBvUg_c_c&new=https%3A%2F%2Frelxnow.co.uk%2F" target="_blank" rel="sponsored nofollow noopener">Shop Relxnow</a>.</p>
+        <p>The Creator Pro deserves a warning in both directions. It is the only device here with a pod range of its own, which means the pods are not interchangeable with the Pod Pro line, and that is the most common mismatch in a first order. If you are buying a device specifically for the Creator Pod flavours, it is the right purchase. If you are buying it because it is the top of the range, you may find yourself choosing between a smaller flavour list and a second device.</p>
+        <h2>Pods: strength first, flavour second</h2>
+        <p>The RELX Pod Pro line runs at 18 mg/ml across the range, so strength is not the variable — flavour is. The page groups it into three families: fruit, tea and special. The fruit list is the wider one, with Sea Salt Lychee, Watermelon Ice, Pineapple Delight, Green Grape and Tangy Purple; the tea list carries Hibiscus Ice Tea and Oolong Ice Tea; the special list holds Ludou Ice. Buying across families in the first order is a reasonable way to find what you like, but buying five of one family before trying it is not.</p>
+        <p>The tea flavours are the ones people either love or leave in the box, which makes them a poor choice for a bulk first order and a good choice for a single pod. The fruit list is the safer default because it is the widest, and the iced versions of both are the ones to try if you want something less sweet. If a flavour is not what you hoped, the pod is a small loss rather than a commitment — a point in favour of buying single pods to start.</p>
+        <h2>The £8.99 pod and the running-cost maths</h2>
+        <p>A RELX Pod Pro costs £8.99, and that is the number that determines your actual weekly spend, not the device price. Work it out before you buy: estimate how many pods you will get through in a week, multiply by £8.99, and compare that with what you spend now. The device is a one-off and the pods are the subscription you did not sign up for, which is why the flavour decision matters more than the hardware decision.</p>
+        <p>Two published offers change that arithmetic. Autoship saves 10% on pods and includes a free device, which is the cheapest route in if you already know which flavour you want and will keep buying it. The rewards club lets members redeem up to £49, and the referral scheme pays £7.99 when a friend orders — roughly one pod. Neither makes a bad flavour choice cheaper, but both reduce the cost of the pods you were going to buy anyway.</p>
+        <h2>Shipping, rewards and the £39 line</h2>
+        <p>Shipping is free above £39, which is around four and a half pods — a useful threshold if you are restocking, and an easy way to overspend if you are not. A single pod order pays for delivery; a four-pod order is usually the sensible size, because it clears the line without committing to a flavour you have not tried. The rewards club and the referral scheme sit in the same area of the site, and both are on the second order rather than the first.</p>
+        <p>The awards on the page are worth noting for what they are: a Vapouround global award describing the pod system as one of the best of 2023, and a Red Dot design award from 2020. They are evidence that the hardware is consistent rather than evidence that a particular flavour will suit you. The Judge.me score of 4.8 from 4,028 reviews is the more useful signal, because it is large enough to include people who did not get on with the device.</p>
+        <h2>Authenticity protects the device</h2>
+        <p>The site promotes pod verification, and for a sealed pod system that is not a marketing detail. A counterfeit pod can leak, clog or damage the contacts in the device, and the failure usually shows up as a device problem rather than a pod problem. Buy the pods from the official shop, use the verification, and keep the batch information. If a pod tastes burnt immediately, stop using it rather than working through the pack.</p>
+        <p>One more practical point on storage: pods keep better in a cool, dark place and should not be left in a hot car. And the basic rule that applies to everything on this page: these are nicotine products, nicotine is addictive, and they are for adults only.</p>
+        <h2>Five mistakes in a first order</h2>
+        <ul>
+            <li>Buying the Creator Pro without checking that the Creator Pod flavours you want exist.</li>
+            <li>Ordering five pods of one flavour before trying it once.</li>
+            <li>Paying for delivery on a single pod when a four-pod order clears the £39 threshold.</li>
+            <li>Ignoring autoship when you already know the flavour you will re-buy.</li>
+            <li>Buying pods from anywhere that is not the official shop and skipping the verification.</li>
+        </ul>
+        <blockquote><p>The device is the cheapest decision you will make; the pod is the one you make every week.</p></blockquote>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=7900gsLE17imT4zshTCZ5xIgwdeg3zNmKBQ3BCLx5EvbU833wkddzjV_aaqdIRni_akhI56_azOfONWNnx9B8teQHSmbh9TKkdyWtBvUg_c_c&new=https%3A%2F%2Frelxnow.co.uk%2F" target="_blank" rel="sponsored nofollow noopener">Shop RELX UK</a></p>
+        </div>
+        <p>Pick the pod family, buy one of each flavour that appeals, then choose the device that runs it. The £8.99 pod price, the £39 shipping line and the autoship discount are the three numbers that decide what this costs over a month. Prices and availability change, and devices are priced on their own product pages, so confirm the current figure before you order.</p>
+        <p style="font-size:13px;color:#888;">Relxnow 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=7900gsLE17imT4zshTCZ5xIgwdeg3zNmKBQ3BCLx5EvbU833wkddzjV_aaqdIRni_akhI56_azOfONWNnx9B8teQHSmbh9TKkdyWtBvUg_c_c&new=https%3A%2F%2Frelxnow.co.uk%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

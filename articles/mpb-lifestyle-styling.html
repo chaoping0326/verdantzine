@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MPB: buy, sell or trade is three different decisions | Verdant Zine</title>
+    <meta name="description" content="The page offers three routes into the same catalogue: buy a listed item, sell your own, or trade it against a purchase. Choosing the right one is the saving.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Lifestyle &nbsp;&middot;&nbsp; <time datetime="2026-09-16">16 Sep 2026</time></div>
+    <span class="chip">Lifestyle</span>
+    <h1 class="display">MPB: buy, sell or trade is three different decisions</h1>
+        <p>Most shops ask you one question: what do you want to buy. MPB asks three, and it puts them in its own title — buy, sell or trade. That changes the arithmetic of every visit. A listed item carries a price of its own, and the page shows a spread rather than a single figure: the items on it currently run from around $61 up to $1,239, with plenty in the low hundreds. Wide spreads on a marketplace are usually a sign that the number is attached to the individual listing rather than to a category, which means the only useful comparison is between two specific listings, not between two categories.</p>
+        <h2>Read the page as an inventory, not a catalogue</h2>
+        <p>The homepage is organised by recency. Just added is the first block, described as the hottest items to hit the platform, and it is the block that tells you how fast stock moves. If you are waiting for a particular item, that block is where you should look first, because a marketplace like this gets one of a thing, not a shelf of it. The habit worth building is a two-minute check of Just added before you search, since the listing you want may already be there at a better price than the one you were about to settle for.</p>
+        <h2>Buying: compare two listings, not two prices</h2>
+        <p>A spread from $61 to $1,239 on one page is not a range you can shop in. It is the shape of a catalogue in which a small accessory and a serious body sit side by side. Before you compare, reduce the comparison to the same thing: same model, same included parts, same condition description in the listing. The listings themselves carry what you need; the homepage does not. Sorting by price without opening the listings is the fastest way to conclude that a marketplace is expensive when it is only varied. The same logic applies to the accessories that come with an item: a body sold with a battery and a charger is not competing with a body sold alone, even when the two prices look close.</p>
+        <h2>Selling: the alternative to a part-exchange</h2>
+        <p>The sell route exists for people who have something to move, and it is the route that gets skipped because it involves a second process. Read it before you browse, not after. If you are buying and you own something comparable, the question is not what your item is worth on its own but what the gap between the two is. That gap is the real price of the upgrade. Buyers who check the sell route first regularly discover that the item they were about to buy is affordable because their old one covers most of it.</p>
+        <h2>Trading: one transaction instead of two</h2>
+        <p>A trade collapses two processes into one: you hand over an item and take another. The page offers it as a third route alongside buying and selling, and the argument for it is administrative rather than financial. You do not list, you do not wait for a buyer, and you do not ship twice. The argument against it is that you accept whatever the trade values your item at rather than testing the open market. On a $159 item that difference is noise; on a $984 one it is the whole decision, and it is worth pricing your own item separately before you accept a trade.</p>
+        <table>
+            <thead><tr><th>Route</th><th>What the page shows</th><th>What to check before choosing it</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Buy</td><td>Listings priced individually, from about $61 to $1,239</td><td>Open the listing: the price belongs to one item, not to a category</td></tr>
+            <tr>
+            <td>Sell</td><td>The second half of the buy, sell or trade promise</td><td>Get your own item valued before you pick the upgrade</td></tr>
+            <tr>
+            <td>Trade</td><td>A single transaction that replaces a purchase and a sale</td><td>Compare the trade value against what selling separately would net</td></tr>
+            <tr>
+            <td>Just added</td><td>The newest listings on the platform</td><td>Check it before searching; stock arrives one item at a time</td></tr>
+            <tr>
+            <td>Stories</td><td>News and reviews, separate from the catalogue</td><td>Read for background, never as a price signal</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a9e5Z1TcHTk2ZPBvXOnbA2ml6AyH4f2kk4JrYN8x_avHQ6sgOVTWj5S5G5eqlJD2H_aSMGdHjnp_aTaQ0IWQSoP853ICdrRbQahc_bvf_aQ_c_c&new=https%3A%2F%2Fmpb.com" target="_blank" rel="sponsored nofollow noopener">Shop Mpb</a>.</p>
+        <h2>The magazine is not the market</h2>
+        <p>Latest stories and the newsletter line that promises news and reviews are editorial, and they sit on the same page as the listings without being part of them. That is useful if you treat them as context — what is worth owning, what a model is for — and misleading if you let them set your budget. A review cannot tell you what a specific listing costs, and the listing cannot tell you whether the model suits you. Both halves are on the page because you need both, in that order: decide the model from the editorial, then price it from the listing. The newsletter is the same transaction — it keeps you informed about what is arriving, which matters on a platform where waiting a week for the right listing is often cheaper than buying the wrong one today.</p>
+        <h2>Six steps before you commit</h2>
+        <ul>
+            <li>Decide which of the three routes you are on: buy, sell or trade.</li>
+            <li>Check Just added before you search, because stock is one item deep.</li>
+            <li>Open the individual listing rather than trusting the price range on the homepage.</li>
+            <li>Match like with like: same model, same included parts, same stated condition.</li>
+            <li>Value your own item before accepting a trade figure on anything expensive.</li>
+            <li>Read the listed price and the included accessories together, since both move the total.</li>
+        </ul>
+        <blockquote><p>On a marketplace, the price is a property of the listing. Treat the homepage range as a map of the catalogue, not as a quote.</p></blockquote>
+        <h2>The sequence that saves the most</h2>
+        <p>Start with the route rather than the product. If you have gear to move, look at sell and trade first, because the figure you get changes what you can afford. Then check Just added, then open listings one at a time until you find the item that matches your model, your parts and your condition tolerance. Only then compare prices, and only between listings that describe the same thing. Done in that order, the three-way choice at the top of the page stops being marketing and becomes the thing that decides the number at the bottom.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a9e5Z1TcHTk2ZPBvXOnbA2ml6AyH4f2kk4JrYN8x_avHQ6sgOVTWj5S5G5eqlJD2H_aSMGdHjnp_aTaQ0IWQSoP853ICdrRbQahc_bvf_aQ_c_c&new=https%3A%2F%2Fmpb.com" target="_blank" rel="sponsored nofollow noopener">Shop MPB</a></p>
+        </div>
+        <p>Listings, prices and trade values change as items move through the platform; the figures shown on the individual listing at the time you order are the ones that apply.</p>
+        <p style="font-size:13px;color:#888;">Mpb 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a9e5Z1TcHTk2ZPBvXOnbA2ml6AyH4f2kk4JrYN8x_avHQ6sgOVTWj5S5G5eqlJD2H_aSMGdHjnp_aTaQ0IWQSoP853ICdrRbQahc_bvf_aQ_c_c&new=https%3A%2F%2Fmpb.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

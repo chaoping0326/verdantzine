@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOVA Black Friday: Saugroboter, Mäher und Zubehör | Verdant Zine</title>
+    <meta name="description" content="Bis zu 700 € Rabatt bei MOVA: welcher Saugroboter zu welchem Boden passt, wann sich ein Mähroboter lohnt und wie der Zubehör-Deal für 1 € zu rechnen ist.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Lifestyle &nbsp;&middot;&nbsp; <time datetime="2026-11-12">12 Nov 2026</time></div>
+    <span class="chip">Lifestyle</span>
+    <h1 class="display">MOVA Black Friday: Saugroboter, Mäher und Zubehör</h1>
+        <p>Bei Haushaltsrobotern ist der Rabatt selten das Problem. Das Problem ist, dass man ein Gerät kauft, das eine Aufgabe löst, die man gar nicht hat: den Saugroboter für eine Wohnung mit drei Treppen, den Mähroboter für 60 Quadratmeter Rasen, den Fensterputzroboter für Fenster, die man ohnehin zweimal im Jahr putzt. MOVA bewirbt den Black Friday mit bis zu 700 € Rabatt und einem Zubehörpaket für 1 €. Beides ist attraktiv — aber nur, wenn die Aufgabe vorher feststeht.</p>
+        <h2>Was „bis zu 700 €“ konkret bedeutet</h2>
+        <p>Der Spitzenwert gilt für das teuerste Modell: der Z70 Ultra Roller Complete kostet in der Aktion 699 € statt 1.399 €, also 700 € weniger. Beim V50 Ultra Complete sind es 474 € statt 999 € (525 € Ersparnis), beim V70 Ultra Pure 599 € statt 999 € (400 €), beim P70 Pro Ultra 399 € statt 699 €. Die Aktion läuft laut Seite vom 27. Oktober bis 30. November. Wichtig ist der zweite Blick: Ein Rabatt von 50 % auf ein Gerät, das die falsche Aufgabe erfüllt, bleibt ein Fehlkauf.</p>
+        <h2>Saugroboter: vier Modelle, vier Haushalte</h2>
+        <p>Die vier Saugroboter unterscheiden sich weniger in der Saugleistung als in dem, was sie nach der Reinigung selbst erledigen. Wer viel Hartboden und wenig Zeit hat, braucht die Absaugstation und die Moppreinigung; wer überwiegend Teppich hat, braucht die Wischfunktion gar nicht.</p>
+        <table>
+            <thead><tr><th>Modell</th><th>Aufgabe</th><th>Preis in der Aktion</th><th>Statt</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Z70 Ultra Roller Complete</td><td>Absaugstation und selbstreinigender Wischmopp</td><td>699 €</td><td>1.399 €</td></tr>
+            <tr>
+            <td>V50 Ultra Complete</td><td>Komplettpaket für Alltag und Tierhaare</td><td>474 €</td><td>999 €</td></tr>
+            <tr>
+            <td>P70 Pro Ultra</td><td>Absaugung und Mopp-Selbstreinigung, schwarz</td><td>399 €</td><td>699 €</td></tr>
+            <tr>
+            <td>V70 Ultra Pure</td><td>Saugen mit MaxiReachX-Moppverlängerung</td><td>599 €</td><td>999 €</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1baeGrcTMRPg_akKS3em4NPa93Xd6V3dusLCMy5ukfkea8F_b39jcdszrnDOAbZF8yoPQL4nNrhLMsW8GLJuuRic8nJSb_bH6Oqgbpzxg_c_c&new=https%3A%2F%2Fde.mova.tech" target="_blank" rel="sponsored nofollow noopener">Shop Mova</a>.</p>
+        <p>Die Preisspanne zwischen 399 € und 699 € beschreibt genau die Frage, die man vorher beantworten muss: Soll das Gerät nur saugen, oder soll es auch wischen und sich selbst reinigen? Ein 399-€-Modell mit Absaugstation ist für ein Zuhause ohne Haustiere oft die vernünftigere Wahl als das Spitzenmodell — und das gesparte Geld ist besser in Zubehör oder in einen zweiten Akku investiert.</p>
+        <h2>Der Mähroboter ist eine andere Entscheidung</h2>
+        <p>Die LiDAX-Serie wird mit bis zu 600 € Rabatt und einer Garage Max für 1 € beworben. Ein Mähroboter lohnt sich aber nicht wegen des Rabatts, sondern wegen der Rasenfläche: je verwinkelter und je steiler das Grundstück, desto weniger hilft das günstigste Modell. Die AWD-Variante ist für unebenes Gelände gedacht; wer einen flachen, rechteckigen Rasen hat, zahlt für Geländegängigkeit, die er nie braucht. Die Garage für 1 € ist ein sinnvolles Zubehör, weil sie den Roboter vor Regen und Laub schützt — aber sie ist kein Grund, ein Modell zu kaufen, das nicht zur Fläche passt.</p>
+        <h2>Fensterputzroboter und Katzentoilette: die Randfälle</h2>
+        <p>Zwei Geräte im Sortiment lösen Aufgaben, die man erst bemerkt, wenn sie zur Last werden. Die T1 Station ist laut Seite der erste Fensterreinigungsroboter mit Basisstation und kostet in der Aktion 399 € statt 499 €. Sie lohnt sich für große Glasflächen, nicht für drei Fenster. Der MeowgicPod LR10 Prime ist eine automatische, selbstreinigende Katzentoilette für 299 € statt 499 € — hier entscheidet nicht der Preis, sondern ob die Katze das Gerät akzeptiert. Bei beiden gilt: erst die Aufgabe, dann der Rabatt.</p>
+        <h2>Zubehör für 1 €: die Rechnung</h2>
+        <p>Beim Kauf eines Mähroboters gibt es Mähroboter-Zubehör im Wert von bis zu 249 € für 1 € Aufpreis dazu, bei der LiDAX-Serie zusätzlich die Garage. Auf den ersten Blick ist das der beste Deal der Seite. Auf den zweiten Blick ist es eine Bindung: Wer Zubehör mitbestellt, das er nicht braucht, hat 1 € ausgegeben und Platz verloren. Prüfe vor dem Häkchen, welche Teile im Paket stecken und ob sie zu deinem Modell passen — Ersatzklingen und Reinigungsbürsten sind sinnvoll, ein zweites Ladegerät für ein Gerät, das immer am selben Platz steht, eher nicht. Zusätzlich gibt es 30 % Rabatt auf Zubehör über den Newsletter.</p>
+        <h2>Die Wohnung entscheidet, nicht das Datenblatt</h2>
+        <p>Ein Saugroboter scheitert selten an der Saugleistung. Er scheitert an der Wohnung: an der Schwelle zum Bad, am Teppich mit hohen Fransen, am Kabel unter dem Sofa, an der Station, für die kein Platz ist. Bevor du ein Modell wählst, geh einmal mit dem Gedanken durch die Wohnung, wo das Gerät fahren soll. Wie viele Räume, wie viele Schwellen, wie viel Teppich, wo steht die Station und wo bekommt sie Strom? Wer diese fünf Fragen beantwortet, sortiert die meisten Fehlkäufe aus, bevor der Rabatt ins Spiel kommt. Und wer viele Hindernisse hat, sollte eher in ein Gerät mit guter Navigation investieren als in eines mit maximaler Saugkraft. Wer zur Miete wohnt und die Station nicht dauerhaft aufstellen kann, prüft vorher, ob das Gerät auch ohne Station sinnvoll arbeitet.</p>
+        <h2>Lieferung, Garantie und Preisgarantie</h2>
+        <p>Die Seite nennt kostenlosen Versand, 2–3 Tage Versandzeit, 365 Tage Support, 30 Tage Preisgarantie und 3 Jahre Garantie. Für einen Saugroboter ist die Preisgarantie der interessanteste Punkt: Wer Ende November kauft und Anfang Dezember einen niedrigeren Preis sieht, hat damit ein Argument. Die 3 Jahre Garantie sind bei Geräten mit Akku und Motoren mehr wert als die Versandgeschwindigkeit, weil sie den teuersten Reparaturfall abdecken. Prüfe trotzdem, ob die Bedingungen für das konkrete Modell gelten — Aktionszeiträume und Konditionen ändern sich.</p>
+        <h2>Was du nicht kaufen solltest</h2>
+        <ul>
+            <li>Den teuersten Saugroboter, wenn du überwiegend Teppich hast und nie wischst.</li>
+            <li>Einen Mähroboter ohne die Fläche und die Steigung des Gartens vorher geprüft zu haben.</li>
+            <li>Ein Zubehörpaket, dessen Teile nicht zu deinem Modell passen.</li>
+            <li>Ein Zweitgerät nur wegen des Rabatts, ohne einen zweiten Einsatzort zu haben.</li>
+        </ul>
+        <blockquote><p>Ein Rabatt senkt den Preis. Er ändert nicht die Aufgabe, die das Gerät in deiner Wohnung erfüllen soll.</p></blockquote>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1baeGrcTMRPg_akKS3em4NPa93Xd6V3dusLCMy5ukfkea8F_b39jcdszrnDOAbZF8yoPQL4nNrhLMsW8GLJuuRic8nJSb_bH6Oqgbpzxg_c_c&new=https%3A%2F%2Fde.mova.tech" target="_blank" rel="sponsored nofollow noopener">Zu den MOVA Black-Friday-Angeboten</a></p>
+        </div>
+        <p>Rechne zuerst die Aufgabe, dann den Preis: Quadratmeter, Bodenbelag, Haustiere, Garten. Danach entscheidet sich, ob 399 € oder 699 € die richtige Zahl ist. Und wenn du zwischen zwei Modellen schwankst: nimm das günstigere, sobald der Unterschied nur in einer Funktion liegt, die du nicht täglich brauchst. Die Aktionspreise gelten bis zum 30. November und können sich ändern — prüfe die Produktseite, bevor du bestellst.</p>
+        <p style="font-size:13px;color:#888;">Mova 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1baeGrcTMRPg_akKS3em4NPa93Xd6V3dusLCMy5ukfkea8F_b39jcdszrnDOAbZF8yoPQL4nNrhLMsW8GLJuuRic8nJSb_bH6Oqgbpzxg_c_c&new=https%3A%2F%2Fde.mova.tech" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

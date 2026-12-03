@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AirAsia MOVE: the order to book flights, hotels and add-ons | Verdant Zine</title>
+    <meta name="description" content="A booking order for AirAsia MOVE: the four search fields, which product tile to use, the 7kg cabin rule, the free change, the promo-code box and the fees page.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Travel &nbsp;&middot;&nbsp; <time datetime="2026-11-01">1 Nov 2026</time></div>
+    <span class="chip">Travel</span>
+    <h1 class="display">AirAsia MOVE: the order to book flights, hotels and add-ons</h1>
+        <p>AirAsia MOVE opens with a search form rather than a sale banner, and most of what goes wrong on a low-cost itinerary starts there: the wrong date pair, the wrong passenger count, the wrong cabin, the wrong product tile. The page is a sequence, not a catalogue. The skill worth having is doing the steps in an order that keeps the fare you found.</p>
+        <h2>Four fields, then the Search button</h2>
+        <p>One way or round trip is the first fork. A return is priced as one transaction and two one-ways as two, and the difference shows up in the total rather than in the headline. From and To follow, with the travel date beside them. The fourth field is the one people skip: guest and cabin class, which defaults to one guest in economy. That default is not neutral, because baggage and seat selection attach per passenger, so a second traveller changes the cost of the extras as well as the seat.</p>
+        <p>The hotel form is separate and shorter: destination or property name, dates, and rooms and guests, defaulting to one room and two adults. A link underneath it, select different hotel dates, exists for the case where the flight and the stay do not line up — common when one leg lands after midnight. Read it as permission to run two searches instead of forcing the trip into one.</p>
+        <h2>Choose the tile before you choose the fare</h2>
+        <p>Under the search sits a row of product tiles, and picking the wrong one is how a simple trip turns into three bookings. The list is short and every tile does exactly one job.</p>
+        <ul>
+            <li><strong>Flights</strong> — the plain search, one way or return.</li>
+            <li><strong>SNAP (Flight+Hotel)</strong> — one transaction covering the flight and the room.</li>
+            <li><strong>Hotels</strong> — accommodation only, for a trip that already has a ticket.</li>
+            <li><strong>Ride</strong> — airport transfer, marked <em>airport only</em>.</li>
+            <li><strong>Check in and add-ons</strong> — where bags and meals are added after booking.</li>
+        </ul>
+        <p>The rule is mechanical. No ticket and no room yet: use SNAP. Ticket bought and only a bed missing: use Hotels, so you can filter area and dates freely. Ground transport to or from an airport only: use Ride. The same row also carries eSIM, insurance, duty-free pre-order, events and deals. Those are separate purchases with separate terms, and not one of them is required in order to fly.</p>
+        <h2>The notices that cost money at the counter</h2>
+        <p>The notices strip is the part of the page most people scroll past, and it is the part that explains the bill at the airport.</p>
+        <table>
+            <thead><tr><th>Notice</th><th>What the page states</th><th>What it means for you</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Cabin baggage</td><td>No cabin baggage over 7kg</td><td>Weigh at home; excess weight is charged at the airport</td></tr>
+            <tr>
+            <td>One-time change</td><td>One flight change with no extra charges</td><td>Ask before a second change; the free one happens once</td></tr>
+            <tr>
+            <td>ZONEUP</td><td>Seat upgrade at your own price</td><td>Price it at check-in as well as at booking</td></tr>
+            <tr>
+            <td>Travel requirements</td><td>Domestic and international rules at the Support page</td><td>Read before you fly, not at the terminal</td></tr>
+            <tr>
+            <td>Fees and charges</td><td>Fare structure and charges published in the footer</td><td>Treat the search fare as a starting figure</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=b84dMgjoXAteW1VkForbFVeGFVsHACWyocQPx7a0905IOxrjt8qmXmkBrKnYidCZY6h1S2a6OxQJX5MrBfELn7YVaLJcNQ_axtf2tng_c_c&new=https%3A%2F%2Fwww.airasia.com%2Fen%2Fgb" target="_blank" rel="sponsored nofollow noopener">Shop Airasia</a>.</p>
+        <h2>Where the promo code belongs</h2>
+        <p>Directly under the flight search sits a small link: <em>I have AirAsia Flight Promo Code</em>. That is the entrance to promotional fares, and its position is deliberate — it comes after the search fields so the base fare appears first. Type the code before you run the search, because a code entered after prices are displayed frequently changes nothing. The promotions link in the top navigation and the deals tile lead to the same kind of content: the offer is real, but it applies to particular routes and dates, so the honest test is the fare that comes back, not the banner.</p>
+        <p>For a group, the footer carries a separate booking channel, which beats repeating the same search six times.</p>
+        <h2>Fees, currency and the number you think you are paying</h2>
+        <p>The footer is where the real price lives: our fares, fees and charges, payment channels, tax invoice. A fare in a search result is not the amount you pay, since bags, seat selection and the payment method can each add to it. The currency selector in the top corner changes every figure on the page, so set it once and leave it alone — otherwise you end up comparing a fare in one currency with an extra in another. Before committing, look at the same booking in the currency you will actually be charged in.</p>
+        <h2>Check-in, terminals and documents</h2>
+        <p>The top menu holds check-in, flight status and support. Online check-in opens before the airport does, and mobile check-in keeps the boarding pass on the phone. For an airport you do not know, the airports and terminals page names the terminal, which is more useful than a general map. Flight status is the page to open on the day; travel requirements is the page to open the week before, because the rules it lists are the ones staff will apply at the gate.</p>
+        <blockquote><p>The fare is a starting figure, not a total. The extras decide what you actually pay.</p></blockquote>
+        <h2>What I would not add in the same breath</h2>
+        <p>Two extras get bought in a hurry. Travel insurance is worth it for a bag you would hate to lose or a trip in storm season, and redundant if the card you paid with already covers it. A seat upgrade is worth it on a long leg and pointless on a one-hour hop. A pre-ordered eSIM matters if you land late and need data at once; duty-free makes sense only when you know the price at home. None of these is a mistake by itself — the mistake is adding them because the tile was there.</p>
+        <p>The one extra I would never skip is cabin baggage. The 7kg limit is enforced, and paying for weight at the airport almost always costs more than buying the allowance during booking. Weigh the bag you intend to carry before you start, not at the counter, and the decision is made once instead of twice.</p>
+        <h2>A booking order that holds</h2>
+        <p>Fix the direction and the passenger count first, then pick the tile — flights, SNAP or hotels — then read the notices, then check fees and currency, then add only the extras you had decided on before you saw the price. That order keeps the number you were quoted, and it leaves nothing to work out at the airport except where to check in.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=b84dMgjoXAteW1VkForbFVeGFVsHACWyocQPx7a0905IOxrjt8qmXmkBrKnYidCZY6h1S2a6OxQJX5MrBfELn7YVaLJcNQ_axtf2tng_c_c&new=https%3A%2F%2Fwww.airasia.com%2Fen%2Fgb" target="_blank" rel="sponsored nofollow noopener">Book on AirAsia MOVE</a></p>
+        </div>
+        <p>Fares, dates and add-on prices move with the route and the season, so the figure that counts is the one on the page when you pay. The structure does not move: search fields, tile, notices, fees, extras. Get that sequence right and a low-cost booking stops being a gamble on the final total.</p>
+        <p style="font-size:13px;color:#888;">Airasia 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=b84dMgjoXAteW1VkForbFVeGFVsHACWyocQPx7a0905IOxrjt8qmXmkBrKnYidCZY6h1S2a6OxQJX5MrBfELn7YVaLJcNQ_axtf2tng_c_c&new=https%3A%2F%2Fwww.airasia.com%2Fen%2Fgb" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desigual: entrar por la puerta correcta de la portada | Verdant Zine</title>
+    <meta name="description" content="Abrigos, vestidos, camisetas y bolsos: el orden en que conviene recorrer Desigual, qué comprobar en cada sección y qué significa de verdad el 10% de la app.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Fashion &nbsp;&middot;&nbsp; <time datetime="2026-11-01">1 Nov 2026</time></div>
+    <span class="chip">Fashion</span>
+    <h1 class="display">Desigual: entrar por la puerta correcta de la portada</h1>
+        <p>La portada de Desigual no está organizada por estilos sino por puertas: abrigos, vestidos, camisetas y bolsos, cada una con su propia lógica de talla y de temporada. Esa división parece comercial y en realidad es una herramienta. La mayoría de los pedidos que se devuelven no fallan por el estampado: fallan porque se entró por la puerta equivocada, y la talla o la temporada no eran las de la prenda que se estaba mirando.</p>
+        <h2>Cuatro puertas y lo que resuelve cada una</h2>
+        <p>Abrigos y chaquetas es la sección que menos se renueva y la que más condiciona: es la compra de temporada, la que decide si el resto del armario se puede llevar en enero. Vestidos y monos es la puerta de los eventos, y dentro hay una selección propia de celebración que separa el vestido de diario del de noche. Camisetas y tops es la puerta de la frecuencia, lo que se repone tres veces al año. Y bolsos es la puerta del accesorio, junto a la marroquinería, que cambia la lectura de un conjunto sin tocar la ropa.</p>
+        <table>
+            <thead><tr><th>Sección</th><th>Qué resuelve</th><th>Cuándo entrar</th><th>Qué comprobar</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Abrigos y chaquetas</td><td>La capa de fuera, de octubre a marzo</td><td>Antes que nada, si el pedido es de invierno</td><td>Composición, forro y si la talla admite un jersey debajo</td></tr>
+            <tr>
+            <td>Vestidos y monos</td><td>La pieza única, de diario o de celebración</td><td>Cuando ya hay una fecha</td><td>El largo real, y si la talla de la ficha coincide con la que llevas</td></tr>
+            <tr>
+            <td>Camisetas y tops</td><td>La frecuencia: lo que se repone</td><td>Al final, cuando el resto está decidido</td><td>Que el color combine con dos prendas que ya tienes</td></tr>
+            <tr>
+            <td>Bolsos y marroquinería</td><td>El accesorio que cambia el conjunto</td><td>Solo después de tener la prenda principal</td><td>Asa, capacidad y si cabe lo que llevas a diario</td></tr>
+            <tr>
+            <td>Hombre, Niño, Icons</td><td>Otras tallas y otras líneas</td><td>Cuando el pedido no es para ti</td><td>La tabla de tallas de esa sección, no la de mujer</td></tr>
+            </tbody>
+        </table>
+        <p>Das gesamte Sortiment und die aktuellen Preise: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=d0eafzh9JXA_bNuUZ_ao3K_bHMDkm72LbTbuwVlr2N3gipPa1pwqTVI7rtIXmalKxroKLXmJKjpYOUCiUoxMXEbl1a0LSVZFlscv9VMBg_c_c&new=https%3A%2F%2Fwww.desigual.com%2Fit_it" target="_blank" rel="sponsored nofollow noopener">Desigual entdecken</a>.</p>
+        <h2>El orden que evita comprar dos veces</h2>
+        <p>El orden útil es el inverso al que sugiere la portada. Primero la capa de fuera, porque es la que más condiciona: si el abrigo es amplio, el vestido puede ser ajustado; si es entallado, el jersey de debajo tiene que ser fino. Después la pieza principal —el vestido, el mono—, y solo entonces la camiseta y el bolso, que se eligen por color. Recorrer la portada de izquierda a derecha es la forma más rápida de terminar con tres prendas que no se hablan entre sí.</p>
+        <h2>La selección de celebración no es la de diario</h2>
+        <p>Dentro de vestidos hay un bloque de celebración, y merece la pena abrirlo solo después de tener clara la fecha. Un vestido de noche se elige por el largo, por el calzado que vas a llevar y por la hora; un vestido de diario se elige por la comodidad y por si admite una chaqueta encima. Son dos decisiones distintas y el mismo presupuesto no las cubre a la vez. Si la fecha todavía no existe, la compra correcta es la de diario, no la de celebración con la esperanza de que surja la ocasión.</p>
+        <h2>El 10% de la app: qué es y qué no es</h2>
+        <p>La portada anuncia un <strong>10% en la primera compra desde la aplicación</strong>, y el texto pequeño concreta el resto: la promoción va del 12/11/2026 al 18/11/2026, vale solo para la primera compra de quienes entran desde la app y el descuento se aplica directamente en el carrito. No es un cupón acumulable ni un saldo: es una condición que se cumple una vez. Por eso la pregunta correcta no es «qué compro para aprovecharlo», sino «qué tengo ya decidido comprar».</p>
+        <p>Si la respuesta existe, el porcentaje es un descuento real sobre algo que ibas a pagar igual. Si no existe, el descuento es la razón por la que vas a comprar algo que no necesitabas, y entonces no has ahorrado: has adelantado una compra. Al ser una condición de primera compra, el pedido conviene pensarlo entero y entrar con la cuenta definitiva, en lugar de probar antes con una camiseta suelta.</p>
+        <h2>Hombre, niño e Icons: cuándo salir de la sección de mujer</h2>
+        <p>Las entradas que no son mujer cumplen otra función. Hombre y Niño son catálogos separados, con su propia tabla de tallas: la talla infantil no se deduce de la adulta, y la de hombre no se deduce de la de mujer aunque el número coincida. Icons funciona como una selección dentro de mujer y no como una categoría de producto, así que sirve para ver la propuesta completa antes de decidir una sola prenda. Si el pedido es un regalo, la sección correcta es la que corresponde a quien lo va a llevar, no la que estás mirando.</p>
+        <h2>Lo que no compraría</h2>
+        <p>Un abrigo en la talla justa si debajo va un jersey grueso. Un vestido de celebración comprado antes de tener fecha, porque la fecha decide el largo y el calzado. Un bolso grande para un pedido de verano. Y dos prendas del mismo color en la misma visita: es la manera más rápida de llenar el armario sin añadir ni una combinación nueva. Si dudas entre dos piezas parecidas, compra la que combine con lo que ya tienes colgado, no la que combina con la otra pieza nueva del carrito.</p>
+        <ul>
+            <li>La talla de la sección correcta, no la que llevas en otra marca.</li>
+            <li>La composición y el forro en abrigos: es lo que decide si sirve en enero.</li>
+            <li>El largo real de la prenda, no el de la fotografía.</li>
+            <li>Si el carrito supera lo que ya habías decidido comprar antes de la promoción.</li>
+            <li>El color frente a dos prendas que ya tienes: si no combina con ninguna, es una apuesta.</li>
+        </ul>
+        <blockquote><p>El descuento no decide qué entra en el armario: decide cuándo lo pagas.</p></blockquote>
+        <h2>Un pedido en tres pasos</h2>
+        <p>Primero la capa de fuera que vas a llevar de verdad este invierno. Después la pieza principal, con la fecha ya en el calendario. Al final la camiseta y el bolso, que son los que hacen que las dos anteriores se puedan combinar. Si en algún punto el carrito supera lo que habías decidido, vuelve al paso anterior: el 10% de la app no compensa una prenda que no vas a poner.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=d0eafzh9JXA_bNuUZ_ao3K_bHMDkm72LbTbuwVlr2N3gipPa1pwqTVI7rtIXmalKxroKLXmJKjpYOUCiUoxMXEbl1a0LSVZFlscv9VMBg_c_c&new=https%3A%2F%2Fwww.desigual.com%2Fit_it" target="_blank" rel="sponsored nofollow noopener">Ver la tienda Desigual</a></p>
+        </div>
+        <p>Los precios y la disponibilidad están en cada ficha y cambian con la temporada, así que la cifra válida es la que aparece al pagar. Lo que no cambia es la estructura: sección, talla, temporada. <strong>Entra por la puerta correcta y el resto del pedido se ordena solo.</strong></p>
+        <p style="font-size:13px;color:#888;">Desigual 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=d0eafzh9JXA_bNuUZ_ao3K_bHMDkm72LbTbuwVlr2N3gipPa1pwqTVI7rtIXmalKxroKLXmJKjpYOUCiUoxMXEbl1a0LSVZFlscv9VMBg_c_c&new=https%3A%2F%2Fwww.desigual.com%2Fit_it" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EndNote: six features, two very different buyers | Verdant Zine</title>
+    <meta name="description" content="EndNote sells reference management to individuals, universities and government teams. Which of its six features to test first, and which buying route fits you.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Software &nbsp;&middot;&nbsp; <time datetime="2026-10-12">12 Oct 2026</time></div>
+    <span class="chip">Software</span>
+    <h1 class="display">EndNote: six features, two very different buyers</h1>
+        <p>EndNote’s homepage makes a fork before it makes a pitch. Under the headline “Building ideas, one citation at a time” sit two clearly different audiences — Individuals on one side, Universities & Libraries and Organizations & Government on the other — and the six capabilities in the middle are the same for both. That structure is the most useful thing on the page, because it tells you the decision is not “which reference manager” so much as “which of two purchase routes am I on”. An individual researcher with 400 PDFs and a university library buying for 20,000 people need the same features and a completely different process, and this article takes them in that order.</p>
+        <h2>The six features, translated into problems</h2>
+        <p>Feature lists are written in the vendor’s language, so it helps to read each item as the problem it removes. <strong>One-Click Capture</strong> is the problem of re-typing a reference you already have. <strong>Smart Organization</strong> is the problem of a folder of PDFs named final_v3. <strong>Citation Styles</strong> is the problem of reformatting a bibliography for a journal that wants a different style at the last minute. <strong>Cloud Sync</strong> is the problem of two machines that disagree. <strong>Team Collaboration</strong> is the problem of co-authors editing the same library. <strong>Seamless Integration</strong> is the problem of the word processor and the reference manager not speaking. If four of those six are not your problem, you may not need a reference manager at all.</p>
+        <table>
+            <thead><tr><th>Feature</th><th>The problem it removes</th><th>Who feels it most</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>One-Click Capture</td><td>Re-keying references by hand</td><td>Anyone importing more than a dozen sources a week</td></tr>
+            <tr>
+            <td>Smart Organization</td><td>Unfindable PDFs and untagged libraries</td><td>Long projects with hundreds of sources</td></tr>
+            <tr>
+            <td>Citation Styles</td><td>Reformatting a bibliography per journal</td><td>Anyone submitting to more than one outlet</td></tr>
+            <tr>
+            <td>Cloud Sync</td><td>Two devices, two libraries</td><td>People who work across an office and a home machine</td></tr>
+            <tr>
+            <td>Team Collaboration</td><td>Co-authors overwriting each other</td><td>Supervisors, labs and multi-author papers</td></tr>
+            <tr>
+            <td>Seamless Integration</td><td>Copy-paste between tools</td><td>Anyone writing in Word or a similar editor</td></tr>
+            <tr>
+            <td>EndNote Fusion</td><td>Fragmented work across tools — check what it covers</td><td>Buyers deciding whether to wait or upgrade</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ebd7XNY8ipGGU_aP2P2HK_bNxut05OhY9x_aFmf2Pnp_aRtjeHjASHUEAZaDwlul6LSeOmwdlX6qYrqLhmlCeH1HgRLt5ZyhqzppKjCLVw_c_c&new=https%3A%2F%2Fwww.endnote.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Endnote</a>.</p>
+        <h2>If you are buying for yourself</h2>
+        <p>The individual route is a single decision made against your own workflow, and it should be made in a week rather than a month of reading. The test is narrow: capture ten references from the sources you actually use, organise them the way your next paper needs them, insert five citations into a document, change the citation style once, and open the library on a second device. Every one of those steps maps to a feature named on the page. What you are looking for is not whether each step works but where it snags, because the snag is what you will live with for the length of a thesis. A tool that saves ninety seconds per citation and costs four seconds of friction is worth having; the reverse is not.</p>
+        <h2>If you are buying for an institution</h2>
+        <p>The institutional sentence on the page is unusually plain: EndNote “enables academic institutions and libraries to provide students and faculty with a reference management solution that supports their research endeavors”. That is a description of a deployment, not a product, and it is why the route runs through a conversation with the sales team at endnote.sales@clarivate.com rather than a checkout button. The questions a library or a government research office has to ask are different in kind: how licences are counted, how access is authenticated, what happens at renewal, how support is routed, and whether the tool can be standardised across departments that already use something else.</p>
+        <h2>What “Fusion is here” means for timing</h2>
+        <p>“EndNote Fusion is here” sits at the top of the page as a release announcement, and its position matters more than its wording. A new release is the moment when a buyer’s question changes from “does this tool do the job” to “does this version do the job, and is the version I am being quoted the new one”. For an individual, that is a matter of confirming what you are downloading. For an institution, it is a matter of confirming what is in the licence being negotiated and what the upgrade path looks like from whatever is installed on staff machines today. Neither question is answered on the homepage, and both are worth asking before a renewal date rather than after.</p>
+        <h2>Citation styles are the retention feature</h2>
+        <p>Of the six, Citation Styles is the one that quietly decides whether a tool survives in use, because it is the feature that gets exercised at the worst possible moment — the day before submission, when the target journal changes its requirements. A reference manager that captures beautifully and formats painfully will be abandoned, and a library that formats correctly across the outlets its researchers actually submit to will be kept even if its interface is dull. When comparing, test with three real journal styles you use rather than with a demo style, and check what happens to an existing bibliography when you switch: the whole point is that switching should not mean rebuilding.</p>
+        <ul>
+            <li>Run the five-step test on your own sources before reading any comparison: capture, organise, cite, restyle, sync.</li>
+            <li>Check that the citation styles you actually submit under are supported, not just one demo style.</li>
+            <li>Test the second device early — sync problems surface slowly and hurt most mid-project.</li>
+            <li>Confirm which version you are buying while a new release is being announced.</li>
+            <li>For a team, ask how co-authors’ edits are reconciled before you standardise on it.</li>
+            <li>For an institution, get licence counting, authentication and renewal terms in writing from sales.</li>
+        </ul>
+        <blockquote><p>Reference managers are judged on the day before submission, not on the day of purchase.</p></blockquote>
+        <h2>What the page does not price</h2>
+        <p>The homepage states no price at all, which is a deliberate split: the individual path and the institutional path are quoted in different places and by different means, and the second one is a negotiation rather than a figure. That makes it worth arriving at the conversation with a number in mind — how many people, for how long, and what the cost of the current arrangement is, including the hours spent fixing bibliographies by hand. Without that, an institutional quote has nothing to be compared against except another quote, and the cheapest option wins by default.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ebd7XNY8ipGGU_aP2P2HK_bNxut05OhY9x_aFmf2Pnp_aRtjeHjASHUEAZaDwlul6LSeOmwdlX6qYrqLhmlCeH1HgRLt5ZyhqzppKjCLVw_c_c&new=https%3A%2F%2Fwww.endnote.com%2F" target="_blank" rel="sponsored nofollow noopener">Explore EndNote</a></p>
+        </div>
+        <p>The short version: individuals should test six features against one week of real work and buy on the snags, institutions should treat the purchase as a deployment and start with sales. Either way, confirm what the current release includes before you commit, because “Fusion is here” is an announcement about timing as much as about features.</p>
+        <p style="font-size:13px;color:#888;">Endnote 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ebd7XNY8ipGGU_aP2P2HK_bNxut05OhY9x_aFmf2Pnp_aRtjeHjASHUEAZaDwlul6LSeOmwdlX6qYrqLhmlCeH1HgRLt5ZyhqzppKjCLVw_c_c&new=https%3A%2F%2Fwww.endnote.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

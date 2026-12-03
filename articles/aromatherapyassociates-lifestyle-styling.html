@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aromatherapy Associates: Building a Ritual, Not a Basket | Verdant Zine</title>
+    <meta name="description" content="A guide to shopping Aromatherapy Associates: which bath and shower oils justify the price, how the atomiser works, and how the $150 gift threshold works.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Lifestyle &nbsp;&middot;&nbsp; <time datetime="2026-11-06">6 Nov 2026</time></div>
+    <span class="chip">Lifestyle</span>
+    <h1 class="display">Aromatherapy Associates: Building a Ritual, Not a Basket</h1>
+        <p>Forty-plus years of blending essential oils is the kind of claim that sounds like decoration until you notice what it does to the range. Aromatherapy Associates does not sell a hundred products; it sells a small number of blends in several formats, and the sensible way to shop here is to pick two blends and stay with them rather than to collect one bottle of each.</p>
+        <h2>The blend comes first, the format second</h2>
+        <p>Everything on the site is organised around a handful of named blends, and the same blend appears as a bath and shower oil, a body oil or a shower oil depending on the line. Deep Relax and Revive are the two best-known, and they are opposites by design: one is a wind-down blend used at the end of the day, the other a morning blend. Choose by the moment you need it for, not by the bottle you like.</p>
+        <p>Formats are where the money is actually spent. Bath and shower oils are the core: a few drops in a bath, or poured over the shoulders before a shower so the steam carries the blend. Shower oils are a lighter, faster version for people who do not take baths. Body brushes, muscle gels and atomisers sit around the core rather than replacing it.</p>
+        <h2>What the bestsellers cost</h2>
+        <p>The range has a clear price hierarchy, and the gap between the entry pieces and the collections is larger than it looks once promotions are applied. Prices below are what the store showed at the time of writing, and a sitewide 30% discount was running alongside them, which is why the reduced figures appear next to the originals.</p>
+        <table>
+            <thead><tr><th>Product</th><th>Price seen</th><th>Reduced</th><th>Best for</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Travel Rose Shower Oil</td><td>$25</td><td>—</td><td>Testing a blend before committing</td></tr>
+            <tr>
+            <td>Travel Rose Pink Clay Mask</td><td>$25</td><td>—</td><td>A single-use treatment to try</td></tr>
+            <tr>
+            <td>Deep Relax Bath & Shower Oil</td><td>$92</td><td>$64.40</td><td>The classic evening ritual</td></tr>
+            <tr>
+            <td>Ultimate Bath & Shower Oil Collection</td><td>$124</td><td>$86.80</td><td>A full set of blends in one box</td></tr>
+            <tr>
+            <td>The Atomiser</td><td>$185</td><td>$111</td><td>Scenting a room without a candle</td></tr>
+            <tr>
+            <td>Deluxe Deep Relax Bath & Shower Oil 100ml</td><td>$185</td><td>—</td><td>The large format of the signature blend</td></tr>
+            <tr>
+            <td>Revive Body Brush</td><td>$129</td><td>$90.30</td><td>Dry brushing before a morning shower</td></tr>
+            <tr>
+            <td>De-Stress Muscle Gel</td><td>$91</td><td>$63.70</td><td>Tense shoulders and post-exercise legs</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a4e0Rm6iWJ_bzkDgvVilIr0ithVo80X6dEVvmPn73iV37Xym7IShpft4U2JcPcmteQbd7Taya1btes0AIt_bvGZ8603O3IYJpHS7sDWQ_c_c&new=https%3A%2F%2Fwww.aromatherapyassociates.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Aromatherapyassociates</a>.</p>
+        <h2>How to read the discounts</h2>
+        <p>Two offers are running side by side and they are not the same thing. A sitewide 30% discount applies to the range and explains the reduced prices in the table. Separately, there is 50% off The Seasonal Edit, a curated last-chance collection, and 30% off The Atomiser Connect specifically. The practical consequence: if a piece you want is in the Seasonal Edit, buy it there rather than in the main range, because the discount is deeper.</p>
+        <p>The other mechanic is the gift threshold. Orders over $150 receive a full-size Revive Shower Oil, and the cart itself tells you how much more you need to spend. This is the single largest arbitrage on the site — the gift is a full-size product rather than a sachet — so if you are buying a $92 oil and a $63.70 gel, you are close enough that adding a $25 travel size clears the line and returns something worth more than the addition.</p>
+        <h2>Reviews as a proxy for intensity</h2>
+        <p>The site publishes review counts next to bestsellers, and those counts are the most honest guide to which products people re-buy. The bath and shower oils carry the highest numbers by a wide margin; the accessories sit far lower even when the price is similar. If you are choosing between a $92 oil and a $129 body brush, the review count is telling you which one people actually keep using.</p>
+        <ul>
+            <li><strong>Start with a travel size</strong> — $25 is the cheapest honest test of a blend on your own skin.</li>
+            <li><strong>Then buy the core format</strong> — Deep Relax or Revive in the standard size, once you know you like it.</li>
+            <li><strong>Add the collection only as a gift</strong> — $124 buys several blends, which is useful for someone else, less so for you.</li>
+            <li><strong>Treat accessories as complements</strong> — a body brush or muscle gel supports a ritual rather than creating one.</li>
+            <li><strong>Use the quiz before the collection</strong> — the personalised ritual tool answers questions first, which is cheaper than guessing.</li>
+        </ul>
+        <h2>The atomiser deserves its own paragraph</h2>
+        <p>The Atomiser is the most expensive object in the catalogue and the least understood. It is a room-scenting device rather than a skincare product: you load a blend and it disperses without heat or flame, which is why the brand positions it against candles. The Connect version is currently reduced by 30%, and if you already own bath oils the atomiser lets you use the same blends in a room. If you do not already have a blend you love, buy the oil first.</p>
+        <blockquote><p>We have over 40 years' experience pioneering aromatherapy.</p></blockquote>
+        <h2>Where to start, and what to skip</h2>
+        <p>Skip the large-format bottles on a first order. The Deluxe Deep Relax at 100ml is excellent value per millilitre and a terrible first purchase if you discover you prefer a different blend. Skip the collections unless you are buying a gift. And skip anything you have not smelled, unless it is a travel size — the brand's blends are genuinely aromatic, and preferences are personal in a way that star ratings cannot capture.</p>
+        <p>Buy the travel sizes, then the standard Deep Relax and the De-Stress Muscle Gel if you carry tension in your shoulders. That combination covers evening and post-exercise use, clears the gift threshold once discounted, and costs less than a single atomiser.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a4e0Rm6iWJ_bzkDgvVilIr0ithVo80X6dEVvmPn73iV37Xym7IShpft4U2JcPcmteQbd7Taya1btes0AIt_bvGZ8603O3IYJpHS7sDWQ_c_c&new=https%3A%2F%2Fwww.aromatherapyassociates.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Aromatherapy Associates</a></p>
+        </div>
+        <p>Check the current promotion before checkout, because the sitewide discount and the Seasonal Edit are time-limited and do not always overlap. Confirm the gift threshold in the cart rather than assuming, and remember that a full-size shower oil is a better reason to add to an order than a percentage off a product you did not want.</p>
+        <p style="font-size:13px;color:#888;">Aromatherapyassociates 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a4e0Rm6iWJ_bzkDgvVilIr0ithVo80X6dEVvmPn73iV37Xym7IShpft4U2JcPcmteQbd7Taya1btes0AIt_bvGZ8603O3IYJpHS7sDWQ_c_c&new=https%3A%2F%2Fwww.aromatherapyassociates.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
