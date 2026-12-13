@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buck Knives: Which Model to Buy First, and Why | Verdant Zine</title>
+    <meta name="description" content="A buying guide to Buck knives: the 110 versus the 112, how the price ladder works, which handle to choose, and when the free-shipping threshold pays.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Outdoor &nbsp;&middot;&nbsp; <time datetime="2026-11-06">6 Nov 2026</time></div>
+    <span class="chip">Outdoor</span>
+    <h1 class="display">Buck Knives: Which Model to Buy First, and Why</h1>
+        <p>Buck sells one idea in fourteen shapes: a lockback folding knife built to be used rather than admired. The catalogue is organised around that idea, with a Classics section that carries the models most people recognise, an Everyday Carry section for the smaller ones, and separate lines for hunting, camping, fishing and the kitchen. The consequence for a buyer is that the decision is almost never about which knife is better. It is about which size you will actually carry, and the price ladder is tight enough that the answer is usually the model that fits your pocket rather than the model at the top of the page.</p>
+        <h2>The classic, and the smaller classic</h2>
+        <p>The 110 Folding Hunter is the reference point at $89.99, and the 112 Ranger at $79.99 is the same pattern in a shorter, lighter package. That ten-dollar gap decides most first purchases. If the knife will live in a pocket, take the 112: it is the one that gets carried, and a carried knife beats a better knife left in a drawer. If it will live in a glovebox, a tool bag or a hunting pack, take the 110, because the extra handle length is what makes it comfortable for longer cutting. The 055 The 55 is the smallest of the traditional shapes at $84.99, which makes it the right pick for a suit pocket or a handbag.</p>
+        <h2>Three models worth starting with</h2>
+        <table>
+            <thead><tr><th>Model</th><th>Best use</th><th>Current price</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>722 Spitfire</td><td>The cheapest way into the range, and the lightest to carry.</td><td>$59.99</td></tr>
+            <tr>
+            <td>112 Ranger</td><td>The classic pattern in the size people actually pocket.</td><td>$79.99</td></tr>
+            <tr>
+            <td>110 Folding Hunter</td><td>The reference knife: longer handle, more leverage, desk or pack.</td><td>$89.99</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=663aUrADgz92jkI0c30RcofnTsBk_bFO9jfkJhF2CU_ayWKNdI6q0ExReqS9qKGQDB_alEm48u7HXavYBOC3tkMf95YSAZ_bcosALAKEMg_c_c&new=https%3A%2F%2Fbuckknives.com" target="_blank" rel="sponsored nofollow noopener">Shop Buckknives</a>.</p>
+        <p>Those three cover the ordinary cases, and the Spitfire is the one to think about if you have never carried a knife and are not sure you will. It costs less than the Ranger, it is the model the store lists among its top sellers, and it tells you within a week whether a knife in your pocket is a habit or a novelty. The other two are the same family in two lengths, so once you know which length you reach for, the rest of the Classics line is a matter of handle material rather than function.</p>
+        <h2>When the price ladder stops being about size</h2>
+        <p>Above about a hundred and eighty dollars the range changes character. The 110 and 112 Crossbar Elite models at $254.99 and $244.99, the 110 Slim Heritage Elite at $204.99, the 112 Slim Heritage Elite at $184.99 and the Range Elite family from $224.99 to $240.99 are not better versions of the same working knife; they are the same pattern in premium finishes, aimed at people who already own the working version. The 119 Special at $99.99 and the 192 Vanguard at $129.99 sit in between and are the models to look at if you want one knife for hunting rather than for a pocket. Buy in the Elite tier only after you know the pattern suits your hand, because the premium is in the finish, not in the function.</p>
+        <h2>Handles, customising and the gift angle</h2>
+        <ul>
+            <li>Handle options vary by model, with black phenolic and a cocobolo heritage wood among the choices shown on the product pages.</li>
+            <li>Some models offer a standard or finger-grooved handle, which changes how the knife sits in the hand more than it changes the look.</li>
+            <li>The store has a customise section that lets you build a knife rather than pick one from the shelf.</li>
+            <li>Web exclusives and special releases are limited runs, so a model you like may not be restocked in the same finish.</li>
+        </ul>
+        <p>The customise section is the part of the site worth visiting before you buy a second knife. Choosing the handle, the finish and the engraving turns a standard model into something you will keep, and it is also the honest answer to the gift question: a knife is a personal object, and a personalised one lands better than a more expensive stock model. The holiday gift guide groups the same catalogue by recipient, and the stocking-stuffer end of it is where the smaller traditional shapes sit. Buy a gift card only if you genuinely do not know whether the recipient wants a folder or a fixed blade.</p>
+        <blockquote><p>Buy the knife you will carry, not the knife you would display.</p></blockquote>
+        <h2>What to skip</h2>
+        <p>Skip the top of the price ladder on a first purchase. A $250 Elite model does not cut better than a $90 Folding Hunter, and the difference only becomes visible to someone who has used the base model long enough to want a nicer version of it. Skip the very small traditional shapes if your hands are large, because a tiny handle is uncomfortable under load no matter how well the blade is made. Skip buying two knives in the same length, and skip the limited runs unless you have already decided the pattern works for you.</p>
+        <h2>Shipping, timing and the threshold</h2>
+        <p>Shipping is free on U.S. orders over ninety-nine dollars, which is a threshold most single knives do not reach. The 110 Folding Hunter at $89.99 misses it by ten dollars, and the 112 Ranger misses it by twenty, so a lone purchase usually pays postage. That is worth planning around: if you are buying a knife and a sharpener, or two knives, the second item often costs less than the shipping you would otherwise pay. Stock on the special releases moves quickly, and the model pages show whether a finish is still available, so check before you plan a purchase around a particular handle.</p>
+        <h2>The short version</h2>
+        <p>Choose the size by where the knife will live, the model by the job, and only then look at the finish. Start with the 722 or the 112 if you are unsure, move to the 110 when you know you want a longer handle, and treat the Elite tier as a second purchase for someone who already owns the working model. Prices, finishes and availability move, so check the model page before you buy.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=663aUrADgz92jkI0c30RcofnTsBk_bFO9jfkJhF2CU_ayWKNdI6q0ExReqS9qKGQDB_alEm48u7HXavYBOC3tkMf95YSAZ_bcosALAKEMg_c_c&new=https%3A%2F%2Fbuckknives.com" target="_blank" rel="sponsored nofollow noopener">Shop Buck Knives</a></p>
+        </div>
+        <p>A good working knife is a long purchase, not an impressive one, and this range is priced so that the sensible choice is also the cheap one. Check the current price and the available handles, then buy the model that matches how you will actually carry it.</p>
+        <p style="font-size:13px;color:#888;">Buckknives 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=663aUrADgz92jkI0c30RcofnTsBk_bFO9jfkJhF2CU_ayWKNdI6q0ExReqS9qKGQDB_alEm48u7HXavYBOC3tkMf95YSAZ_bcosALAKEMg_c_c&new=https%3A%2F%2Fbuckknives.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

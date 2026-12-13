@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little English: holiday jammies that survive the season | Verdant Zine</title>
+    <meta name="description" content="Why Little English pyjamas cost $60, which print families sell out first, how the $31 set differs, and how to size for a child who grows before New Year.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Kidswear &nbsp;&middot;&nbsp; <time datetime="2026-12-06">6 Dec 2026</time></div>
+    <span class="chip">Kidswear</span>
+    <h1 class="display">Little English: holiday jammies that survive the season</h1>
+        <p>Every December there is a photograph of three children in matching pyjamas by a tree, and every January there is a drawer of pyjamas that no longer fit. Little English is a store built for that photograph and, unusually, for the years after it: the prints are traditional, the cotton is soft enough that children keep wearing the pyjamas after the holiday is over, and the price is high enough that you should think once before buying three sets in a panic on the eighteenth.</p>
+        <h2>Why a children’s pyjama costs $60</h2>
+        <p>A $20 set from a supermarket is made to be outgrown by spring. The Little English classic sets sit at $60.00 to $64.00, and the difference is in the cloth: a fine, soft cotton that survives repeated washing, seams that do not twist, and a print that is screened rather than printed onto a shiny synthetic. Parents describe machine washing and drying these pieces and finding them unchanged, which is the only test that matters for children’s sleepwear. You are paying for the fourth winter rather than the first.</p>
+        <h2>Nightgown or pyjama set: decide by the child</h2>
+        <p>The range splits roughly into nightgowns and two-piece sets, and the choice should be made by the child rather than by the photograph. A nightgown suits a child who dislikes a waistband and sleeps warm; it also runs longer, so a size up lasts a season more. A set suits a child who sleeps cold or who wants to wear the top with something else. The <strong>Classic Pajama Set</strong> and the <strong>Classic Nightgown</strong> carry the same prints, so siblings can match without wearing the same garment, which is usually the thing that prevents an argument.</p>
+        <table>
+            <thead><tr><th>Print and style</th><th>Price on the page</th><th>The reason to pick it</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Classic Nightgown, Mistletoe Tartan</td><td>$60.00</td><td>The traditional Christmas print, in a gown</td></tr>
+            <tr>
+            <td>Classic Pajama Set, Mistletoe Tartan</td><td>$60.00</td><td>Same print, for a child who wants a set</td></tr>
+            <tr>
+            <td>Classic Pajama Set, Red Gingham</td><td>$64.00</td><td>Reads as Christmas without a motif</td></tr>
+            <tr>
+            <td>Classic Pajama Set, Holiday Trains</td><td>$64.00</td><td>The print small children ask for by name</td></tr>
+            <tr>
+            <td>Classic Pajama Set, Highlands Tartan</td><td>$60.00</td><td>Tartan that works again in January</td></tr>
+            <tr>
+            <td>Printed Jammies, Vintage Christmas</td><td>$64.00</td><td>A busy print, best bought as one set</td></tr>
+            <tr>
+            <td>Short Sleeve Ruffled Jammies, Pink Whales</td><td>$64.00</td><td>Warm sleepers, or a southern winter</td></tr>
+            <tr>
+            <td>Classic Pajama Set, Wagoneer</td><td>$31.00</td><td>A sale set, in a limited size run</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=12763VYqMTBMgyO2lZNOynwOVCroB2j4lVDZ7K_amtB2GIB3JMHBFlKM_b_btf_bWRThHxlktobZGjUY0jCT0iM2RyMNZlE6rHqJVPJMug_c_c&new=https%3A%2F%2Fwww.littleenglish.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Littleenglish</a>.</p>
+        <h2>Buy the siblings’ sets in one order</h2>
+        <p>The single most common regret with holiday pyjamas is ordering one child’s size, finding it fits well, and discovering the other sizes have gone. Because the prints are seasonal, a restock is not guaranteed. If two children are to match, order both sets at once, in the sizes you think they will be, and accept that one may be slightly large. A slightly large pyjama is a pyjama that still fits in February, which is the better error.</p>
+        <h2>The $31 set and the limits of a sale</h2>
+        <p>The Wagoneer classic set at $31.00 is roughly half the price of the rest of the range, and it is worth taking only if the print suits the child and the size is right. A discounted set in the wrong size is not a saving; it is a return. Before adding it, check what you would have paid for a set you actually wanted, because the gap between $31 and $60 is small next to the cost of a pyjama nobody wears.</p>
+        <h2>Smocking, embroidery and the hand-me-down test</h2>
+        <p>Little English comes out of a Southern tradition of smocked children’s clothing, and that heritage shows in the details: hand embroidery, collars that hold their shape, and pieces designed to be passed down. The practical consequence is that these clothes are worth keeping. Before you buy an embroidered piece, ask whether a second child will wear it, because a decorative detail is what makes a hand-me-down awkward to pass on. A plain set in a classic print travels between siblings; an embroidered one stays in one wardrobe.</p>
+        <h2>Sizing for a child who grows in February</h2>
+        <p>Children’s sleepwear is bought in November for a December photograph, and children grow in between. Buy for the size the child is now, not the size you hope they will be, and expect the set to be worn through to spring. If the child is between sizes, take the larger one on a nightgown, which is forgiving, and stay with the current size on a set. Sizing up two sizes produces a garment that looks like a hand-me-down on the night it is opened.</p>
+        <h2>What to skip</h2>
+        <p>Skip the second matching set for the photograph if the first will not be worn in January. Skip the ruffle if the child has ever refused a ruffle, because no amount of matching fixes a garment a child will not put on. And skip the last-week order: the store itself posts holiday shipping deadlines, and a pyjama that arrives on the twenty-fourth is a pyjama for next year.</p>
+        <h2>Five checks before you pay</h2>
+        <ul>
+            <li>Pick the garment by the child’s preference: gown, set, ruffle or plain.</li>
+            <li>Order every sibling’s size in the same basket, before the print sells out.</li>
+            <li>Take the current size on a set and consider one size up on a gown.</li>
+            <li>Check whether the print will still be worn in January, not only on the day.</li>
+            <li>Treat a $31 sale set as a purchase only if the size is certain.</li>
+        </ul>
+        <blockquote><p>The best holiday pyjama is the one still being worn in March, with the print faded and the knees soft.</p></blockquote>
+        <h2>The order to buy in</h2>
+        <p>Start with one classic set or gown in a traditional print, in the child’s true size, and let them wear it once before you commit to a second. Add the siblings in the same order rather than later. If the family matches every year, buy the plainest print in the range, because tartan and gingham survive being photographed next to a busier print. Then leave the sale set and the embroidered piece for a second look, when you know what the household actually reaches for.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=12763VYqMTBMgyO2lZNOynwOVCroB2j4lVDZ7K_amtB2GIB3JMHBFlKM_b_btf_bWRThHxlktobZGjUY0jCT0iM2RyMNZlE6rHqJVPJMug_c_c&new=https%3A%2F%2Fwww.littleenglish.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Little English holiday jammies</a></p>
+        </div>
+        <p>Little English is a small, print-led children’s brand with prices that reflect the cloth rather than the marketing, and its strength is that the clothes look like children’s clothes. Buy one set that fits, buy it early, and buy the same print again next year in a larger size. That is a duller strategy than a matching Christmas order, and it is the one that ends with pyjamas that are actually worn.</p>
+        <p style="font-size:13px;color:#888;">Littleenglish 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=12763VYqMTBMgyO2lZNOynwOVCroB2j4lVDZ7K_amtB2GIB3JMHBFlKM_b_btf_bWRThHxlktobZGjUY0jCT0iM2RyMNZlE6rHqJVPJMug_c_c&new=https%3A%2F%2Fwww.littleenglish.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

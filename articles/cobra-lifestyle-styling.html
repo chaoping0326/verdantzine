@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cobra radios and detectors: match the model to the job | Verdant Zine</title>
+    <meta name="description" content="Performa, TrailBlazer GMRS, BlueBound marine, RAD 490i and SC dash cams: which Cobra family fits your work, your vehicle and the people you need to reach.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Golf &nbsp;&middot;&nbsp; <time datetime="2026-09-29">29 Sep 2026</time></div>
+    <span class="chip">Golf</span>
+    <h1 class="display">Cobra radios and detectors: match the model to the job</h1>
+        <p>Cobra's homepage does not organise itself around price. It organises itself around use: a truck, a trail, a boat, a building site. The first useful decision you can make on the page is which of those you are, because the radio families behind the hero banners are not interchangeable versions of one product. They differ in power, in licensing and in who you are allowed to talk to.</p>
+        <h2>Four radio families, four different jobs</h2>
+        <p>The page splits two-way radios into business and adventure lines and then keeps going. <strong>Performa 400/450</strong> is the LMR business line, currently running a buy-three-get-one-free offer with free headsets. <strong>Performa Digital</strong> is the DMR Tier II range, described as built for demanding operational environments. <strong>TrailBlazer GMRS</strong> is the outdoor line, with more power, removable antennas and a tougher build. <strong>RX and HE</strong> are the family walkie talkies, sold on being intuitive and affordable. Those four are aimed at different buyers, and picking the wrong one is a more expensive mistake than picking a cheaper model inside the right one.</p>
+        <table>
+            <thead><tr><th>Family</th><th>Built for</th><th>What the page highlights</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Performa 400/450</td><td>Site teams and shift work</td><td>LMR business radios, buy 3 get 1 free plus free headsets</td></tr>
+            <tr>
+            <td>Performa Digital</td><td>Demanding operational environments</td><td>DMR Tier II digital business radios</td></tr>
+            <tr>
+            <td>TrailBlazer GMRS</td><td>Trails, overlanding, open country</td><td>More power, durable design, removable antennas</td></tr>
+            <tr>
+            <td>RX / HE series</td><td>Families and casual use</td><td>Intuitive, affordable, aimed at parents and children</td></tr>
+            <tr>
+            <td>BlueBound / MR</td><td>Boats and coastal work</td><td>Handheld and fixed mount marine VHF, several wattage options</td></tr>
+            <tr>
+            <td>CB radios</td><td>Trucking and fleets</td><td>AM/FM for clearer sound and less background noise</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c8bbO0RuigxazbTQFD56ODv7yAd7SMWavU3DCIJRsA9wxz703RFYDTM4hG9XdpcDdZa3WbgL90O2mSju4iF4tY_bsQjNMynKKPyccMQ_c_c&new=http%3A%2F%2Fwww.cobra.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Cobra</a>.</p>
+        <h2>The licence question comes before the wattage</h2>
+        <p>A GMRS handheld, an LMR business radio, a CB set and a marine VHF radio all put a voice in the air, and none of them is a substitute for another. The page sorts by use rather than by specification, which is the honest order of operations: work out who you need to reach, then choose the family, then compare models inside it. A pair of family walkie talkies bought for a construction site will disappoint for a reason that has nothing to do with build quality, and a business radio bought for a hiking trip carries capability you will never use.</p>
+        <h2>RAD 490i and RAD 700i: the difference is in the filtering</h2>
+        <p>The two radar detectors on the page are separated by more than price. <strong>RAD 490i</strong> is described as the most popular detector evolved, with up to <strong>15% more range</strong> and <strong>22% fewer false alerts</strong> than the previous model. <strong>RAD 700i</strong> is positioned as the most advanced unit, with <strong>AutoLearn</strong> intelligence and what the page calls premium features. The practical read: if your complaint about detectors is the noise, the newer 490i answers that directly at a lower level of the range, and the 700i is for the driver who wants the learning and the extra features rather than the value point.</p>
+        <h2>Dash cams are sold here as a network, not a camera</h2>
+        <p>The <strong>SC</strong> dash cams are marketed on a claim that is easy to miss: the page says they are the only cameras offering Cobra's live shared alerts for radar and laser speed traps. That is the product, more than the sensor. The second thing worth understanding is the recording architecture. The page describes simultaneous three-channel recording through plug-in cabin-view cameras, weatherproof exterior cameras and continuous power kits, which means the bracket you buy now decides what you can add later. Decide the channels first, then the camera.</p>
+        <h2>The app is the upgrade path</h2>
+        <p>Everything on the page leans on the <strong>Drive Smarter</strong> app: Bluetooth and Wi-Fi connection, shared network alerts that extend range beyond what the detector alone can see, Apple CarPlay and Android Auto support, and radio programming software for the two-way products. That matters at purchase time because a detector or camera without the app is a different, smaller product. If you are comparing a Cobra unit with something similar from another shelf, compare the app at the same time; the hardware is only half of what the page is selling.</p>
+        <h2>Four promises worth reading before checkout</h2>
+        <ul>
+            <li>Factory-direct purchases can be tried for <strong>30 days</strong>, which is the return window stated on the page.</li>
+            <li>A price match promise applies if you find a lower price, so keep the comparison screenshot.</li>
+            <li>Free shipping applies to in-stock orders over <strong>$80</strong>, which is a threshold rather than a product price.</li>
+            <li>The business radio offer is a bundle, not a discount: buy three, get a fourth free, plus headsets, for a limited time.</li>
+        </ul>
+        <h2>What not to buy first</h2>
+        <p>Skip the accessory bundle until the main unit is chosen; mounts, antennas and power kits are cheaper to add once than to replace. Do not buy a three-channel dash cam setup for a single-vehicle commute, and do not buy a fixed-mount marine radio before you know where it will sit. On the business side, count the number of people who need a radio before you look at the buy-three offer, because a fourth radio is only free if you had a use for three. And do not buy a detector on range alone: the false-alert figure is the number you will feel every day.</p>
+        <blockquote><p>Choose the family by who you need to reach, then the model by how much noise you are willing to live with. The price difference between two Cobra radios usually tracks a licensing class, not a quality gap.</p></blockquote>
+        <h2>A buying order that works</h2>
+        <p>Start with the use case, then the licence family, then the model inside it, and only then the offer. If the answer is a business radio and you genuinely need four, the bundle is the cheapest route; if you need two, it is not. If the answer is a detector, decide whether range or quietness is the complaint and buy the model that answers it.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c8bbO0RuigxazbTQFD56ODv7yAd7SMWavU3DCIJRsA9wxz703RFYDTM4hG9XdpcDdZa3WbgL90O2mSju4iF4tY_bsQjNMynKKPyccMQ_c_c&new=http%3A%2F%2Fwww.cobra.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Cobra</a></p>
+        </div>
+        <p>The page rewards a buyer who arrives with a use case and a headcount rather than a budget. Read the family descriptions before the promotions, and treat thresholds and bundle terms as the last filter. Stock and offers move with the season, so confirm the bundle and the shipping threshold in the cart before you commit.</p>
+        <p style="font-size:13px;color:#888;">Cobra 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c8bbO0RuigxazbTQFD56ODv7yAd7SMWavU3DCIJRsA9wxz703RFYDTM4hG9XdpcDdZa3WbgL90O2mSju4iF4tY_bsQjNMynKKPyccMQ_c_c&new=http%3A%2F%2Fwww.cobra.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

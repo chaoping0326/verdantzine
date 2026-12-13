@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bellroy for One-Bag Travel: Pick the Bag, Then Pack It | Verdant Zine</title>
+    <meta name="description" content="Cabin bags, slings and packing pieces from Bellroy, chosen by trip length and airline limits rather than by looks, with the listed dollar prices.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Bags &nbsp;&middot;&nbsp; <time datetime="2026-10-31">31 Oct 2026</time></div>
+    <span class="chip">Bags</span>
+    <h1 class="display">Bellroy for One-Bag Travel: Pick the Bag, Then Pack It</h1>
+        <p>The night before a flight, the bag is already decided: either it closes without a fight, or you are standing on it at midnight wondering which pair of shoes to abandon. Bellroy's travel range is small enough to choose from on that evidence alone — a cabin case in two sizes, two travel packs, two slings, and a kit for the cables that otherwise colonise every pocket. The usual mistake is buying the bag that looks best in photographs and discovering at the gate that it is two centimetres too tall for the sizer, or that a weekender cannot hold a laptop without becoming a suitcase. Start with how you actually travel, then pick the shape.</p>
+        <h2>Begin With Nights, Not Litres</h2>
+        <p>Capacity in litres is a poor guide on its own, because 30 litres of soft bag and 30 litres of structured case behave nothing alike: the soft pack swallows odd shapes and squeezes into an overhead bin, while the structured case protects what is inside and keeps its shape when it is half empty. The useful question is how many nights, and whether you will carry the bag for more than twenty minutes at a time. Two or three nights with a laptop and one change of shoes is a 20-litre pack; a week with a washing machine at the other end is a 30-litre pack; anything involving a suit, a wedding or a work conference wants a case with a frame. Buy for the trip you take most often, not the one you take once a year.</p>
+        <h2>The Cabin Case and the Airline Sizer</h2>
+        <p>Two structured options exist here, the Transit Carry-On at $299 and its large sibling at $329, and the difference between them matters more than the $30. The bigger cabin bag is the better buy if you fly airlines with generous allowances and rarely check anything; the standard size is safer if you fly carriers that weigh and measure cabin luggage at the gate, because an oversized bag becomes a checked bag at the worst possible moment. Before ordering, look up the cabin limit for the airline you fly most — the numbers differ, and a bag that is fine on one route is over the line on another. Then check the wheels: a cabin case is only worth its frame if they are recessed enough to survive an overhead bin.</p>
+        <h2>Packs, Slings and the Day-Bag Problem</h2>
+        <p>The $199 Lite Travel Pack 30L is the soft option for a week away, and the $189 Transit Workpack 20L is the commuter that doubles as a personal item. Both matter most in the second half of a trip, when you leave the hotel for a day and do not want to carry everything. That is what the slings are for: the $55 Venture Ready Sling 2.5L holds a phone, passport and keys, and the $139 Venture Sling 6L takes a bottle, a light jacket and a tablet. A sling only earns its place if it packs flat inside the bigger bag — if you have to carry it separately, you have bought a second bag to look after.</p>
+        <table>
+            <thead><tr><th>The trip</th><th>Bag to take</th><th>Listed price</th><th>Check first</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Two nights, carry-on only</td><td>Transit Workpack 20L</td><td>$189</td><td>Laptop sleeve size, underseat fit</td></tr>
+            <tr>
+            <td>A week with laundry access</td><td>Lite Travel Pack 30L</td><td>$199</td><td>Compression and flat opening</td></tr>
+            <tr>
+            <td>Work trip with a cabin bag</td><td>Transit Carry-On</td><td>$299</td><td>Your airline's cabin limit</td></tr>
+            <tr>
+            <td>Long trip, generous allowance</td><td>Transit Carry-On Large</td><td>$329</td><td>That it still passes the sizer</td></tr>
+            <tr>
+            <td>Day bag inside a bigger bag</td><td>Venture Sling 6L</td><td>$139</td><td>Packs flat, strap removable</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=87cbhi7psi3M3vm0KtpmQQjdHFOsdt6JOi9lZvS_bcp541p9NSPqX2p_bNQKjATLLExNNzCXC_aRcwp5WKXE_aSuocpwQRuku1Lo5WD_bAw_c_c&new=https%3A%2F%2Fbellroy.com" target="_blank" rel="sponsored nofollow noopener">Shop Bellroy</a>.</p>
+        <h2>The Small Pieces Do the Real Work</h2>
+        <p>Least glamorous item in the range, and the one that most changes a trip, is the $59 Tech Kit: it converts a bag of loose cables, adapters and a power bank into a single flat object that can be pulled out at security and put back without repacking. The same logic applies to wallets and pouches — the $95 Hide & Seek, the $135 Apex Slim Sleeve, the $45 Mag Wallet and the $49 Phone Case – 3 Card are travel decisions as much as everyday ones, since the point of a one-bag trip is that nothing inside it needs its own bag. If you are buying for travel, buy the pieces that make the pack flatter, not the ones that look best on a desk.</p>
+        <h2>Materials, Repair and the Long Game</h2>
+        <p>The site's language is unusually specific about longevity — better with age, considered materials, leather crafted — and the luggage repair page is written as a pleasure rather than an apology, which is a real signal when the alternative is a bag that goes to landfill after a broken zip. Buy for repairability: standard hardware and a fabric that can be re-stitched will outlast a proprietary closure that fails on the third trip. Wipe a soft pack down rather than washing it, keep a case out of the sun between trips, and store both empty and open so the frame does not take a set. The returns window stays open until January 31, which is longer than usual and handy if you are sizing a bag before a trip.</p>
+        <ul>
+            <li>Count nights, not litres, then add one bag size smaller than feels safe.</li>
+            <li>Look up the cabin limit of the airline you fly most before ordering a case.</li>
+            <li>Check that the sling packs flat inside the main bag, or leave it out of the order.</li>
+            <li>Buy the Tech Kit if cables are the reason your bag never closes.</li>
+            <li>Keep the January 31 returns deadline in mind if you are testing a size.</li>
+        </ul>
+        <blockquote><p>A travel bag is judged at the gate and in the hotel corridor, never in the shop.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>For two or three nights, the Transit Workpack 20L; for a week with laundry access, the Lite Travel Pack 30L; for a work trip with a cabin bag, the standard Transit Carry-On unless you know your airline's allowance is generous, in which case the Large is worth the extra $30. Add a sling only if it packs inside the main bag, and add the Tech Kit because it fixes the one problem every soft bag has. Then read the returns window before the trip, not after it.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=87cbhi7psi3M3vm0KtpmQQjdHFOsdt6JOi9lZvS_bcp541p9NSPqX2p_bNQKjATLLExNNzCXC_aRcwp5WKXE_aSuocpwQRuku1Lo5WD_bAw_c_c&new=https%3A%2F%2Fbellroy.com" target="_blank" rel="sponsored nofollow noopener">Shop Bellroy</a></p>
+        </div>
+        <p>The dollar prices above are the listings shown on the site; sizes, capacities and current stock for each bag sit on its product page — confirm the live listing and your airline's cabin limit before ordering.</p>
+        <p style="font-size:13px;color:#888;">Bellroy 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=87cbhi7psi3M3vm0KtpmQQjdHFOsdt6JOi9lZvS_bcp541p9NSPqX2p_bNQKjATLLExNNzCXC_aRcwp5WKXE_aSuocpwQRuku1Lo5WD_bAw_c_c&new=https%3A%2F%2Fbellroy.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

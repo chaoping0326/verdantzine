@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bike Athletic: Which Vintage Piece to Buy First | Verdant Zine</title>
+    <meta name="description" content="A practical guide to the Bike Athletic range: what the vintage jock, jersey and long john actually do, how the 3-4-5 multi-buy works, and what to skip.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Cycling &nbsp;&middot;&nbsp; <time datetime="2026-11-18">18 Nov 2026</time></div>
+    <span class="chip">Cycling</span>
+    <h1 class="display">Bike Athletic: Which Vintage Piece to Buy First</h1>
+        <p>Bike Athletic still makes the gear most sportswear brands quietly dropped: a lace-up long john, a sleeveless practice jersey, a jockstrap you tighten with laces, and a thick ribbed crew sock. The catalogue is short enough to read in one sitting, the colours are plain, and almost every item is built to be bought in threes and fours rather than singly. That last detail is the whole store. The pricing on this site rewards buying more of one family, not buying one of everything, so the sensible way to shop is to find the single piece you will wear and then decide how deep to go.</p>
+        <h2>What the shop actually stocks</h2>
+        <p>The range splits into two halves. On the practice side there is the Sleeveless Practice Jersey, the Short Sleeve Practice Jersey, the Vintage Lace-up Long Johns and the Vintage Crew Socks. On the underwear side the Vintage Lace-up Jockstrap, the 1980s Vintage Jockstrap and the Peek-a-boo Jock Short sit together under a jocks-and-underwear heading that also carries the buying tiers. That is the entire store: two jerseys, one base layer, one sock, and a small family of jocks. There is no footwear, no outerwear and no training equipment, so if you arrived looking for shoes you are on the wrong site, and knowing that saves you a scroll. The narrowness is the point: nothing here is a compromise between sportswear and fashion.</p>
+        <h2>Three pieces worth starting with</h2>
+        <table>
+            <thead><tr><th>Piece</th><th>What it is for</th><th>Price on the page</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Vintage Lace-up Long Johns</td><td>The base layer the rest of the range is cut around.</td><td>$48</td></tr>
+            <tr>
+            <td>Sleeveless Practice Jersey</td><td>The piece most people end up wearing off the field too.</td><td>$34</td></tr>
+            <tr>
+            <td>Vintage Crew Socks</td><td>The cheapest honest test of fit and fabric.</td><td>$12</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=8691KPgND8AFzEv7bAD_a8z_a6LbUntmfrQfCeYjc7qv5Ao6DndPC9TgIc3Qu8BFaeRLgZOp_afTEEaOs8VKhu7Gg5OMgtm7_b8LSQenYA_c_c&new=https%3A%2F%2Fwww.bikeathletic.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Bikeathletic</a>.</p>
+        <p>Buy the long johns if you want the item that explains the brand, the jersey if you want something you will reach for weekly, and the socks if you are only curious. All three are cut in the same vintage register, so once you know how one of them sits on you, the sizing on the others stops being guesswork. If you are ordering for a season rather than a single session, the jersey and the socks are the two that survive the most washes, and the long johns are the one that justifies its price on the coldest weeks only.</p>
+        <h2>How the multi-buy actually works</h2>
+        <ul>
+            <li>Jocks and underwear are tiered: three pieces take 20% off, four take 25%, five or more take 30%.</li>
+            <li>The tiers apply to full-price items only, so a reduced piece will not lift you into the next level.</li>
+            <li>U.S. shipping is free on all orders with the code on the site, so there is no threshold to chase.</li>
+            <li>The tier is counted within the family, so three jocks make the efficient basket — not one of everything.</li>
+        </ul>
+        <p>Do the arithmetic before you check out. Three full-price pieces already earn 20%, and the fourth adds five more points for one extra item. That is the sweet spot for a first order, because it gets you the real discount without committing to a fifth piece in a size you have never worn. Buying five to reach 30% only makes sense when you already know the fit and you are restocking a jock you wear several times a week. If you are new, buy two, wear them for a fortnight, and come back for the rest once you know whether the cut suits you.</p>
+        <h2>Fit, fabric and the vintage cut</h2>
+        <p>These are not modern compression garments and should not be sized like them. The long johns lace up, which means the fit is adjustable rather than elasticated, and the jocks are built the way they were in the era the designs come from: a wide waistband, a pouch that sits forward, and straps that carry the support instead of a stretch panel. Order the size you actually wear in sportswear and expect a closer, shorter cut than a contemporary base layer. The socks are the exception, since a ribbed crew forgives half a size either way, and they are the safest first purchase if you are buying for someone else.</p>
+        <blockquote><p>Order the size you actually wear, not the size you plan to wear after a good season.</p></blockquote>
+        <h2>If it is a gift</h2>
+        <p>The store leans into gifting with a gift card it presents as the gift that keeps on giving, and for this range that is the honest answer rather than a cop-out. Jocks, long johns and jerseys are fit-sensitive in a way socks are not, and a size guessed wrong is a size the recipient has to exchange. If you want to give an actual object instead, give the crew socks and pair them with the card, or buy the jersey one size up and let them wear it loose. Do not buy two jock styles as a present for someone whose fit you do not know.</p>
+        <h2>What to skip</h2>
+        <p>Skip the gift card unless you genuinely do not know the size, because it turns a simple purchase into a decision someone else has to make later, and this range is cheap enough that guessing is usually the better trade. Skip the borderline colourways on a first order: the plain black and the classic white are the ones that get worn past the second wash. Skip stocking up to reach the top tier in a product you have never tried, because the extra five points on five pieces is worth less than the cost of five things that do not fit. And skip buying a second jersey style in the same order — sleeveless and short sleeve do the same job.</p>
+        <h2>The short version</h2>
+        <p>Start with one piece at full price, learn how the vintage cut sits on you, then come back and use the 3, 4 and 5 tiers on the family you already trust. Use the free-shipping code rather than chasing a spend threshold, and remember that the tier discount is a reason to buy more of what works, not a reason to experiment. Prices, codes and stock are set by the store and do change, so confirm the current listing before you order, and treat the tiers as a restocking tool rather than a first-purchase incentive.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=8691KPgND8AFzEv7bAD_a8z_a6LbUntmfrQfCeYjc7qv5Ao6DndPC9TgIc3Qu8BFaeRLgZOp_afTEEaOs8VKhu7Gg5OMgtm7_b8LSQenYA_c_c&new=https%3A%2F%2Fwww.bikeathletic.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Bike Athletic</a></p>
+        </div>
+        <p>A short catalogue, a clear multi-buy ladder and a fit that rewards ordering your real size — that is the whole decision. Check the live listing for price and availability, then buy the piece you will actually wear this season rather than the one that looks best in a photograph.</p>
+        <p style="font-size:13px;color:#888;">Bikeathletic 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=8691KPgND8AFzEv7bAD_a8z_a6LbUntmfrQfCeYjc7qv5Ao6DndPC9TgIc3Qu8BFaeRLgZOp_afTEEaOs8VKhu7Gg5OMgtm7_b8LSQenYA_c_c&new=https%3A%2F%2Fwww.bikeathletic.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

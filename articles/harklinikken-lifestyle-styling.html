@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hårklinikken: How to Start Without Buying the Whole Shelf | Verdant Zine</title>
+    <meta name="description" content="Hair care explained: the personalised Extract, the drug-free Hair Supplement, which shampoo to add and how the subscription discount changes the maths.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Hair Care &nbsp;&middot;&nbsp; <time datetime="2026-10-05">5 Oct 2026</time></div>
+    <span class="chip">Hair Care</span>
+    <h1 class="display">Hårklinikken: How to Start Without Buying the Whole Shelf</h1>
+        <p>Thinning hair is the one beauty concern where buying more products usually makes the problem harder to read. Add a serum, a shampoo, a supplement and a mask at the same time and you have no idea which one is working. Hårklinikken builds its whole range around a single premise, that strong hair starts with the scalp, and the range is structured so that one product carries the work while the rest support it. That structure is the key to buying here sensibly.</p>
+        <h2>The assessment comes before the cart</h2>
+        <p>The shop's own entry point is a hair assessment, and the reason is written into the product: the Extract is formulated by the brand's hair specialists to meet an individual's requirements, bottle by bottle. The site quotes its founder and lead researcher saying that no two scalps or heads of hair are the same, so each Extract is continually adapted to your biology. Take that literally. A personalised product only makes sense if the personalisation happens first, which means the assessment, or a consultation at one of the clinics in Los Angeles and New York, is step one rather than an optional extra.</p>
+        <h2>Extract is the core. Everything else supports it.</h2>
+        <p>The range divides cleanly into the thing that does the work and the things that make the work possible. The Hair Gain Extract is the core; the HXC-4 Extract Serum is the newer, science-forward addition; shampoos, conditioners, masks and styling exist to keep the scalp in a condition where the Extract can do its job. If you only buy one thing, buy the core and a shampoo that suits your scalp. If you buy five things at once, you will not be able to tell which one changed anything.</p>
+        <h2>What the shampoo is actually for</h2>
+        <p>A scalp-first routine lives or dies on cleansing. The shampoos are grouped into a hair cleansing collection rather than split by hair type alone, because the target is the scalp: residue, oil and build-up left behind change how anything applied afterwards behaves. Pair the shampoo with a conditioner or mask from the hydration collection if your hair is dry or long, and keep styling to the minimum while you are assessing results. Adding a mask and a styling product in week one muddies the picture.</p>
+        <h2>The supplement, and how to read its claims</h2>
+        <table>
+            <thead><tr><th>What the shop states</th><th>What it means when you buy</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Over 10 years in the making</td><td>a long development cycle, not a seasonal launch</td></tr>
+            <tr>
+            <td>Drug-free</td><td>no prescription ingredient in the formula</td></tr>
+            <tr>
+            <td>Clinically proven ingredients</td><td>individual ingredients have evidence, not the finished product alone</td></tr>
+            <tr>
+            <td>Responsible biotin formulation</td><td>biotin dosed with an eye on interactions and testing</td></tr>
+            <tr>
+            <td>Supports hormone balance and gut health</td><td>positioned as an internal trigger story, not a scalp-only fix</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=6d1e7pFey5T8fUZKz889mm425bbR1_bVRvMeqeOUx3DLqUlmmV5xch7Tm3CDFyWewic_a1sFOJnFtWBFpvyCpc2iiBqS6zl1VnZ4842g_c_c&new=https%3A%2F%2Fwww.harklinikken.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Harklinikken</a>.</p>
+        <p>The supplement is the part of the range that people buy first and understand last. It is designed to support hair health, strength and density from within, which is a different claim from the topical Extract, and the two are meant to run together rather than as alternatives. If you are already taking a multivitamin with biotin, check the total before adding another source rather than stacking blindly.</p>
+        <h2>What the testing actually showed</h2>
+        <p>The site reports a 120-day third-party consumer study of 36 people using the Hair Gain Extract and Stabilizing Scalp Shampoo: 97 per cent agreed their hairline looked fuller and their hair appeared healthier, 100 per cent perceived an improvement in hair health and an increase in scalp coverage, and 94 per cent agreed their hair felt thicker and was growing faster. Thirty-six people over four months is a small study, and it is self-reported, so treat those numbers as encouraging rather than conclusive. What they do tell you is the timeline: this is a four-month decision, not a four-week one.</p>
+        <h2>The order that makes the most sense</h2>
+        <ul>
+            <li>Do the hair assessment or book a consultation before choosing a regimen.</li>
+            <li>Start with the Extract plus one shampoo suited to your scalp, nothing else.</li>
+            <li>Add the supplement if you want an internal component, and audit any existing biotin first.</li>
+            <li>Photograph your hairline and part in the same light on day one, because memory is unreliable.</li>
+            <li>Give it the length of the study, around 120 days, before judging results.</li>
+        </ul>
+        <p>That order is deliberately slow. The most common expensive mistake here is buying a full regimen plus gift sets in month one, running out of the core product in month three, and concluding nothing worked when the routine was never consistent enough to show anything.</p>
+        <h2>Subscription versus one-off</h2>
+        <p>The shop advertises 15 per cent off when you subscribe on the hair growth collection. For a product you are meant to use daily for months, a subscription is the difference between finishing the trial and abandoning it halfway, and the discount is really a discount on consistency. Subscribe to the core product you have already tested, and buy the supporting items one-off until you know your routine.</p>
+        <h2>What to skip</h2>
+        <p>Skip the gift sets unless you are buying for someone who already uses the range; a regimen chosen for someone else's scalp is a guess. Skip a second serum while the first is unopened. Skip styling products in the first month. And skip judging anything by week three, when shedding cycles and seasonal variation can still dominate what you see in the mirror.</p>
+        <h2>The honest summary</h2>
+        <blockquote><p>No two scalps or heads of hair are the same.</p></blockquote>
+        <p>The founder's line is also the buying instruction. Personalisation is the product here, so the sensible order is assessment, then core, then support, then patience. Everything else in the catalogue is an addition to that sequence rather than a shortcut past it.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=6d1e7pFey5T8fUZKz889mm425bbR1_bVRvMeqeOUx3DLqUlmmV5xch7Tm3CDFyWewic_a1sFOJnFtWBFpvyCpc2iiBqS6zl1VnZ4842g_c_c&new=https%3A%2F%2Fwww.harklinikken.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Hårklinikken</a></p>
+        </div>
+        <p>Start with the assessment, buy the Extract and one shampoo, and put the rest of the shelf on a list for month four. By then you will know whether the routine is working, and you will be spending on evidence instead of hope.</p>
+        <p style="font-size:13px;color:#888;">Harklinikken 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=6d1e7pFey5T8fUZKz889mm425bbR1_bVRvMeqeOUx3DLqUlmmV5xch7Tm3CDFyWewic_a1sFOJnFtWBFpvyCpc2iiBqS6zl1VnZ4842g_c_c&new=https%3A%2F%2Fwww.harklinikken.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

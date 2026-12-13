@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lantre: jak kupować Apple – nowe, odnowione i w leasingu | Verdant Zine</title>
+    <meta name="description" content="Przewodnik po ofercie Lantre: nowe Maci i iPhone'y, sprzęt odnowiony, leasing, serwis i doradztwo. Co wybrać, a czego nie kupować w ciemno.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Refurbished Tech &nbsp;&middot;&nbsp; <time datetime="2026-12-02">2 Dec 2026</time></div>
+    <span class="chip">Refurbished Tech</span>
+    <h1 class="display">Lantre: jak kupować Apple – nowe, odnowione i w leasingu</h1>
+        <p>Decyzja o zakupie Apple rzadko dotyczy tego, czy dany model jest dobry – dotyczy tego, którą wersję i w jakiej formie płatności wybrać. Lantre to sklep z Apple w Polsce: ma status Apple Technical Partner i własny serwis, więc najciekawsze pytania zaczynają się tam, gdzie kończy się karta produktu.</p>
+        <h2>Nowy sprzęt czy odnowiony</h2>
+        <p>W ofercie obok nowych urządzeń funkcjonuje sekcja <strong>Odnowiony Apple</strong>, która jest najsensowniejszym wejściem dla dwóch grup: tych, którzy potrzebują drugiego komputera do prostych zadań, oraz tych, którzy chcą iPhone'a bez płacenia za najnowszy model. Odnowiony sprzęt kupuje się jednak inaczej niż nowy – przede wszystkim sprawdza się, czy w danej konfiguracji jest wszystko, czego potrzebujesz, bo uzupełnienie pamięci czy dysku po zakupie jest niemożliwe. Nowy sprzęt ma sens wtedy, gdy planujesz jedno urządzenie na cztery lata i chcesz najdłuższe wsparcie systemowe.</p>
+        <h2>Premiery: co jest teraz nowe</h2>
+        <p>W dziale nowości Lantre pokazuje <strong>MacBook Pro M6</strong> oraz wersję <strong>MacBook Pro z ekranem PROLED XDR</strong>, <strong>iMac M6</strong>, <strong>iPad mini 8</strong>, a także <strong>iPhone 18 Pro</strong> i <strong>iPhone Duo</strong>. Dla kupującego wnioski są dwa. Po pierwsze, seria Pro jest teraz w dwóch wariantach ekranu, więc różnica w cenie nie wynika wyłącznie z pamięci – wynika z panelu. Po drugie, premiera nowego iPhone'a oznacza, że poprzednia generacja jest najczęściej najlepszym stosunkiem ceny do możliwości, jeśli nie potrzebujesz konkretnej nowej funkcji.</p>
+        <p>Najważniejsza rada praktyczna: nie kupuj najdroższej konfiguracji na start. Wybierz model, który odpowiada Twoim codziennym zadaniom, a różnicę w cenie przeznacz na większy dysk – to jedyny element, którego nie da się później dodać.</p>
+        <p>Jest też pytanie, które wraca co kilka lat: kiedy wymienić komputer. Odpowiedź nie zależy od rocznika modelu, tylko od dwóch rzeczy – czy najnowszy system i programy, których używasz, wciąż działają na Twoim sprzęcie, oraz czy bateria wytrzymuje dzień pracy. Dopóki oba warunki są spełnione, wymiana jest wygodą, nie potrzebą. Odnowiony Apple przestaje w tym momencie być kompromisem i staje się rozsądną drugą maszyną.</p>
+        <h2>MacBook czy iPad: decyzja, która wraca</h2>
+        <p>To pytanie pojawia się przy każdym zakupie i odpowiedź jest prostsza, niż się wydaje. iPad mini 8 jest urządzeniem do czytania, notowania i podróży – sprawdza się tam, gdzie komputer jest za ciężki. MacBook Pro lub iMac jest narzędziem do pracy z plikami, arkuszami i wieloma oknami naraz. Jeżeli wahasz się między nimi, zadaj sobie pytanie, czy pracujesz na klawiaturze przez większość dnia. Jeśli tak, iPad będzie dodatkiem, a nie zamiennikiem, i lepiej kupić tańszego Maca niż droższego iPada.</p>
+        <h2>Konfiguracja od ręki, czyli czas jako argument</h2>
+        <p>Lantre podkreśla, że <strong>spersonalizowane konfiguracje</strong> są dostępne od ręki, a nie po miesiącu oczekiwania. To realna różnica przy zakupie komputera do pracy: jeśli wybierasz nietypowy zestaw pamięci i dysku, czas dostawy bywa ważniejszy niż kilka procent ceny. Warto więc najpierw sprawdzić, czy interesująca Cię konfiguracja jest dostępna od razu, a dopiero potem porównywać ceny u innych sprzedawców – porównanie modelu bez sprawdzenia terminu jest porównaniem niepełnym.</p>
+        <table>
+            <thead><tr><th>Kategoria</th><th>Co wybrać</th><th>Na co uważać</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>MacBook Pro</td><td>Wersja M6 lub PROLED XDR</td><td>Panel i pamięć – nie tylko procesor</td></tr>
+            <tr>
+            <td>iMac M6</td><td>Komputer do domu i biura</td><td>Jeden ekran w cenie, bez rozbudowy</td></tr>
+            <tr>
+            <td>iPad mini 8</td><td>Czytanie, notatki, podróże</td><td>Pamięć wybierz od razu, później nie zmienisz</td></tr>
+            <tr>
+            <td>iPhone 18 Pro</td><td>Najdłuższe wsparcie</td><td>Sprawdź, czy poprzednia generacja nie wystarczy</td></tr>
+            <tr>
+            <td>Odnowiony Apple</td><td>Drugi komputer, budżet</td><td>Konfiguracja musi być docelowa</td></tr>
+            <tr>
+            <td>Leasing</td><td>Firma lub jednoosobowa działalność</td><td>Warunki i czas trwania umowy</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=0a0eGnSwVR2GkCHKPEWZze473efA9PoSYs5BORykqjApW_bbycCEQSECCudMV7Ox_bvlb76WlBUm3oFVOFt9QkeH0hnM7BzsbJIe5NkQ_c_c&new=https%3A%2F%2Flantre.pl%2F" target="_blank" rel="sponsored nofollow noopener">Shop Lantre</a>.</p>
+        <h2>Leasing na Maca i iPhone'a</h2>
+        <p>Dwie sekcje na stronie głównej dotyczą leasingu – <strong>Mac w leasingu</strong> i <strong>iPhone w leasingu</strong> – i to jest oferta, którą warto przeczytać, nawet jeśli planujesz zakup za gotówkę. Leasing rozkłada koszt na raty i bywa korzystniejszy podatkowo dla firm oraz jednoosobowych działalności, ale wiąże na czas określony. Przed podpisaniem umowy porównaj trzy rzeczy: długość, wysokość pierwszej wpłaty i to, co dzieje się z urządzeniem po zakończeniu – czy przechodzi na Twoją własność, czy wraca do finansującego. Ceny i warunki podane są na stronach produktów oraz w sekcji leasingu.</p>
+        <p>Leasing ma sens przede wszystkim tam, gdzie sprzęt zarabia na siebie: komputer do pracy, telefon do kontaktu z klientem, zestaw dla nowego pracownika. W zakupie prywatnym, dla osoby używającej komputera głównie wieczorem, rata przez dwa lata bywa droższa niż jednorazowy zakup starszego modelu. Nie ma tu jednej odpowiedzi – jest tylko pytanie, czy urządzenie ma być kosztem prowadzenia działalności, czy przedmiotem do codziennego użytku.</p>
+        <h2>Serwis i wsparcie, czyli to, czego nie widać w cenie</h2>
+        <p>Status <strong>Apple Technical Partner</strong> i własny <strong>serwis</strong> to argument, który ujawnia się dopiero przy awarii, ale przy zakupie komputera do pracy jest wart więcej niż rabat. Eksperci są dostępni od poniedziałku do piątku w godzinach 9:00–19:00, co oznacza, że pytanie o konfigurację da się zadać przed zakupem, a nie po nim. Jeśli wahasz się między dwoma modelami, zadzwoń i opisz zadania, a nie specyfikację – doradca odpowie na pytanie, którego nie ma w opisie produktu.</p>
+        <h2>Black Deals, hot deals i outlet</h2>
+        <p>Trzy miejsca na stronie służą do szukania okazji: <strong>Black Deals</strong>, sekcja <strong>Lantre Hot Deals</strong> oraz <strong>Premium Selection</strong>, czyli outlet Apple. Kolejność ma znaczenie – najpierw sprawdź, czy model, który wybrałeś, jest w promocji, a dopiero potem przeglądaj outlet, bo outlet kusi sprzętem, którego nie planowałeś kupować. Okazja jest okazją tylko wtedy, gdy dotyczy urządzenia, które i tak byś wybrał.</p>
+        <ul>
+            <li>Wybierz model pod zadania, a nie pod maksymalną specyfikację.</li>
+            <li>Pamięć i dysk ustal od razu – później nie da się ich dodać.</li>
+            <li>Sprawdź, czy konfiguracja jest dostępna od ręki, zanim porównasz ceny.</li>
+            <li>Porównaj nowy sprzęt z sekcją Odnowiony Apple, jeśli to drugie urządzenie.</li>
+            <li>Przeczytaj warunki leasingu, zwłaszcza to, co dzieje się po ostatniej racie.</li>
+            <li>Zadzwoń do doradcy przed zakupem, nie po – eksperci pracują w dni robocze.</li>
+        </ul>
+        <blockquote><p>Kupujesz nie model, tylko konkretną konfigurację – a tę wybiera się raz i na cały okres używania.</p></blockquote>
+        <h2>Czego nie kupować w ciemno</h2>
+        <p>Nie kupuj najdroższego wariantu tylko dlatego, że jest najnowszy. Nie kupuj odnowionego sprzętu w konfiguracji, która ledwo wystarcza na dziś. I nie podpisuj leasingu bez sprawdzenia, czy urządzenie przejdzie na Twoją własność – to pytanie zadaje się przed podpisaniem, nie po.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=0a0eGnSwVR2GkCHKPEWZze473efA9PoSYs5BORykqjApW_bbycCEQSECCudMV7Ox_bvlb76WlBUm3oFVOFt9QkeH0hnM7BzsbJIe5NkQ_c_c&new=https%3A%2F%2Flantre.pl%2F" target="_blank" rel="sponsored nofollow noopener">Zobacz ofertę Lantre</a></p>
+        </div>
+        <p>Zacznij od zadań, potem wybierz konfigurację, a na końcu formę płatności. Lantre daje do tego narzędzia, których nie ma w zwykłym sklepie: doradztwo przed zakupem, serwis na miejscu i leasing, jeśli liczysz koszt inaczej niż jednorazowo.</p>
+        <p style="font-size:13px;color:#888;">Lantre 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=0a0eGnSwVR2GkCHKPEWZze473efA9PoSYs5BORykqjApW_bbycCEQSECCudMV7Ox_bvlb76WlBUm3oFVOFt9QkeH0hnM7BzsbJIe5NkQ_c_c&new=https%3A%2F%2Flantre.pl%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

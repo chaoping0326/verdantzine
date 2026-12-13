@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop 4th & Reckless by the Date, Not by the New-In Page | Verdant Zine</title>
+    <meta name="description" content="A practical way to buy 4th & Reckless: match the dress to the invitation, judge satin and sequins honestly, and use the listed prices before you commit.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Fashion &nbsp;&middot;&nbsp; <time datetime="2026-10-17">17 Oct 2026</time></div>
+    <span class="chip">Fashion</span>
+    <h1 class="display">Shop 4th & Reckless by the Date, Not by the New-In Page</h1>
+        <p>A wedding in September, an office party in December, a birthday dinner where somebody photographs the table: three nights, three outfits, and one wardrobe that has to absorb all of them without consuming a month's rent. 4th & Reckless arranges its range around that overlap — sequins where the invitation asks for them, satin where it does not, and a dress section sorted by occasion rather than by whatever the feed is pushing this week. The sensible way in is to start from the diary and work backwards, because the piece you regret is almost always the one bought for a night that never quite happened in the way you imagined.</p>
+        <h2>Read the Invitation Before the Size Chart</h2>
+        <p>Occasion is the only useful filter here. The site splits its dresses into going-out, occasion, wedding-guest, holiday and knitted groups, which is a far better starting point than colour, because the same black dress behaves completely differently at a registry office and at a 1am bar. Ask three questions of each event: what time does it start, will there be photographs with flash, and how long will you be standing up? A structured mini dress survives a work party where you are on your feet for four hours; a thin satin slip is happier at a dinner where you sit down within twenty minutes of arriving. Length is the second filter: a maxi resolves warm-weather weddings and garden venues, a mini resolves rooms where a long hem will be stepped on all night.</p>
+        <h2>Three Pieces Cover Most of the Calendar</h2>
+        <p>After a few seasons of buying one dress per invite, most people end up with a rail of near-identical black minis and nothing to wear to the event that actually matters. A smaller, harder-working set is easier: one sequinned mini such as the Louise Sequin Mini Dress for the nights that genuinely ask for shine; one satin separate, either the Mamie Sequin Maxi Skirt or the Peyton Satin Maxi Skirt, to be worn with a knit in winter and a cami top such as the Jane Sheer Chiffon Cami Top in summer; and one tailored shape, the Jasmine Structured Mini Dress or the Amelia Cape Mini Dress, for anything with a guest list and a seating plan. The Lucinda Satin Jacket is the piece that makes the satin skirt work in December: same outfit, different season.</p>
+        <table>
+            <thead><tr><th>The night</th><th>Build it around</th><th>Why it works</th><th>Check first</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Office party, early evening</td><td>Jasmine Structured Mini Dress</td><td>Smart without a blazer</td><td>Shoulder room over a knit</td></tr>
+            <tr>
+            <td>Wedding, evening reception</td><td>Louise Sequin Mini Dress</td><td>Occasion wear under low light</td><td>How it photographs with flash</td></tr>
+            <tr>
+            <td>Cold-weather dinner</td><td>Peyton Satin Maxi Skirt, Lucinda Satin Jacket</td><td>One layer makes satin work in December</td><td>That the jacket closes over a base layer</td></tr>
+            <tr>
+            <td>Summer garden wedding</td><td>Mia Halterneck Maxi Dress</td><td>Length handles sun and grass</td><td>Halter tension; bra or not</td></tr>
+            <tr>
+            <td>City break, one dinner</td><td>Adaylnn Satin Bomber, Lucinda Satin Shorts</td><td>Splits into two outfits</td><td>That the shorts rise sits under the hem</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e3a2fR7P_aAExnZctj82Przy94XNfS_alizUKkVS3HXL_aI2vorpoiDK58GdNQW5lL40I_a4PJU3okzWYQ_bzXtEwUH11bAis6TA5V0Tq4Q_c_c&new=http%3A%2F%2F4thandreckless.com" target="_blank" rel="sponsored nofollow noopener">Shop 4thandreckless</a>.</p>
+        <h2>Satin Is a Fabric You Have to Manage</h2>
+        <p>Satin is the reason a £60 skirt can look like a £200 one in a photograph and like a crumpled receipt by dessert. It creases where you sit, it holds a mark where a hand has been, and it shows every fold of whatever is underneath. None of that is a defect, but it does change how you wear it: steam it rather than ironing a hard crease into the fold, sit down on the chair rather than sliding into it, and put a smooth base layer under a bias-cut skirt so seams and edges do not print through. A satin bomber such as the Adaylnn Satin Bomber Jacket is the exception that proves the rule — worn open over a plain base, its creases read as texture rather than damage. In practice the satin pieces are the ones to buy only after you have thought about the hour of the evening you will spend seated.</p>
+        <h2>Sequins: What the Photographs Hide</h2>
+        <p>Sequins look weightless on a screen and feel like armour in a changing room, which is why they deserve more scrutiny than anything else in the range. Turn the piece inside out and look at how the sequins are anchored: a lined body with a smooth inner face sits comfortably against skin, while a raw grid of threads will scratch under the arm within an hour. Then move — sit, cross your arms, lift both hands above your head — and watch the hem, because a sequinned mini that rides up when you raise an arm will need pulling down all night. Weight matters too. Heavier embellishment such as the Ayesha Embellished Maxi Skirt hangs better and photographs beautifully, but it is not the piece to pack for a flight in hand luggage.</p>
+        <ul>
+            <li>Sit down in the dress before the tags come off; the mirror never shows the waistband.</li>
+            <li>Lift both arms and check whether the neckline stays where it started.</li>
+            <li>Turn the piece inside out and look at the lining where sequins or beading meet skin.</li>
+            <li>Photograph it with flash on in a dim room, which is closer to how the night will be recorded.</li>
+            <li>Add the delivery note to the calendar: standard delivery is free over £50, so a single £18 scarf will not qualify on its own.</li>
+        </ul>
+        <blockquote><p>Buy for the invitation you actually have, not for the one you are hoping will arrive.</p></blockquote>
+        <h2>Discounts, Delivery and the Price of Saying Yes</h2>
+        <p>The listed prices on the site currently run from £18 for the Jeani Triangle Scarf up to £130 for the most expensive piece, which puts most of the occasion range in the same bracket as a high-street alternative but with a narrower, more party-focused edit. Two discounts are published openly: ten per cent off the first order for signing up to the mailing list, and fifteen per cent for students, which is worth ten minutes of verification if you are buying more than one dress. Delivery and returns are set out on a dedicated UK page, and free standard delivery applies above £50 — a detail that quietly argues for ordering the second piece you were hesitating over rather than paying postage twice. What the site cannot tell you is whether a halterneck suits your shoulders, so order with enough time to try and return.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e3a2fR7P_aAExnZctj82Przy94XNfS_alizUKkVS3HXL_aI2vorpoiDK58GdNQW5lL40I_a4PJU3okzWYQ_bzXtEwUH11bAis6TA5V0Tq4Q_c_c&new=http%3A%2F%2F4thandreckless.com" target="_blank" rel="sponsored nofollow noopener">Shop 4th & Reckless</a></p>
+        </div>
+        <p>Sizes, colourways and the exact listing for each piece sit on the product page, and stock moves quickly around party season; confirm the current price and delivery date before you order, then treat the first wear as the real fitting.</p>
+        <p style="font-size:13px;color:#888;">4thandreckless 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e3a2fR7P_aAExnZctj82Przy94XNfS_alizUKkVS3HXL_aI2vorpoiDK58GdNQW5lL40I_a4PJU3okzWYQ_bzXtEwUH11bAis6TA5V0Tq4Q_c_c&new=http%3A%2F%2F4thandreckless.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

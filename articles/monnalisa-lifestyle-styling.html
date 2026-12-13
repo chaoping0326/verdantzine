@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monnalisa Private Sale: Was sich für Kinder lohnt | Verdant Zine</title>
+    <meta name="description" content="Monnalisa für Kinder praktisch erklärt: welches Tartan-Teil den Look trägt, welche Geschenke günstig bleiben und was im Private Sale liegen bleiben darf.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Kidswear &nbsp;&middot;&nbsp; <time datetime="2026-10-23">23 Oct 2026</time></div>
+    <span class="chip">Kidswear</span>
+    <h1 class="display">Monnalisa Private Sale: Was sich für Kinder lohnt</h1>
+        <p>Wer den Private Sale von Monnalisa durchscrollt, sieht zuerst, was fehlt. Mehrere Artikel tragen den Hinweis <em>Sold out</em>, und zwar nicht die teuren Kleider, sondern die kleinen Teile, die man spontan mitnimmt. Das ist die wichtigste Information auf der Seite: der Rabatt von bis zu 55% ist nicht gleichmäßig über das Sortiment verteilt, und wer erst kurz vor dem Fest bestellt, findet die günstigen Größen oft nicht mehr. Wer für ein Kind einkauft, sollte deshalb mit den kleinen Teilen anfangen und die großen erst danach aussuchen.</p>
+        <h2>Das Tartan-Set: drei Teile, ein Look</h2>
+        <p>Der rote Faden im Sortiment ist der Schottenkaro. Es gibt ihn als <strong>Tartan Dress with Ruffles</strong>, als <strong>Monnalisa Tartan Skirt</strong>, als <strong>Tartan Frou Frou Shorts</strong> und als <strong>Monnalisa Tartan Bow Blouse</strong>, dazu ein <strong>Monnalisa Tartan Bow Headband</strong> als Abschluss. Das Teuerste daran ist das Kleid, das Günstigste das Haarband, und dazwischen liegen Rock, Shorts und Bluse auf ähnlichem Niveau. Genau deshalb lohnt es sich, nicht das Kleid zuerst zu kaufen: Rock und Bluse ergeben zusammen zwei Outfits, das Kleid nur eines.</p>
+        <p>Die Kategorie <em>Get the look</em> auf der Seite macht vor, wie das gemeint ist: fertige Kombinationen statt einzelner Teile. Wer den Vorschlag übernimmt, kauft meist mehr, als das Kind braucht. Wer ihn als Idee liest und dann zwei Teile auswählt, die sich mit vorhandenen Sachen kombinieren lassen, kommt mit der Hälfte aus. Der Karo-Stoff ist kräftig genug, dass ein einziges Karo-Teil pro Outfit reicht; zwei davon nebeneinander wirken schnell wie eine Uniform.</p>
+        <h2>Die günstigen Einstiege: Haarband, Slipper, T-Shirt</h2>
+        <p>Am unteren Ende der Preisskala stehen drei Teile, die alle deutlich unter dem Preis des Kleides liegen: das <strong>Monnalisa Tartan Bow Headband</strong>, die <strong>Slippers with Soft Pom Pom</strong> und das <strong>Hello Kitty rhinestone T-Shirt</strong>. Das sind die Geschenke, die man mitnimmt, wenn man kein ganzes Outfit kaufen will, und gleichzeitig die Teile, die am schnellsten ausverkauft sind. Wenn ein Geschenk unter einem bestimmten Betrag bleiben soll, ist das T-Shirt die sicherste Wahl, weil es die größte Altersspanne abdeckt.</p>
+        <p>Das <strong>Sweatshirt with Baby Goat and Bows</strong> sitzt preislich zwischen diesen Einstiegen und dem Karo-Set, und es ist das vielseitigste Teil der Auswahl: es funktioniert zur Jeans, zum Rock und als Ersatz für eine Jacke an milden Tagen. Wer nur ein einziges Monnalisa-Teil kaufen will, das nicht nach Anlass aussieht, sollte dieses nehmen.</p>
+        <h2>Schuhe und Pyjama: die zwei Geschenke, die ankommen</h2>
+        <p>Zwei Artikel auf der Seite haben mit dem Karo nichts zu tun und sind trotzdem die praktischsten: die <strong>Ankle Boots with Fur Bow</strong> und die <strong>Monnalisa Satin Heart Pajamas</strong>. Bei den Stiefeln ist der Pelsschleifen-Detail der Grund, sie zu kaufen, nicht die Sohle: sie sind ein Outfit-Teil für den Weg zur Feier, kein Schuh für den Schulweg. Der Pyjama dagegen ist das Geschenk, das auch dann noch passt, wenn das Kind in der Größe dazwischen liegt, weil Satin nachgiebig ist und der Schnitt nicht auf Figur gearbeitet ist.</p>
+        <h2>Kombinieren statt dazukaufen</h2>
+        <p>Die zweite Frage ist, wie sich der Sale mit vorhandenen Sachen verbinden lässt. Der Karo-Stoff ist ein Muster, das nach einem ruhigen Partner verlangt: einfarbiges Navy, Creme oder Grau aus dem eigenen Schrank funktioniert besser als ein zweites Muster, und ein weißes Hemd unter dem Tartan-Kleid verlängert dessen Saison um Monate. Das Haarband ist dabei das unterschätzte Teil: es macht ein einfarbiges Kleid aus dem Vorjahr festlich, ohne dass ein neues Outfit gekauft werden muss, und es kostet weniger als jedes andere Teil der Karo-Familie.</p>
+        <h2>Größe, Wachstum und der Zeitpunkt</h2>
+        <p>Kindergrößen sind die einzige Stelle, an der man im Sale wirklich Geld verliert. Monnalisa ist ein italienisches Label, die Größen folgen also der üblichen Einteilung nach Alter und Körperhöhe; verbindlich ist aber immer die Angabe auf der Produktseite, nicht die Zahl in der Bestellübersicht. Wer für das kommende Jahr kauft, sollte ein Teil in der aktuellen Größe nehmen, das jetzt passt, und höchstens ein Teil eine Nummer größer. Zwei Nummern größer zu kaufen ist der häufigste Fehler, weil das Kleid dann ein Jahr im Schrank hängt und im entscheidenden Winter zu kurz ist.</p>
+        <p>Zum Zeitpunkt: Der Sale läuft parallel zu einer Aktion mit bis zu 55% Nachlass, und die Bestände sind, wie die ausverkauften Artikel zeigen, bereits angetastet. Wenn ein bestimmtes Karo-Teil in einer bestimmten Größe gebraucht wird, ist Warten kein Vorteil. Wenn es nur um ein Geschenk geht, ist Warten auf einen tieferen Rabatt theoretisch möglich, praktisch aber selten erfolgreich, weil die kleinen Größen zuerst verschwinden.</p>
+        <table>
+            <thead><tr><th>Teil</th><th>Preisniveau</th><th>Wofür es sich lohnt</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Tartan Dress with Ruffles</td><td>Oberes Ende der Auswahl</td><td>Wenn ein einziges festliches Teil reichen soll</td></tr>
+            <tr>
+            <td>Tartan Skirt + Tartan Bow Blouse</td><td>Mitte</td><td>Zwei Outfits statt eines, einzeln kombinierbar</td></tr>
+            <tr>
+            <td>Tartan Frou Frou Shorts</td><td>Mitte</td><td>Für milde Tage und als Ergänzung zum Rock</td></tr>
+            <tr>
+            <td>Sweatshirt with Baby Goat and Bows</td><td>Mitte</td><td>Das Alltagsteil, das nicht nach Anlass aussieht</td></tr>
+            <tr>
+            <td>Tartan Bow Headband</td><td>Einstieg</td><td>Geschenk unter kleinerem Betrag, passt fast immer</td></tr>
+            <tr>
+            <td>Ankle Boots with Fur Bow</td><td>Mitte</td><td>Outfit-Schuh für die Feier, nicht für jeden Tag</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=304eOOs9IzKh2ebDC8tWBvIjlmQVA2GEP9b9dWYJHH0MaPAf_bviPvxq0Vh1UPCGvDf1_avOah_b2tah_aP3pFqmNdmQWxEVsbRMLpugFw_c_c&new=https%3A%2F%2Fwww.monnalisa.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Monnalisa</a>.</p>
+        <h2>Was liegen bleiben darf</h2>
+        <p>Drei Dinge kann man getrost überspringen. Erstens ein zweites Karo-Teil in derselben Farbe, wenn schon Rock oder Kleid im Schrank hängt. Zweitens die Stiefel, wenn das Kind sie nur zur Feier tragen soll und bereits ein Paar Schuhe dafür hat, denn der Pelz ist nach zwei Abenden nicht mehr derselbe. Drittens alles, was gekauft wird, weil es ausverkauft aussieht: der Hinweis auf der Seite ist ein Signal für Knappheit, kein Qualitätsurteil.</p>
+        <ul>
+            <li>Mit den kleinen Teilen anfangen: Haarband, Slipper und T-Shirt sind zuerst weg.</li>
+            <li>Ein Karo-Teil pro Outfit, nicht zwei.</li>
+            <li>Bei Stiefeln die Größe nach dem Fuß wählen, den das Kind tatsächlich trägt, nicht nach dem Wintermantel.</li>
+            <li>Ein Teil in aktueller Größe, höchstens eines eine Nummer größer.</li>
+            <li>Preise erst im Warenkorb prüfen, weil sich Sale und Aktion überlagern können.</li>
+        </ul>
+        <blockquote><p>Der beste Einkauf im Private Sale ist nicht das teuerste Kleid mit dem höchsten Rabatt, sondern das Karo-Teil, das im Februar noch getragen wird.</p></blockquote>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=304eOOs9IzKh2ebDC8tWBvIjlmQVA2GEP9b9dWYJHH0MaPAf_bviPvxq0Vh1UPCGvDf1_avOah_b2tah_aP3pFqmNdmQWxEVsbRMLpugFw_c_c&new=https%3A%2F%2Fwww.monnalisa.com%2F" target="_blank" rel="sponsored nofollow noopener">Zum Shop</a></p>
+        </div>
+        <p>Am Ende bleibt eine einfache Reihenfolge: erst die günstigen Teile sichern, dann ein Karo-Teil für den Anlass, dann Schuhe oder Pyjama als Geschenk. Das Kleid ist nur dann die richtige Wahl, wenn es das einzige festliche Teil sein soll. Alles andere auf der Seite ist Ergänzung, und die Preise stehen ohnehin erst im Warenkorb fest.</p>
+        <p style="font-size:13px;color:#888;">Monnalisa 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=304eOOs9IzKh2ebDC8tWBvIjlmQVA2GEP9b9dWYJHH0MaPAf_bviPvxq0Vh1UPCGvDf1_avOah_b2tah_aP3pFqmNdmQWxEVsbRMLpugFw_c_c&new=https%3A%2F%2Fwww.monnalisa.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

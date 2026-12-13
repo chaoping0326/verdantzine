@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autoparti.it: ricambi per l'auto italiana, gomme comprese | Verdant Zine</title>
+    <meta name="description" content="Come comprare ricambi su Autoparti.it senza errori: ricerca per marca, centro pneumatici per stagione e misura, consegna express e resi spiegati.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Automotive &nbsp;&middot;&nbsp; <time datetime="2026-10-03">3 Oct 2026</time></div>
+    <span class="chip">Automotive</span>
+    <h1 class="display">Autoparti.it: ricambi per l'auto italiana, gomme comprese</h1>
+        <p>A novembre, in Italia, metà delle conversazioni in officina comincia con la stessa domanda: rimetto le invernali o tengo le quattro stagioni? Dipende da dove vivi, da quanti chilometri fai e da quanto freddo arriva davvero, ma chi decide in fretta finisce spesso per comprare due treni di gomme in tre anni. Autoparti.it affronta la questione da un lato pratico: un centro pneumatici organizzato per stagione, marca dell'auto e misura, accanto a oltre cinque milioni di ricambi per il resto della manutenzione. Il punto è usarlo nell'ordine giusto, perché anche un catalogo enorme serve a poco se si parte dal nome del pezzo invece che dall'auto.</p>
+        <h2>Parti dalla Marca, Non dal Nome del Pezzo</h2>
+        <p>La selezione per marca dell'auto è il primo passo obbligato, e sul sito copre praticamente tutto il parco circolante italiano: dai marchi di casa come FIAT, Lancia, Alfa Romeo e Abarth alle tedesche Volkswagen, BMW, Mercedes-Benz e Audi, passando per Renault, Peugeot, Citroën, Opel, Ford, CUPRA, Dacia, Toyota, Kia, Hyundai, SEAT, Škoda e Jeep. Perché partire da qui e non dalla categoria? Perché un filtro olio per una Golf non è lo stesso per tutte le Golf, mentre una ricerca per marca e modello porta direttamente alle varianti compatibili. Inserire il nome del pezzo e sperare è il modo più rapido per ricevere un articolo che sembra giusto e non lo è.</p>
+        <h2>Le Categorie Che si Comprano a Scatola Chiusa</h2>
+        <p>Alcune famiglie di ricambi si prestano alla compravendita online meglio di altre, e il sito le organizza in modo esplicito: freni, filtri, motore, ammortizzazione, trasmissione a cinghia o catena, sospensione, carrozzeria, elettricità, accensione e preriscaldamento. Filtri, pastiglie, dischi, candele e kit di distribuzione hanno riferimenti chiusi e un montaggio prevedibile, quindi il rischio di sbagliare è basso. Carrozzeria e componenti ottici richiedono invece il codice esatto, perché la foto mostra la forma ma non il colore, e un fanale sbagliato è difficile da restituire senza discussioni. Il criterio resta quello di sempre: se il pezzo si identifica con un codice, si compra online; se si identifica a occhio, si verifica prima.</p>
+        <table>
+            <thead><tr><th>Famiglia</th><th>Quando conviene</th><th>Cosa controllare</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Freni (dischi e pastiglie)</td><td>Usura programmata, sostituzione prevedibile</td><td>Diametro del disco e sensore di usura</td></tr>
+            <tr>
+            <td>Filtri e olio motore</td><td>Manutenzione ordinaria, acquisto ricorrente</td><td>Specifica dell'olio e intervallo previsto</td></tr>
+            <tr>
+            <td>Ammortizzatori e sospensioni</td><td>Auto con molti chilometri</td><td>Se il kit comprende supporti e cuscinetti</td></tr>
+            <tr>
+            <td>Kit distribuzione</td><td>Tagliandi oltre i centomila chilometri</td><td>Presenza della pompa dell'acqua nel kit</td></tr>
+            <tr>
+            <td>Pneumatici</td><td>Cambio stagionale o usura</td><td>Stagione, misura e indice di carico</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5a78ux9pXkWWAwFnDmWVijGEPuTudIRycBd8M0pcouZGmZpcce4vnFawtnza5wF5m3Zvyc8AuMtpA1bQ83au9KTql89yYdnnCGVVgw_c_c&new=https%3A%2F%2Fwww.autoparti.it%2F" target="_blank" rel="sponsored nofollow noopener">Shop Autoparti</a>.</p>
+        <h2>Il Centro Pneumatici Cambia le Regole</h2>
+        <p>La parte più utile del sito per molti utenti non sono i ricambi ma le gomme, organizzate per stagione — estive, invernali e quattro stagioni — per marca dell'auto e per misura, con una sezione dedicata alle misure più richieste. Questo è il punto in cui conviene ragionare per uso e non per prezzo: in pianura, con pochi chilometri e nessun obbligo di gomme invernali, un quattro stagioni risolve l'anno senza doppio treno; in montagna o con molti viaggi sulla neve, la gomma invernale dedicata resta la scelta che frena davvero. La misura corretta è scritta sul libretto e sul fianco dello pneumatico attuale, e va confrontata con la scheda prima dell'acquisto, insieme all'indice di carico e a quello di velocità. Un errore su quest'ultimo non si nota in città ma si sente in autostrada, ed è il motivo per cui conviene ricopiare i codici dal fianco della gomma invece di fidarsi della memoria.</p>
+        <h2>Prezzi, IVA e Spedizioni</h2>
+        <p>I prezzi sono indicati con IVA al 22% inclusa e, a seconda dell'articolo, con spese di spedizione escluse oppure con spedizione gratuita: è una differenza che va letta articolo per articolo, perché su un ordine piccolo i costi di consegna possono pesare più dello sconto. Sul listino si passa da una decina di euro per un filtro a quasi 900 € per un assale completo, quindi la composizione del carrello conta. La consegna è affidata a DHL e Poste Italiane, con una modalità express dichiarata, e la copertura è sull'intera Italia: per chi vive fuori dai grandi centri conviene ordinare tutto insieme, così la spedizione viene pagata una volta sola.</p>
+        <h2>Resi e Revisione: Due Scadenze da Tenere d'Occhio</h2>
+        <p>Chi compra online ha per legge un diritto di recesso, e nella pratica la domanda che conta è un'altra: quanto tempo ho per capire se il pezzo è giusto? La risposta utile è quella di non montare nulla prima di aver confrontato visivamente il ricambio con quello smontato, e di tenere l'imballo integro finché il dubbio non è sciolto. Un secondo aspetto, tipicamente italiano, è la revisione: se la scadenza è vicina, conviene concentrare l'ordine su ciò che serve a superarla — freni, luci, gomme, scarico — invece di spalmare gli acquisti in tre spedizioni diverse, perché ogni ordine separato aggiunge costi e giorni.</p>
+        <ul>
+            <li>Seleziona marca e modello prima di cercare il nome della parte.</li>
+            <li>Confronta il codice del ricambio nuovo con quello smontato dall'auto.</li>
+            <li>Controlla se l'articolo prevede spedizione gratuita o esclusa prima di pagare.</li>
+            <li>Raggruppa i pezzi in un solo ordine per non moltiplicare le spese di consegna.</li>
+            <li>Non montare nulla finché il confronto visivo non ha dato esito positivo.</li>
+        </ul>
+        <blockquote><p>Il ricambio giusto è quello che si riconosce dal codice, non quello che assomiglia alla foto.</p></blockquote>
+        <h2>Come Decidere in Fretta</h2>
+        <p>Se l'auto è ferma in officina, la strada è una sola: marca, modello, categoria, marca del produttore affidabile per il componente critico, ordine unico con spedizione express. Se invece stai programmando la manutenzione del prossimo mese, fai l'opposto: metti nel carrello filtri, olio e pastiglie insieme, approfitta delle offerte speciali e lascia le gomme a un momento separato, quando avrai misurato l'usura reale. In entrambi i casi la verifica del codice viene prima del prezzo, perché un reso costa sempre più di un controllo fatto in anticipo.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5a78ux9pXkWWAwFnDmWVijGEPuTudIRycBd8M0pcouZGmZpcce4vnFawtnza5wF5m3Zvyc8AuMtpA1bQ83au9KTql89yYdnnCGVVgw_c_c&new=https%3A%2F%2Fwww.autoparti.it%2F" target="_blank" rel="sponsored nofollow noopener">Vai ad Autoparti.it</a></p>
+        </div>
+        <p>Codici, disponibilità e prezzo di ogni articolo sono nella scheda prodotto, mentre le condizioni di consegna e di reso sono nelle pagine di servizio; controlla la scheda aggiornata prima di concludere l'ordine.</p>
+        <p style="font-size:13px;color:#888;">Autoparti 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5a78ux9pXkWWAwFnDmWVijGEPuTudIRycBd8M0pcouZGmZpcce4vnFawtnza5wF5m3Zvyc8AuMtpA1bQ83au9KTql89yYdnnCGVVgw_c_c&new=https%3A%2F%2Fwww.autoparti.it%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

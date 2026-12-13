@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lycamobile France: choose data, not minutes | Verdant Zine</title>
+    <meta name="description" content="The three Lycamobile France plans differ by data and roaming, not by calls. What 7.99, 8.99 and 11.99 euros buy, and which settings to change first.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Lifestyle &nbsp;&middot;&nbsp; <time datetime="2026-10-25">25 Oct 2026</time></div>
+    <span class="chip">Lifestyle</span>
+    <h1 class="display">Lycamobile France: choose data, not minutes</h1>
+        <p>If you are an English speaker living in France, the mobile decision is usually presented as a choice between brands. It is really a choice between data allowances, because every plan on this site includes <strong>unlimited calls and texts inside France</strong>. Lycamobile is a small operator running on Bouygues Telecom’s network, with no commitment and no cancellation fee, and the site sells three monthly plans that differ almost entirely in how much data they hand you and how much of it travels with you.</p>
+        <h2>Three plans, one real difference</h2>
+        <p>The 60 GB plan costs 7.99 euros per 30 days. The 200 GB plan is listed at 9.99 euros and billed at 8.99 euros per 30 days. The 350 GB plan, Lyca M, is 11.99 euros per 30 days. All three include unlimited national calls and SMS, all three include 5G, and all three include a free SIM or eSIM with free activation. The gap between the cheapest and the most expensive is four euros a month, which is the price of one coffee, and it buys nearly six times the data.</p>
+        <table>
+            <thead><tr><th>Plan</th><th>Price per 30 days</th><th>Data and roaming</th><th>Who it fits</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>60 GB</td><td>7.99 euros</td><td>60 GB in France, 11 GB usable in the EU, Ukraine and Moldova</td><td>A phone used for messaging, maps and calls</td></tr>
+            <tr>
+            <td>200 GB</td><td>8.99 euros</td><td>200 GB in France, 14 GB roaming</td><td>A phone used for video and streaming</td></tr>
+            <tr>
+            <td>Lyca M, 350 GB</td><td>11.99 euros</td><td>350 GB in France, 19 GB roaming, unlimited international calls to 51 destinations</td><td>A household that uses a hotspot, or calls abroad</td></tr>
+            <tr>
+            <td>PCS bundle, 300 GB</td><td>14.99 euros</td><td>300 GB 5G plus a payment card</td><td>Someone who wants the card as well as the data</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ec89DGbKa7JG8xNbONWIpbMuSQy0DhW4ZC5Eodbs_b8EqC3ubnAxD9g0WC7pykLF5zpLen73P6KZKVBgKaVm2sG9RfhcauWeZIrfotw_c_c&new=https%3A%2F%2Fwww.lycamobile.fr%2Ffr%2F" target="_blank" rel="sponsored nofollow noopener">Shop Lycamobile</a>.</p>
+        <h2>The roaming allowance is the number to check</h2>
+        <p>The headline data applies in mainland France. The roaming line is the smaller number beside it: <strong>11 GB</strong> on the cheapest plan, <strong>14 GB</strong> on the middle one, <strong>19 GB</strong> on Lyca M, usable in the EU, Ukraine and Moldova. If you cross a border once a month for a weekend, the cheapest plan is fine. If you work from a laptop tethered to the phone while travelling, 11 GB disappears in a few days, and the honest calculation is that a plan upgrade costs less than the out-of-bundle data. Read the roaming line before the big number, because the big number does not travel.</p>
+        <h2>Keeping your number: the RIO route</h2>
+        <p>Porting an existing French number is free and takes three steps using your RIO code, the identifier your current operator must give you. Ask the old operator for it, keep the line active until the transfer completes, and do not cancel the old contract first: a cancelled line cannot be ported. The site describes the process as free conservation of your number, which is accurate, but the timing is on you. Transfer at the start of a billing period rather than the end, so you are not paying two operators for a month you used once.</p>
+        <h2>eSIM is one device, decided at purchase</h2>
+        <p>The eSIM is free and activates by QR code as soon as the order is placed, which is genuinely convenient if you are arriving in France with a phone that supports it. The limit is stated plainly on the site: an eSIM is tied to one device, and a second phone or a connected watch needs a second eSIM. That rules out swapping the plan between a work phone and a personal one. If you change phones often, take the physical SIM, which moves.</p>
+        <h2>Auto-renew is the only setting that costs money</h2>
+        <p>These are prepaid monthly plans, and auto-renew is on unless you turn it off. The site is specific: disable renewal at most 24 hours before the plan expires. Miss that window and the plan renews, which is fine if you intended it and annoying if you were leaving the country. Set a reminder for the day before, or pay month by month deliberately. This is the single setting that turns a cheap plan into a subscription you forgot about.</p>
+        <h2>Registration is mandatory, so do it on day one</h2>
+        <p>French prepaid SIMs must be registered, and the store states it as an obligation rather than an option. Register the SIM or eSIM as soon as it arrives, using the registration page on the site, because an unregistered line can be suspended. It takes a few minutes. The same page also handles top-ups if you need credit outside the plan.</p>
+        <h2>What to skip</h2>
+        <p>Skip the 10 euro Pass National S unless you buy in a shop: the site says that plan is sold only through resellers, so it will not appear in the online basket. Skip the 1 euro promotional offers if you need a stable number. Skip the largest plan if your phone is your only device and you do not travel: 350 GB in France is more than a phone can use. And skip keeping two operators running in parallel longer than the port requires.</p>
+        <h2>Five checks before you order</h2>
+        <ul>
+            <li>Choose by the roaming allowance, not only by the French data figure.</li>
+            <li>Decide eSIM or physical SIM before checkout, because the eSIM cannot move.</li>
+            <li>Ask your current operator for the RIO code and keep the line live until the port finishes.</li>
+            <li>Put a reminder in the calendar for the day before the plan expires.</li>
+            <li>Register the SIM or eSIM the day it arrives, as French rules require.</li>
+        </ul>
+        <blockquote><p>On a prepaid plan, the cheapest thing you can do is remember the renewal date.</p></blockquote>
+        <h2>The order to buy in</h2>
+        <p>Start with the 60 GB plan if the phone is for calls, maps and messages, and move up only after a month shows you what you actually use. Take the physical SIM unless you are arriving with an eSIM-capable phone and no intention of changing it. Port the number at the start of a cycle, register the line immediately, and set the renewal reminder before the first month ends. That sequence costs nothing and avoids every avoidable charge on this site.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ec89DGbKa7JG8xNbONWIpbMuSQy0DhW4ZC5Eodbs_b8EqC3ubnAxD9g0WC7pykLF5zpLen73P6KZKVBgKaVm2sG9RfhcauWeZIrfotw_c_c&new=https%3A%2F%2Fwww.lycamobile.fr%2Ffr%2F" target="_blank" rel="sponsored nofollow noopener">Compare Lycamobile France plans</a></p>
+        </div>
+        <p>Lycamobile is not trying to be the best network in France; it is trying to be the cheapest way onto a good one, and on that measure the three plans are clear. Data is the variable, roaming is the trap, and the settings around renewal and registration are where money is lost. Choose the allowance you will use, port your number properly, and the monthly bill stays the number on the page.</p>
+        <p style="font-size:13px;color:#888;">Lycamobile 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ec89DGbKa7JG8xNbONWIpbMuSQy0DhW4ZC5Eodbs_b8EqC3ubnAxD9g0WC7pykLF5zpLen73P6KZKVBgKaVm2sG9RfhcauWeZIrfotw_c_c&new=https%3A%2F%2Fwww.lycamobile.fr%2Ffr%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

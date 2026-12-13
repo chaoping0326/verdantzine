@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAC holiday gifts by budget: $25, $60 and $175 | Verdant Zine</title>
+    <meta name="description" content="A spend-tier plan for MAC’s holiday sets: what $25 buys, why $55 on brushes beats a third lip kit, and the per-item maths behind the $175 calendar.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --green:#0DA84A; --green-deep:#087434; --ink:#0B0B0B; --paper:#FFFFFF; --off:#F1F1EC; --pink:#FF3E8E; --orange:#FF5B1A; }
+        body { font-family:'Archivo',sans-serif; background:var(--off); color:var(--ink); line-height:1.65; }
+        .display { font-family:'Big Shoulders Display',sans-serif; font-weight:900; line-height:0.92; text-transform:uppercase; letter-spacing:-0.01em; }
+        .mono { font-family:'DM Mono',monospace; }
+        .container { max-width:1120px; margin:0 auto; padding:0 28px; }
+        header { background:var(--ink); color:#fff; position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:74px; }
+        .logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:28px; text-transform:uppercase; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; }
+        .logo .blk { background:var(--green); color:var(--ink); padding:0 8px; }
+        .nav-links a { font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#fff; text-decoration:none; margin-left:20px; padding-bottom:3px; border-bottom:2px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--green); color:var(--green); }
+        article { max-width:820px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-family:'DM Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--green-deep); margin-bottom:22px; }
+        .chip { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; background:var(--ink); color:#fff; padding:8px 16px; transform:rotate(-2deg); margin-bottom:22px; }
+        article h1 { font-size:70px; color:var(--ink); margin-bottom:26px; }
+        article p { font-size:18px; margin-bottom:22px; }
+        article h2 { font-size:46px; margin:44px 0 16px; color:var(--ink); }
+        article h2 .n { color:var(--green); }
+        article strong { font-weight:800; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; }
+        article li::marker { color:var(--green); font-weight:800; }
+        .pull { background:var(--green); border:4px solid var(--ink); padding:34px 38px; margin:36px 0; box-shadow:8px 8px 0 var(--ink); }
+        .pull p { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:34px; text-transform:uppercase; line-height:1; margin:0; color:var(--ink); }
+        table { width:100%; border-collapse:collapse; margin:30px 0; border:3px solid var(--ink); background:#fff; }
+        th,td { padding:15px 16px; text-align:left; font-size:15px; border-bottom:2px solid var(--ink); }
+        th { background:var(--ink); color:#fff; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; }
+        td b { color:var(--green-deep); }
+        tr:last-child td { border-bottom:none; }
+        .verdict { background:var(--ink); color:#fff; border:4px solid var(--green); padding:44px; margin:44px 0; text-align:center; }
+        .verdict h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:var(--green); margin-bottom:8px; }
+        .verdict .n { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:76px; line-height:0.9; color:var(--green); }
+        .verdict p { color:#E4E4E4; font-size:17px; margin:18px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { border:3px solid var(--ink); padding:30px; box-shadow:7px 7px 0 var(--ink); }
+        .pros { background:#E7F6EC; } .cons { background:#FFE9F3; }
+        .pros h3,.cons h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:26px; text-transform:uppercase; margin-bottom:16px; }
+        .pros h3 { color:var(--green-deep); } .cons h3 { color:var(--pink); }
+        .pros li,.cons li { margin-left:18px; font-size:16px; margin-bottom:9px; }
+
+        .cta { background:var(--green); border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:48px; margin-bottom:10px; }
+        .cta p { font-weight:600; font-size:16px; margin-bottom:26px; color:var(--ink); }
+        .btn { display:inline-block; font-family:'DM Mono',monospace; font-size:14px; text-transform:uppercase; letter-spacing:0.08em; text-decoration:none; padding:17px 40px; background:var(--ink); color:#fff; border:3px solid var(--ink); transition:.2s; }
+        .btn:hover { background:#fff; color:var(--ink); }
+        .cta .also { margin:22px 0 0; font-family:'DM Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.06em; }
+        .cta .also a { color:var(--ink); border-bottom:2px solid var(--ink); text-decoration:none; }
+        .related { max-width:820px; margin:0 auto 80px; }
+        .related h2 { font-size:46px; margin-bottom:14px; }
+        .related a { display:block; background:#fff; border:3px solid var(--ink); padding:22px 26px; margin-bottom:16px; text-decoration:none; font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:28px; text-transform:uppercase; box-shadow:6px 6px 0 var(--ink); transition:.2s; }
+        .related a:hover { transform:translate(-3px,-3px); box-shadow:9px 9px 0 var(--green); color:var(--green-deep); }
+        footer { background:var(--ink); color:#fff; padding:60px 0 30px; }
+        .foot-top { display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; border-bottom:2px solid #2A2A2A; padding-bottom:36px; margin-bottom:30px; }
+        .foot-logo { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:64px; color:var(--green); line-height:0.85; text-transform:uppercase; }
+        .foot-cols { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; }
+        .foot-col h4 { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+        .foot-col a { display:block; color:#B9B9B9; font-size:14.5px; margin-bottom:10px; text-decoration:none; transition:.2s; }
+        .foot-col a:hover { color:#fff; }
+        .copyright { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:#8A8A8A; font-family:'DM Mono',monospace; font-size:12px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:44px;} article h2{font-size:32px;} .pull p{font-size:24px;} .pros-cons{grid-template-columns:1fr;} .verdict .n{font-size:56px;} .related h2{font-size:34px;} .related a{font-size:22px;} .foot-cols{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-cols{grid-template-columns:1fr;} a.related{font-size:20px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">VERDANT<span class="blk">ZINE</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb">Verdant Zine &nbsp;//&nbsp; Beauty &nbsp;&middot;&nbsp; <time datetime="2026-10-29">29 Oct 2026</time></div>
+    <span class="chip">Beauty</span>
+    <h1 class="display">MAC holiday gifts by budget: $25, $60 and $175</h1>
+        <p>Set the number before you open the page. Gift shopping on a makeup site goes wrong in one predictable way: you start with a person in mind, the page shows you eleven sets, and you finish with three of them and no idea what you spent. MAC’s holiday range is easier to handle from the other direction. Decide a figure per person, then look only at the sets that sit under it.</p>
+        <h2>Under $25: the trios and the small combos</h2>
+        <p>This is where most gifts should land, and the range is deep enough that you do not have to repeat yourself. The lip trios sit at $22.75 and $22.40, the Teddy Love lip combo at $21.00, the Plumping Powerhouses combo at $24.50. At those prices a trio works out around $7.50 per shade, so the third shade is effectively the gift. The condition is the same for every set here: two of the three shades have to be wearable, or you have bought one lipstick and two ornaments.</p>
+        <h2>Around $30 to $40: where the choice gets interesting</h2>
+        <p>Three sets sit in the middle band, and they suit three different people. The eye duo at $30.80 is for someone with a routine already; two shades extend it. The crayon duo at $27.30 is for someone who does not like brushes. The eye shadow palette at $34.30 is the only set in this band that replaces something rather than adding to it, which makes it the safest gift for a person whose makeup bag you have never seen. If you are buying blind, buy the palette.</p>
+        <table>
+            <thead><tr><th>Budget</th><th>What to buy</th><th>Why this one</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Under $25</td><td>Lip trio at $22.75, Teddy Love combo at $21.00</td><td>Lowest risk per person, easy to buy for several people</td></tr>
+            <tr>
+            <td>Under $30</td><td>Plumping Powerhouses combos at $24.50, crayon duo at $27.30</td><td>Slightly more product without a jump in price</td></tr>
+            <tr>
+            <td>Under $40</td><td>Eye shadow palette at $34.30, eye duo at $30.80</td><td>A set that replaces something the person already uses</td></tr>
+            <tr>
+            <td>Around $55</td><td>Finishing Touch Brush Kit at $55.30</td><td>The only set here that outlasts the season</td></tr>
+            <tr>
+            <td>Around $55</td><td>MAC Celebrity Nudes Lip Vault at $52.50</td><td>For the person who already owns the trios</td></tr>
+            <tr>
+            <td>Around $175</td><td>24 Days Of MAC Icons Advent Calendar at $175.00</td><td>A fan’s gift, or a deliberate month-long trial</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c398KTdzPWdyI3BI4v4A4u2mx7l6l8EcqEKkXAzrgfkHZ_asozKVd3s9FeHi8zryk8_aviwP05_bSyEdmxzD7a_basb0AQOw2IRM0PwNEQ_c_c&new=https%3A%2F%2Fmaccosmetics.com" target="_blank" rel="sponsored nofollow noopener">Shop Maccosmetics</a>.</p>
+        <h2>Fifty-five dollars on brushes is the least exciting good idea</h2>
+        <p>The brush kit at $55.30 costs more than any lip set and looks like the least festive thing on the page. It is also the only item here that will still be in use in five years. Brushes do not expire, do not date and are the first thing a beginner leaves out. For someone assembling a kit from nothing, brushes plus one $21.00 lip combo cover more ground than a palette plus a calendar. For someone with a full set already, skip it: a second set lives in a drawer.</p>
+        <h2>The $175 calendar, divided by twenty-four</h2>
+        <p>The advent calendar is the largest number on the page, and the useful way to read it is per day: <strong>$175.00</strong> across twenty-four items is a little over $7 an item. Twenty-four small products is a month of decisions made for somebody else. Buy it for a person who enjoys the ritual of opening something daily. Do not buy it as an impressive gift for a person whose taste you cannot predict, because most of twenty-four products will not be their colour.</p>
+        <h2>The $52.50 vault belongs to a second-year buyer</h2>
+        <p>A nude lip vault is a specific pleasure: many variations on a theme, most of them close to each other. That is exactly wrong for a first purchase and exactly right for the person who has already found the finish they like and wants more of it. If you are guessing, a single trio at $22.75 does the same job of introduction at a quarter of the price, and the recipient gets to choose the shade.</p>
+        <h2>The discount is applied, not negotiated</h2>
+        <p>The holiday kits are reduced by 30 percent online and in store, and the struck-through regular prices sit next to the current ones: $44.00 to $30.80, $32.50 to $22.75, $49.00 to $34.30, $30.00 to $21.00. That is a genuine reduction rather than a lead-in price, and the honest reading is that the sets are cheaper than their usual price, not that the discount makes an unsuitable set suitable. A 30 percent saving on three shades you dislike is 30 percent off nothing.</p>
+        <h2>What to skip</h2>
+        <p>Skip the second lip trio for the same person, since the second set is where duplicates begin. Skip a palette for someone who owns one they like. Skip the calendar if last year’s is still half full, which is common with any set of twenty-four. And skip buying two mid-priced sets instead of one good one: at this price level, one brush kit and one trio is a better present than four small boxes.</p>
+        <h2>Six checks before you pay</h2>
+        <ul>
+            <li>Write the budget per person before you look at a single set.</li>
+            <li>Count the shades in a trio you would actually wear, not the shades you admire.</li>
+            <li>Check the struck-through price to confirm the 30 percent applies to that set.</li>
+            <li>Prefer the palette over the duo when you do not know the person’s routine.</li>
+            <li>Treat the calendar as a gift for a fan, priced per day rather than per box.</li>
+            <li>Buy one good item rather than two mid-priced ones at the same total.</li>
+        </ul>
+        <blockquote><p>A gift set is a good gift when the number of shades the person will use is higher than the number they will not.</p></blockquote>
+        <h2>The order to buy in</h2>
+        <p>Buy the trio or the combo for everyone on the list, because it is the set that fails least often. Add the palette for the one person whose routine you know. Spend the brush kit money on the person who is starting from nothing. Leave the vault and the calendar for the two people who have already told you they want them, or for yourself, and buy them after the small gifts are settled rather than before.</p>
+        <div class="cta">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c398KTdzPWdyI3BI4v4A4u2mx7l6l8EcqEKkXAzrgfkHZ_asozKVd3s9FeHi8zryk8_aviwP05_bSyEdmxzD7a_basb0AQOw2IRM0PwNEQ_c_c&new=https%3A%2F%2Fmaccosmetics.com" target="_blank" rel="sponsored nofollow noopener">Shop MAC holiday sets</a></p>
+        </div>
+        <p>MAC’s holiday range is wide, discounted in a way you can verify, and arranged so that a sensible order costs less than an instinctive one. Work from a figure, count the shades, and let the calendar and the vault sit at the top of the range where they belong. The sets are the same product at a lower price, and the decision is still about who will use them.</p>
+        <p style="font-size:13px;color:#888;">Maccosmetics 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c398KTdzPWdyI3BI4v4A4u2mx7l6l8EcqEKkXAzrgfkHZ_asozKVd3s9FeHi8zryk8_aviwP05_bSyEdmxzD7a_basb0AQOw2IRM0PwNEQ_c_c&new=https%3A%2F%2Fmaccosmetics.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-top">
+            <div class="foot-logo">Verdant<br>Zine</div>
+            <div class="foot-cols">
+                <div class="foot-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#reads">Denim &amp; Outerwear</a>
+                    <a href="../index.html#reads">Sneakers</a>
+                    <a href="../index.html#reads">Beauty</a>
+                    <a href="../index.html#reads">Thrift &amp; Finds</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#reads">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 Verdant Zine. All Rights Reserved.</span>
+            <span>Made loud in Europe &middot; Read worldwide</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
